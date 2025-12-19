@@ -1,0 +1,22 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Adult with blue nail polish): Description: Adult wearing dark/navy blue shorts or capri pants, blue nail polish, and a gold ring on the left hand, interacting with objects on a light-brown wooden coffee table in front of a beige/tan couch.
+
+SCENES:
+Scene 1 (Living Room with Coffee Table): Description: Light-brown wooden coffee table in front of a beige/tan couch, with various objects on the table including a green watch, black wallet, blue package with white objects, silver flask, and a white cartoon/ghost figurine with an orange belly, red hat, and the word "Snider" on its body. [~frame_0003–frame_0019]
+
+EVENTS:
+Event 1 (Reaching into White Box): Description: Person 1 reaches into a white box on a light-brown wooden coffee table surrounded by various small objects and a white cartoon/ghost figurine with a red hat. [~frame_0003]
+
+Event 2 (Placing White Box on Table): Description: Person 1 places a white box on the wooden coffee table next to the ghost/“Snider” toy figure and a silver flask, standing in front of the tan couch. [~frame_0012]
+
+Event 3 (Holding Plush Toy by Open Shoebox): Description: Person 1, wearing navy blue shorts, stands near the coffee table holding a white and red plush toy with a red hat and black eyes beside an open white shoebox on the table. [~frame_0017]
+
+Event 4 (Placing Shoebox with Shoe on Table): Description: Person 1, wearing dark blue capri pants, carefully places a white shoebox containing a red and white shoe onto the light-brown wooden table in front of the light brown couch. [~frame_0019]
+
+================================================================================
+Generated at: 2025-12-05 13:09:36
+================================================================================

@@ -1,0 +1,30 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Natalie Frank: Description: A woman with short brown hair, wearing a black top, examining artworks in a library or archive.
+
+SCENES:
+Scene 1 (Library/Archive Room) : Description: A room with tall wooden bookshelves filled with books of various colors and sizes, where Natalie Frank is examining artworks. [Frames 4-25]
+Scene 2 (Artwork Display) : Description: A display of various artworks, including etchings and drawings by Käthe Kollwitz and other artists. [Frames 27-132]
+Scene 3 (Library/Archive Room) : Description: Natalie Frank is examining artworks on a wooden table in a library or archive room. [Frames 133-185]
+
+EVENTS:
+Event 1 (Examining Artworks) : Description: Natalie Frank is intently examining various artworks, including etchings and drawings, in a library or archive room. [Frames 4-25]
+Event 2 (Displaying Artworks) : Description: Various artworks are being displayed on easels and tables, showcasing etchings and drawings by Käthe Kollwitz and other artists. [Frames 133-141]
+Event 3 (Pointing at Artworks) : Description: Natalie Frank is pointing at and examining specific artworks on display. [Frames 168-170]
+
+CHARACTERS:
+Käthe Kollwitz: Description: A German artist whose etchings and drawings are being showcased and examined by Natalie Frank.
+
+SCENES:
+Scene 4 (Credits Screen) : Description: A screen displaying credits for "THE ARTIST PROJECT" and "NATALIE FRANK on Käthe Kollwitz". [Frames 189-197]
+Scene 5 (Copyright Notice) : Description: A screen displaying a copyright notice for the artworks by Käthe Kollwitz. [Frames 185-188]
+
+EVENTS:
+Event 4 (Credits Roll) : Description: The credits for "THE ARTIST PROJECT" and "NATALIE FRANK on Käthe Kollwitz" are being displayed. [Frames 189-197]
+
+================================================================================
+Generated at: 2025-12-05 09:20:33
+================================================================================

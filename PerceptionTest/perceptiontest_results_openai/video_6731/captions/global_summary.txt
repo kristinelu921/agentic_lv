@@ -1,0 +1,17 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+It looks like the frame-by-frame captions data didn’t come through—your message shows just an empty list: `[]`.
+
+To create a global summary (main characters, setting, plot, vibes, and details), I need the actual caption text. Please either:
+
+- Paste the captions (or a sizeable chunk) directly in your next message, or  
+- Upload them as a file if your interface allows, or  
+- If the data is very large, share at least a representative portion (e.g., the first few hundred lines plus some from the middle and end).
+
+Once I can see the captions, I’ll generate a concise but comprehensive global summary of the video.
+
+================================================================================
+Generated at: 2025-12-05 13:50:25
+================================================================================

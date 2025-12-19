@@ -1,0 +1,58 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Light Pink Top Person): Description: Adult person wearing a light pink/pale purple long-sleeved top, often seated or standing at a glossy white kitchen/dining table, interacting with a silver/black Tefal electric kettle, white bowl/mug, apple, tomato, milk/carton, and other small kitchen items.
+
+SCENES:
+Scene 1 (White Table Kitchen Setup): Description: Bright kitchen/dining area with a glossy white table, white wall, sometimes visible brown door frame and dark brown cabinets, and a wooden cabinet with a white countertop. A silver/black Tefal electric kettle, white bowl with gold rim, white mug, apple, tomato, milk/carton, and small boxes are on the table. [Frames 0001–0022]
+
+EVENTS:
+Event 1 (Handling Carton/Box): Description: Person 1 sits at the white table and puts a carton/box back on the right side of the table. [Frame 0001]
+
+Event 2 (Opening Baking Powder Box): Description: Person 1 stands behind the white table, opening a box of baking powder with their left hand while holding a spoon in the right hand. [Frame 0002]
+
+Event 3 (Holding Tea Bag over Kettle): Description: Person 1 stands behind the table, holding a tea bag by its string over a Tefal electric kettle near a white teacup, red apple, and white bowl with gold rim. [Frame 0003]
+
+Event 4 (Pouring Packet into Mug): Description: Person 1 pours cheese/spices from a yellow packet into a white mug beside a stainless-steel electric kettle on the white table. [Frame 0004]
+
+Event 5 (Holding Apple): Description: Person 1 stands behind the white table, holding a red apple in their left hand. [Frame 0005]
+
+Event 6 (Displaying Kettle and Items): Description: Person 1 stands in the kitchen, holding or positioning a stainless-steel electric kettle on the white table next to a white bowl, red apple, and a small box labeled “Grell Baby’s Ammoletto.” [Frame 0006]
+
+Event 7 (Pouring Water into Bowl 1): Description: Person 1, in light/white long sleeves, pours water from a silver kettle with black handle into a white bowl with gold trim on the white glossy table. [Frame 0007]
+
+Event 8 (Pouring Water into Bowl 2): Description: Person 1, in a white bathrobe, continues pouring water from the silver kettle with black handle into a white bowl on the glossy white table in the same kitchen. [Frame 0008]
+
+Event 9 (Pouring Liquid from Large Tefal Kettle): Description: Person 1 pours liquid from a large silver TEFAL kettle with black lid into a white bowl with gold rim on the white kitchen counter/table. [Frame 0009]
+
+Event 10 (Pouring Water into Porcelain Bowl): Description: Person 1 pours water from a silver Tefal kettle into a white porcelain bowl with a brown rim on the white table. [Frame 0010]
+
+Event 11 (Pouring into Tomato Mug): Description: Person 1, in pink sweater, pours water from a Tefal electric kettle into a white mug with a tomato design. [Frame 0011]
+
+Event 12 (Stirring Mug): Description: Person 1 sits at the white table stirring a white mug with a spoon, with the stainless-steel electric kettle, white bowl, red apple, and tomato on the table. [Frame 0012]
+
+Event 13 (Seated with Ingredients and Milk Carton): Description: Person 1 sits at the white table with a silver Tefal kettle, white bowl, white mug, red apple, and milk carton in front of them. [Frame 0013]
+
+Event 14 (Holding Mug Standing): Description: Person 1 stands behind the shiny white table, holding a white mug beside the silver Tefal kettle and a white bowl. [Frame 0014]
+
+Event 15 (Seated with Tomato on Chopping Board): Description: Person 1 sits at the white kitchen table with Tefal electric kettle, white bowl with gold rim, red tomato on a white chopping board, and cutout letters. [Frame 0015]
+
+Event 16 (Preparing to Make Tea with Eggs Carton): Description: Person 1 sits at the white dining table with silver electric kettle, white bowl, tomato, and a carton of eggs, preparing to make tea. [Frame 0016]
+
+Event 17 (Seated with Apple and Small Box): Description: Person 1 sits at the white table with stainless-steel electric kettle, white porcelain bowl with gold rim, red apple, and a small box with green writing. [Frame 0017]
+
+Event 18 (Interacting with Objects and Green Item): Description: Person 1 sits at the white table, interacting with the electric kettle, white bowl, red apple on a white mug, milk carton, and moving hands near a green object on the table. [Frame 0018]
+
+Event 19 (Picking Up Green Paper Card): Description: Person 1 sits at the white table with bowl, kettle, and apple, picking up a green paper card with one hand while the other rests on the table. [Frame 0019]
+
+Event 20 (Hands on Table among Items): Description: Person 1 sits at the white table with hands on the table, surrounded by bowl with gold rim, red apple, milk carton, and Tefal electric kettle. [Frame 0020]
+
+Event 21 (Standing, Holding Mug near Kettle): Description: Person 1 stands near the white table, holding a white mug and interacting with the silver and black electric kettle. [Frame 0021]
+
+Event 22 (Pouring from Mug into Bowl): Description: Person 1 stands in the kitchen, pouring liquid from a white mug into a white bowl with gold rim on the white table in front of the stainless-steel Tefal electric kettle. [Frame 0022]
+
+================================================================================
+Generated at: 2025-12-05 10:42:59
+================================================================================

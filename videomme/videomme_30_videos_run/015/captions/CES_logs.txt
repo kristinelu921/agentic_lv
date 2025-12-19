@@ -1,0 +1,35 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Man in Black Suit): Description: A man wearing a black suit, appearing in various scenes, possibly an auctioneer or art handler.
+Person 2 (Woman with Short Brown Hair): Description: A woman with short brown hair, wearing a white top, seen in an art gallery or museum.
+Person 3 (Man in Gray Suit and Green Tie): Description: A man wearing a gray suit and green tie, seen walking through a crowded room.
+Person 4 (Man in Dark Suit and Gray Beanie): Description: A man wearing a dark suit and gray beanie, seen holding a wine glass and shattering it on the floor.
+Person 5 (Middle-aged Woman with Glasses): Description: A middle-aged woman with glasses, seen recording a crowd with her cellphone.
+Person 6 (Suited Man Wearing Dark Glasses): Description: A suited man wearing dark glasses, seen applauding in an art gallery.
+Person 7 (Man in Black Shirt): Description: A man wearing a black shirt, seen interacting with the woman with short brown hair.
+Person 8 (Man in Tan Suit): Description: A man wearing a tan suit, seen walking past a group of people seated at a Sotheby's auction.
+Person 9 (Man in Black Suit and Blue Tie): Description: A man wearing a black suit and blue tie, seen standing behind a podium at a Sotheby's auction.
+Person 10 (Man in Black Suit and Purple Tie): Description: A man wearing a black suit and purple tie, seen standing at a podium, holding a small device.
+Person 11 (Blonde Woman): Description: A blonde woman, seen taking a photograph of Banksy's artwork.
+
+SCENES:
+Scene 1 (Art Gallery): Description: A crowded art gallery with people taking photos of a famous Banksy artwork. [frames/0002-0004]
+Scene 2 (Sotheby's Auction House): Description: A crowded room at Sotheby's auction house with formally dressed people and large artworks on display. [frames/0005-0006]
+Scene 3 (Workshop or Factory): Description: A workshop or factory where a person is working on a wooden board with various tools. [frames/0046-0051]
+Scene 4 (Sotheby's West Gallery): Description: A gallery with a white counter and a black wall featuring a framed Banksy artwork. [frames/0065-0071]
+Scene 5 (Outdoor Sotheby's Location): Description: Outside a white building with a Sotheby's flag hanging from a pole. [frames/0075-0076]
+Scene 6 (Dimly Lit Room): Description: A dimly lit room with a screen displaying a presentation and a man presenting on stage. [frames/0077]
+Scene 7 (Sotheby's Art Auction): Description: A crowded room at a Sotheby's art auction with people watching a presentation on a screen. [frames/0078-0080]
+
+EVENTS:
+Event 1 (Artwork Shredding): Description: A man in a black suit and white gloves is shown on a large screen shredding a piece of paper. [frames/0063]
+Event 2 (Auction Scene): Description: A man in a black suit and blue tie is gesturing with his hands as he auctions a painting at a Sotheby's auction. [frames/0061-0062]
+Event 3 (Artwork Installation): Description: Two men in formal black attire are installing a large framed picture on a dark wall. [frames/0094-0095]
+Event 4 (People Taking Photos): Description: A crowd of people are taking photos of a famous Banksy artwork in an art gallery. [frames/0002-0004]
+
+================================================================================
+Generated at: 2025-11-19 09:31:12
+================================================================================

@@ -1,0 +1,30 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Man in black/dark gray zip-up hoodie): Description: Adult male wearing a black or dark gray zip-up hoodie/sweatshirt, often with drawstrings, consistently wearing a black smartwatch/black watch with a silver clasp on his left wrist. Seen sitting or standing at a wooden kitchen table preparing hot drinks (tea/coffee), pouring from a silver and black electric kettle, stirring mugs, peeling/eating a banana, handling yellow “Deren Fincan Poşet”/tea/coffee packets, and occasionally working on a jigsaw puzzle. [Frames 0001–0035]
+
+SCENES:
+Scene 1 (Kitchen with wooden table and white countertop): Description: Indoor kitchen setting with a light brown wooden table in the foreground and a white countertop and wooden cabinets in the background. On the table there are recurring items: a silver and black electric kettle, a white mug (sometimes Starbucks-branded or paper cup with green/black logo), a white plate with a floral design and a banana (sometimes partially eaten), yellow “Deren Fincan Poşet/DRINK FINEAN POST/DERIN FINCAN POST” packets/box, sugar packets, a spoon, sometimes a cell phone, puzzle pieces, Turkish delight box, and wooden letters “W”, “E”, “M”. Lighting is consistent and there is no evident change of location across these frames. [Frames 0001–0035]
+
+EVENTS:
+Event 1 (Pouring hot water/coffee into mug): Description: Person 1 uses a silver and black electric kettle to pour hot water or coffee into a white mug (sometimes Starbucks-branded or paper cup). This pouring action occurs multiple times as part of drink preparation at the wooden kitchen table. [Frames 0001, 0003–0005, 0026–0032]
+
+Event 2 (Handling / inserting coffee or tea packets into kettle/mug): Description: Person 1 manipulates yellow “Deren Fincan Poşet / Deren Finca N Pont / DRINK FINEAN POST” style packets, sometimes opening them over a mug, sometimes inserting/placing a box/packet into or near the kettle or mug, indicating preparation of instant coffee or tea. [Frames 0007–0009, 0012, 0015, 0018–0022, 0033]
+
+Event 3 (Banana preparation and eating): Description: Person 1 interacts with a banana on a floral plate at the wooden table, including peeling it and having it partially eaten on the plate as he prepares or drinks his hot beverage. [Frames 0001–0002, 0004–0005, 0008, 0011, 0012, 0014, 0017, 0021, 0023, 0025, 0028–0029, 0033–0034]
+
+Event 4 (Stirring drink in mug): Description: Person 1 holds a white mug and uses a spoon to stir the contents while standing or sitting at the wooden kitchen table, sometimes with coffee/tea packets and sugar packets visible alongside the kettle and banana plate. [Frames 0021, 0023–0025, 0034]
+
+Event 5 (Sitting and drinking / holding mug): Description: Person 1 sits at the wooden table holding a white mug or coffee cup, sometimes actively drinking, sometimes just holding it while seated. [Frames 0013–0014, 0030–0031, 0035]
+
+Event 6 (Jigsaw puzzle activity): Description: Person 1 sits at the wooden kitchen table working on a jigsaw puzzle, holding and placing puzzle pieces while a kettle, banana on plate, and mug with tea bag are also on the table. [Frame 0017]
+
+Event 7 (Opening box of sweets/Turkish delight): Description: Person 1, seated at the wooden table with a banana and cup of tea present, opens a box identified as Turkish delight. [Frame 0016]
+
+Event 8 (General waiting/idle at table): Description: Person 1 sits at the table with prepared drink and food items (banana, mug, kettle, tissue/coffee box) clasping his hands or resting, indicating pauses between preparation steps. [Frames 0010–0011]
+
+================================================================================
+Generated at: 2025-12-05 11:10:32
+================================================================================

@@ -1,0 +1,30 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Woman in floral salwar kameez making tea): Description: Adult woman wearing various light/yellow/beige salwar kameez outfits with floral/leaf patterns, sitting on a black-and-white striped sofa. She prepares green tea, peels an orange, and manipulates small objects and colorful letters on the table.
+
+SCENES:
+Scene 1 (Living room with striped sofa and patterned tablecloth): Description: Cozy indoor living room setting featuring a black-and-white striped sofa with pillows, a low table covered with a brown and white floral/patterned tablecloth. On the table are items like a green box of “Alokozay GREEN TEA,” a white mug with grey floral pattern, a green container/jar with lid, a silver thermos/flask, an orange, metal spoons, and colorful plastic or paper letters (e.g., forming words like DEAL/TEA/SET). [frames 0001–0035]
+
+EVENTS:
+Event 1 (Setting up tea items on table): Description: The woman on the striped sofa arranges objects on the patterned table, including placing an orange on or near a box of Alokozay green tea and positioning other tea-related items. [frames 0001–0002]
+
+Event 2 (General tea preparation actions): Description: The woman engages in various tea-making tasks at the table, handling the green tea box, mug, thermos, green container, and letters, indicating ongoing preparation and setup. [frames 0003–0005, 0010–0013]
+
+Event 3 (Pouring hot water into mug): Description: The woman pours hot water from a silver thermos/flask into a white mug with a grey floral pattern, sometimes while holding a small silver container in the other hand, preparing green tea. [frames 0006, 0014–0017]
+
+Event 4 (Stirring tea in mug or container): Description: The woman uses a spoon to stir contents in the white mug or green container as part of the tea-making process. [frames 0007–0008, 0028–0033]
+
+Event 5 (Handling orange and related objects): Description: The woman reaches for, holds, and peels an orange at the table, using a knife in at least one frame, with tea items and thermos nearby. [frames 0001, 0012, 0019–0023, 0025]
+
+Event 6 (Crafting/arranging colorful letters or paper cutouts): Description: The woman manipulates colorful letters or paper cutouts on the table, forming or displaying sequences like DEAL, TEA, SET, or ELE while tea items remain on the table. [frames 0002, 0018, 0020, 0024, 0027–0030]
+
+Event 7 (Pouring from green container into mug): Description: The woman holds the green container and pours its contents into the white mug on the patterned tablecloth, likely adding an ingredient to the tea. [frames 0026]
+
+Event 8 (Table display with tea setup): Description: Static or near-static presentation of the tea setup: green Alokozay tea box, white mug, green jar, thermos, orange, and sometimes bowl or letters prominently visible on the patterned table. [frames 0018, 0031, 0035]
+
+================================================================================
+Generated at: 2025-12-05 12:27:15
+================================================================================

@@ -1,0 +1,30 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Cat Woman: Description: A woman with cat ears, whiskers, and a tail, often dressed in cat costumes or bodysuits.
+Demonic Creatures: Description: Various creatures with horns, tails, and sharp teeth, often red-skinned or furry.
+Shirtless Man with Cat Ears: Description: A muscular man with cat ears and a tail, often shirtless and dancing or fighting.
+Joker: Description: A man dressed in a black tuxedo and top hat, with colorful gems on it.
+Harley Quinn: Description: A woman wearing a red and black catsuit.
+
+SCENES:
+Dimly Lit Room: Description: A cluttered and dimly lit room with various objects, including bicycles and clothes hanging from the ceiling. [Frame 1-5]
+Junkyard/Cluttered Room: Description: A cluttered room or junkyard with various machinery and equipment, including car tires and metal parts. [Frame 6-10]
+City Street at Night: Description: A city street at night with neon signs and bright lights. [Frame 55-60]
+Dark Alleyway: Description: A dark and dimly lit alleyway with various objects, including dumpsters and bicycles. [Frame 77-81]
+City Square: Description: A city square at night with bright neon signs and advertisements. [Frame 86-90]
+Lavish Room: Description: A large and ornate room with stained glass windows and people dressed in Victorian-era clothing. [Frame 202-204]
+Cobblestone Street: Description: A dimly lit cobblestone street with old-fashioned buildings and street lamps. [Frame 204-206]
+
+EVENTS:
+Dance Scene: Description: Various cat-like humanoid creatures dancing in a dimly lit room or city street. [Frame 11-12, 41-44]
+Fight Scene: Description: Confrontation between demonic creatures or cat-like humanoids, with fighting and clawing. [Frame 13, 73, 80]
+Chase Scene: Description: A shirtless man with cat ears being chased by demonic creatures or other cat-like humanoids. [Frame 14, 79]
+Cat People Gathering: Description: A group of cat-like humanoids gathering around a central figure or object. [Frame 43-44, 121]
+Parade/Procession: Description: A group of cat-like humanoids or demonic creatures running or dancing through a city street. [Frame 85-90, 110-112]
+
+================================================================================
+Generated at: 2025-11-27 07:56:33
+================================================================================

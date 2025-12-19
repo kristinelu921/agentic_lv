@@ -1,0 +1,28 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Adult in kitchen – mostly just hands visible): Description: Only hands/forearms are clearly visible, fair-skinned, operating objects on a black countertop and black glass/induction cooktop in a modern kitchen (pouring salt, arranging letter tiles/cards, pouring water from kettle, stirring mug, moving mug and spoon). Often interacts with a white mug, blue salt canister, fork, kettle, and letter tiles/cards spelling “Men”.
+
+SCENES:
+Scene 1 (Modern Black-Counter Kitchen with Tile Backsplash): Description: A modern kitchen featuring a shiny black granite countertop and a black glass/induction cooktop, with a white/gray/black tiled backsplash. Common objects include a white mug (often with tea bag), blue cylindrical iodized salt canister (sometimes with fork stuck in top), glass jar of white powder/milk, box of crackers/biscuits, silver/black electric kettle, spoon, fork, salt/pepper grinders, and blue/black tiles or cards spelling “Men”/“MeN”/“neM”. [frames 0001–0035]
+
+EVENTS:
+Event 1 (Initial Countertop Setup with “Men” Sign): Description: Various kitchen items (white mug, spoon, jar of milk/white powder, sugar/sweetener, can of salt, kettle) are arranged on a black countertop with a small blue-and-white “Men” sign/tile present among them. [frames 0001–0005]
+
+Event 2 (Flipping and Showing Letter Cards): Description: Person 1 flips over/handles individual letter cards or tiles on the counter or in hand, revealing letters such as “u”, “M”, and the word fragment “DOM”, associated with rearranging text around the “Men” motif. [frames 0006–0008]
+
+Event 3 (Pouring Salt Into Bowl/Cups and On Stove Area): Description: Person 1 pours iodized table salt from a blue cylindrical canister labeled similarly to “MILLER’S/MILLUR ITZ” into a small white bowl and onto/near a stack of white paper cups on or near the black glass stove, sometimes using or accompanied by a fork stuck into the salt canister. [frames 0009–0010]
+
+Event 4 (Stirring and Handling Mug on Counter): Description: Person 1 stirs liquid in a white mug and handles/moves the mug on the black countertop, with nearby salt canister, jar of milk/white powder, box of crackers/macaroni/biscuits, and kettle; letter tiles “MeM/MeN/Men/neM” appear on or reflected in the counter. [frames 0011–0013, 0020–0021, 0023–0024, 0029–0034]
+
+Event 5 (Salt Canister and Utensil Display on Cooktop): Description: Blue can of iodized/“boozed” salt is prominently displayed upright on the black glass stove with a fork stuck into it, surrounded by other items such as salt/pepper grinders, box of matches/butter, jar of sugar, and the cooktop surface sometimes showing letters “n e M” or “neM”. [frames 0014–0018]
+
+Event 6 (Operating Electric Kettle and Pouring Hot Water): Description: Person 1 manipulates the silver/black electric kettle on the stove/counter, then pours hot water from the kettle into a white mug containing a tea bag on the black granite countertop. [frames 0019–0020]
+
+Event 7 (Arranging/Rearranging “Men/MeN/neM” Letter Tiles/Cards): Description: Person 1 places, picks up, and rearranges small blue tiles or cards with white letters (M, e, n) on the black countertop near the mug, salt canister, jar of white powder, box of crackers, and kettle, forming variations such as “MeN”, “Men”, “neM”, and mirrored/reflected “Menu”. [frames 0022, 0025–0028, 0030–0033, 0035]
+
+================================================================================
+Generated at: 2025-12-05 11:06:05
+================================================================================

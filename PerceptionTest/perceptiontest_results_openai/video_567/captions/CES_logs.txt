@@ -1,0 +1,32 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Dark-Sleeved Tea Drinker at Wooden Table): Description: Individual wearing various dark or gray long-sleeved tops/hoodies/sweatshirts (often zip-up), seen seated or standing at the same light wooden table preparing and drinking hot beverages (tea/coffee) with a recurring setup: white mug (sometimes with green leaf/banana/eye/Starbucks-style logo), silver/black electric kettle, plate with whole or half-eaten banana on white/floral plate, yellow “Derin Fincan Poşet”/Lipton/Earl Grey packets or box, occasional cookies, sugar packets, phone, wallet, decorative wooden letters (“LOVE”, “COFFEE”, “KUM”). [Appears throughout frames 0001–0035]
+
+SCENES:
+Scene 1 (Indoor Wooden Table Beverage Setup): Description: Indoor setting focused on a light wooden table used for making hot drinks. Common items include a silver and black electric kettle, white mugs with various designs (green leaf, banana, Starbucks-style logo, eye), a white or floral plate with a whole or partially eaten banana, yellow “Derin Fincan Poşet” / Lipton / Earl Grey tea packaging, sugar packets, cookies, spoon, and occasional decorative wooden letters spelling words like “LOVE”, “COFFEE”, or “KUM”. Background appears to be a kitchen or dining area with consistent lighting and similar viewpoint. [Frames 0001–0035]
+
+EVENTS:
+Event 1 (Preparing Tea with Derin Fincan Poşet Box): Description: Person 1 reaches for and interacts with a yellow “DERIN FINCAN POSET” tea box while seated at the wooden table, alongside an electric kettle, mug, spoon, and banana plate. [Frames 0001–0003]
+
+Event 2 (Adding Tea Bag to Mug): Description: Person 1 places a yellow tea bag into a mug while seated at the table; a half-eaten banana on a plate and the silver kettle are visible. [Frame 0002]
+
+Event 3 (Table Cleaning/Wiping): Description: Person 1 uses a yellow-tinged white paper napkin to wipe or clean the wooden table near a white coffee cup and saucer, silver kettle, banana on floral plate, and sugar box. [Frame 0007]
+
+Event 4 (Stirring Beverage in Mug): Description: Person 1 stirs a drink in a white mug (often with a green leaf or logo) using a spoon or tea bag string, with the banana plate, kettle, and tea box on the table. [Frames 0009, 0018–0021]
+
+Event 5 (Pouring Tea/Water into Mug): Description: Person 1 pours hot water from a silver/black electric kettle into a white mug with a green leaf/banana design, near a plate with a banana and decorative wooden letters such as “COFFEE”. [Frames 0012–0014, 0022]
+
+Event 6 (Interacting with Fincan Poşet / Tea Packets): Description: Person 1 reaches for, opens, or holds yellow tea packets or the “Fincan Poşet” / Earl Grey / Lipton yellow packaging while seated or standing at the wooden table. [Frames 0010, 0025–0031, 0034]
+
+Event 7 (Eating or Handling Banana / Banana Peel): Description: A banana or banana peel is on the plate or table while Person 1 sits nearby, indicating eating or having eaten the banana. [Frames 0001–0004, 0011, 0015, 0017, 0020, 0022, 0030–0032, 0034–0035]
+
+Event 8 (Playing with/Using Small Objects: Cookies, Wallet, Cap, Phone): Description: Person 1 interacts with smaller items on the table: picking up a small cookie from a pile beside the mug, reaching for a black wallet, placing a bottle cap on the table, or having a smartphone near used tea items. [Frames 0023, 0027–0028, 0032]
+
+Event 9 (Using Decorative Wooden Letters/Signs): Description: Decorative wooden letters or signs (“KUM”, “COFFEE”, “LOVE”) are arranged on or near the table as Person 1 prepares or stirs drinks and eats banana. [Frames 0011–0013, 0019, 0022]
+
+================================================================================
+Generated at: 2025-12-05 10:47:25
+================================================================================

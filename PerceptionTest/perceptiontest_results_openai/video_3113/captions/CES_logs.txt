@@ -1,0 +1,16 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Unseen Adult): Description: Presence implied by a human hand interacting with objects (pushing a toy car) on a coffee table; age and gender not clearly visible.
+
+SCENES:
+Scene 1 (Living Room Coffee Table Area): Description: Wooden coffee table cluttered with household items including a small yellow toy car, a jar of 'Avon Care' cream, a book titled 'Viskase', a white power adapter, and a black bottle with a gold cap; likely part of a living room or similar domestic space. [~frame_0012 / ~0:12]
+
+EVENTS:
+Event 1 (Toy Car Pushed Across Table): Description: A person's hand pushes a small yellow toy car with black and white wheels across a wooden coffee table with various items (Avon Care cream, book 'Viskase', white power adapter, black bottle with gold cap) around it. [~frame_0012 / ~0:12]
+
+================================================================================
+Generated at: 2025-12-05 13:34:06
+================================================================================

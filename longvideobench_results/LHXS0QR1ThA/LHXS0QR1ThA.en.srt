@@ -1,0 +1,1732 @@
+1
+00:00:00,900 --> 00:00:07,000
+hi good afternoon everyone my name is
+
+2
+00:00:03,970 --> 00:00:26,949
+Shivani and today I will introduce this
+
+3
+00:00:07,000 --> 00:00:30,429
+paper protectors first of all I will
+
+4
+00:00:26,949 --> 00:00:34,360
+introduce a problem of video generation
+
+5
+00:00:30,429 --> 00:00:38,530
+and that are it is motivation of this
+
+6
+00:00:34,360 --> 00:00:43,059
+paper which depends on several previous
+
+7
+00:00:38,530 --> 00:00:47,200
+methods and I will give you an overview
+
+8
+00:00:43,059 --> 00:00:50,050
+of the framework of this paper and then
+
+9
+00:00:47,200 --> 00:00:53,829
+I will go into details of the proper
+
+10
+00:00:50,050 --> 00:00:58,210
+methods and also I will include the data
+
+11
+00:00:53,829 --> 00:01:03,120
+size and revolutions at last I will
+
+12
+00:00:58,210 --> 00:01:03,120
+conclude some insights of the this paper
+
+13
+00:01:03,239 --> 00:01:10,020
+literally we can assume that video
+
+14
+00:01:06,369 --> 00:01:14,020
+generation is an extension of image
+
+15
+00:01:10,020 --> 00:01:17,610
+generation in the previous paper we
+
+16
+00:01:14,020 --> 00:01:21,939
+discussed before like single and
+
+17
+00:01:17,610 --> 00:01:26,890
+perspective night extreme extreme view
+
+18
+00:01:21,939 --> 00:01:31,470
+synthesis we can generate mobile view or
+
+19
+00:01:26,890 --> 00:01:36,100
+image conditionally or unconditionally
+
+20
+00:01:31,470 --> 00:01:39,850
+like a single it is the same way with
+
+21
+00:01:36,100 --> 00:01:44,500
+video generation here is the example of
+
+22
+00:01:39,850 --> 00:01:49,000
+the unconditional video generation which
+
+23
+00:01:44,500 --> 00:01:53,009
+is DVD time it uses a standard standard
+
+24
+00:01:49,000 --> 00:01:56,530
+Gaussian noise at the input to generate
+
+25
+00:01:53,009 --> 00:02:00,899
+longer and high resolution videos on a
+
+26
+00:01:56,530 --> 00:02:05,979
+very complex data plate which is
+
+27
+00:02:00,899 --> 00:02:08,890
+kinetise 600 and also here is another
+
+28
+00:02:05,979 --> 00:02:11,080
+example of the unconditional generation
+
+29
+00:02:08,890 --> 00:02:14,110
+it is a mocha game
+
+30
+00:02:11,080 --> 00:02:18,250
+it provided video
+
+31
+00:02:14,110 --> 00:02:22,780
+Eclipse into content and motion content
+
+32
+00:02:18,250 --> 00:02:26,710
+completes the object of the video the
+
+33
+00:02:22,780 --> 00:02:30,340
+motion contains the dynamics it also
+
+34
+00:02:26,710 --> 00:02:33,930
+used the random vectors of input each
+
+35
+00:02:30,340 --> 00:02:37,480
+contains a motion back part and
+
+36
+00:02:33,930 --> 00:02:42,210
+contained a part and the content part is
+
+37
+00:02:37,480 --> 00:02:47,920
+fixed the motion part can be viewed as a
+
+38
+00:02:42,210 --> 00:02:51,490
+stochastic process that is the
+
+39
+00:02:47,920 --> 00:02:57,370
+conditional video generation which will
+
+40
+00:02:51,490 --> 00:03:01,450
+take the video images labels or even
+
+41
+00:02:57,370 --> 00:03:05,700
+post as the condition to generate a new
+
+42
+00:03:01,450 --> 00:03:09,700
+video here is the very famous framework
+
+43
+00:03:05,700 --> 00:03:14,730
+video to videos to disease the video is
+
+44
+00:03:09,700 --> 00:03:18,670
+an example that used segmentation and
+
+45
+00:03:14,730 --> 00:03:23,080
+thematic labels to generate the stream
+
+46
+00:03:18,670 --> 00:03:27,010
+view another conditional video
+
+47
+00:03:23,080 --> 00:03:30,880
+generation in this paper everybody down
+
+48
+00:03:27,010 --> 00:03:34,720
+death now actually it can be viewed as a
+
+49
+00:03:30,880 --> 00:03:37,060
+sub task in the previous slide we do two
+
+50
+00:03:34,720 --> 00:03:41,050
+videos interface because these are
+
+51
+00:03:37,060 --> 00:03:44,560
+people they also include the post as one
+
+52
+00:03:41,050 --> 00:03:48,700
+condition but they focus on the post
+
+53
+00:03:44,560 --> 00:03:52,120
+information and the design of their
+
+54
+00:03:48,700 --> 00:03:57,790
+framework especially for again it
+
+55
+00:03:52,120 --> 00:04:03,190
+different the input in this case is free
+
+56
+00:03:57,790 --> 00:04:06,450
+and the corresponding human pose so we
+
+57
+00:04:03,190 --> 00:04:08,920
+can do two categories one is
+
+58
+00:04:06,450 --> 00:04:12,000
+unconditional video generation which
+
+59
+00:04:08,920 --> 00:04:15,600
+will take the noise as input and
+
+60
+00:04:12,000 --> 00:04:19,780
+generate a new video and the second is
+
+61
+00:04:15,600 --> 00:04:23,800
+conditional ones and today our task as
+
+62
+00:04:19,780 --> 00:04:26,950
+we discussed as a talk about the title
+
+63
+00:04:23,800 --> 00:04:32,460
+is video prediction if
+
+64
+00:04:26,950 --> 00:04:35,320
+belongs to the conditional generation
+
+65
+00:04:32,460 --> 00:04:39,820
+which can use Bream's
+
+66
+00:04:35,320 --> 00:04:42,790
+to generate the future frames and also
+
+67
+00:04:39,820 --> 00:04:47,950
+you can use additional additional
+
+68
+00:04:42,790 --> 00:04:53,980
+conditions to assist this precise
+
+69
+00:04:47,950 --> 00:04:57,190
+precise run the mean child and challenge
+
+70
+00:04:53,980 --> 00:05:02,010
+of the video prediction all generation
+
+71
+00:04:57,190 --> 00:05:05,530
+is the temporal coherency it requires
+
+72
+00:05:02,010 --> 00:05:06,940
+continuous frames should be associated
+
+73
+00:05:05,530 --> 00:05:13,360
+with each other
+
+74
+00:05:06,940 --> 00:05:16,870
+Oh what is mean because for example you
+
+75
+00:05:13,360 --> 00:05:21,100
+can in the demo if you can see a man is
+
+76
+00:05:16,870 --> 00:05:25,480
+working all the cloud in is changing in
+
+77
+00:05:21,100 --> 00:05:29,410
+the sky actually you do not know which
+
+78
+00:05:25,480 --> 00:05:34,270
+direction or what shape will it will it
+
+79
+00:05:29,410 --> 00:05:37,750
+change in next three until you see the
+
+80
+00:05:34,270 --> 00:05:41,470
+next break so it is very hard to model
+
+81
+00:05:37,750 --> 00:05:48,310
+the temporal information and also eta is
+
+82
+00:05:41,470 --> 00:05:51,150
+harder to predict on and so next I will
+
+83
+00:05:48,310 --> 00:05:54,730
+go into the motivation of this paper
+
+84
+00:05:51,150 --> 00:05:58,710
+this papers motivation and methods are
+
+85
+00:05:54,730 --> 00:06:02,590
+mainly depends on several measures
+
+86
+00:05:58,710 --> 00:06:05,800
+followed in the author's idea I put them
+
+87
+00:06:02,590 --> 00:06:07,510
+into three categories and which are the
+
+88
+00:06:05,800 --> 00:06:10,570
+three conditions
+
+89
+00:06:07,510 --> 00:06:14,440
+the first one is only using the previous
+
+90
+00:06:10,570 --> 00:06:18,550
+frames either condition to predict the
+
+91
+00:06:14,440 --> 00:06:20,850
+future video you have two ways to deal
+
+92
+00:06:18,550 --> 00:06:26,140
+with that one is the predate
+
+93
+00:06:20,850 --> 00:06:29,710
+information' instead of predicting the
+
+94
+00:06:26,140 --> 00:06:33,300
+pixel and a second is decompositions of
+
+95
+00:06:29,710 --> 00:06:37,060
+the constant and dynamics of the video
+
+96
+00:06:33,300 --> 00:06:40,180
+like separated the background and
+
+97
+00:06:37,060 --> 00:06:45,070
+foreground and also divided the
+
+98
+00:06:40,180 --> 00:06:48,940
+a video in the content or motion and the
+
+99
+00:06:45,070 --> 00:06:52,600
+second one is using pose especially for
+
+100
+00:06:48,940 --> 00:06:57,130
+the human post information class your
+
+101
+00:06:52,600 --> 00:07:01,120
+previous and frames for generation using
+
+102
+00:06:57,130 --> 00:07:06,070
+the K points sequences or labels of the
+
+103
+00:07:01,120 --> 00:07:12,539
+human pause can tie the generation
+
+104
+00:07:06,070 --> 00:07:18,849
+process and also can make the new
+
+105
+00:07:12,539 --> 00:07:21,699
+generated video related to the action so
+
+106
+00:07:18,849 --> 00:07:28,479
+here is an example of the first category
+
+107
+00:07:21,699 --> 00:07:32,259
+which use only frames as condition the
+
+108
+00:07:28,479 --> 00:07:34,810
+inclusion of that is to also believe the
+
+109
+00:07:32,259 --> 00:07:39,389
+future frame can be transformed by the
+
+110
+00:07:34,810 --> 00:07:42,370
+formal ones so it could provides three
+
+111
+00:07:39,389 --> 00:07:46,330
+transformation predictions which are
+
+112
+00:07:42,370 --> 00:07:50,349
+dynamics edification and the second is
+
+113
+00:07:46,330 --> 00:07:55,380
+the convolution and the last is a final
+
+114
+00:07:50,349 --> 00:07:58,720
+transformation using the three cans of
+
+115
+00:07:55,380 --> 00:08:01,539
+transformation pixel-by-pixel you will
+
+116
+00:07:58,720 --> 00:08:02,760
+gather the future free from the previous
+
+117
+00:08:01,539 --> 00:08:06,669
+ones
+
+118
+00:08:02,760 --> 00:08:10,720
+here are the examples of the condition
+
+119
+00:08:06,669 --> 00:08:14,800
+to which you human posts first of all
+
+120
+00:08:10,720 --> 00:08:18,280
+they both use the posting a summation to
+
+121
+00:08:14,800 --> 00:08:23,460
+generate human posts and then translate
+
+122
+00:08:18,280 --> 00:08:27,699
+the posts into the images as you can see
+
+123
+00:08:23,460 --> 00:08:31,289
+the upper ones is a little bit different
+
+124
+00:08:27,699 --> 00:08:35,140
+from the second it has a model to
+
+125
+00:08:31,289 --> 00:08:39,430
+predict the future posts for generated
+
+126
+00:08:35,140 --> 00:08:43,089
+the future frames of a video the second
+
+127
+00:08:39,430 --> 00:08:48,300
+one is using the same post information
+
+128
+00:08:43,089 --> 00:08:51,700
+to transform e to another video so
+
+129
+00:08:48,300 --> 00:08:53,350
+another new video to generated the new
+
+130
+00:08:51,700 --> 00:08:57,190
+video
+
+131
+00:08:53,350 --> 00:09:01,570
+and so from the previous matters you
+
+132
+00:08:57,190 --> 00:09:06,370
+that predict the transformation will be
+
+133
+00:09:01,570 --> 00:09:09,839
+better than predict the pixels and the
+
+134
+00:09:06,370 --> 00:09:13,470
+second if we can keep composed the
+
+135
+00:09:09,839 --> 00:09:18,759
+compliments like background foreground
+
+136
+00:09:13,470 --> 00:09:22,089
+motion and the constant will have will
+
+137
+00:09:18,759 --> 00:09:26,050
+be helpful for the generating and second
+
+138
+00:09:22,089 --> 00:09:29,220
+using the key points specifically for
+
+139
+00:09:26,050 --> 00:09:36,610
+using the human pose will be very
+
+140
+00:09:29,220 --> 00:09:40,509
+helpful so the authors use the capo key
+
+141
+00:09:36,610 --> 00:09:42,009
+point guidance to generate to transform
+
+142
+00:09:40,509 --> 00:09:44,500
+the original three
+
+143
+00:09:42,009 --> 00:09:45,839
+and the second they use they separated
+
+144
+00:09:44,500 --> 00:09:51,819
+the background and the foreground
+
+145
+00:09:45,839 --> 00:09:55,120
+objects too and to generate a translated
+
+146
+00:09:51,819 --> 00:09:57,940
+image and at last they generated the
+
+147
+00:09:55,120 --> 00:10:03,459
+class conditional key points in a
+
+148
+00:09:57,940 --> 00:10:06,639
+supervisor supervisor so here is the
+
+149
+00:10:03,459 --> 00:10:09,970
+condition 3 which is our paper it
+
+150
+00:10:06,639 --> 00:10:13,209
+belongs to this category they use post
+
+151
+00:10:09,970 --> 00:10:17,079
+information and they use previous frame
+
+152
+00:10:13,209 --> 00:10:19,899
+and also they use action labels but they
+
+153
+00:10:17,079 --> 00:10:26,699
+do this post information opposed
+
+154
+00:10:19,899 --> 00:10:31,269
+generated in in an unsupervised way so
+
+155
+00:10:26,699 --> 00:10:36,220
+here um finally we will get into the
+
+156
+00:10:31,269 --> 00:10:42,149
+overview of our framework this measured
+
+157
+00:10:36,220 --> 00:10:46,980
+our status stack expected with many
+
+158
+00:10:42,149 --> 00:10:50,560
+advanced advanced master English views
+
+159
+00:10:46,980 --> 00:10:53,860
+their method contains two stage two
+
+160
+00:10:50,560 --> 00:11:02,589
+stages the first one is to detect the
+
+161
+00:10:53,860 --> 00:11:05,639
+key points of moving object and and the
+
+162
+00:11:02,589 --> 00:11:05,639
+Preedy - the
+
+163
+00:11:05,900 --> 00:11:12,530
+and a predict the future motion as the
+
+164
+00:11:08,270 --> 00:11:16,250
+sequence of key points then the included
+
+165
+00:11:12,530 --> 00:11:19,910
+free and can be translate through the
+
+166
+00:11:16,250 --> 00:11:23,810
+future cream by these key points so it
+
+167
+00:11:19,910 --> 00:11:26,330
+will contain story neural network in the
+
+168
+00:11:23,810 --> 00:11:29,030
+offering work the first one is a key
+
+169
+00:11:26,330 --> 00:11:32,840
+point detector and the second one is a
+
+170
+00:11:29,030 --> 00:11:35,600
+motion generator and the last is image
+
+171
+00:11:32,840 --> 00:11:39,710
+translator as you can see from this
+
+172
+00:11:35,600 --> 00:11:43,370
+figure the framework is highly depended
+
+173
+00:11:39,710 --> 00:11:46,040
+on the key point detector because the
+
+174
+00:11:43,370 --> 00:11:50,240
+following two neural network will
+
+175
+00:11:46,040 --> 00:11:56,270
+directly take the output of the key
+
+176
+00:11:50,240 --> 00:12:00,110
+point detector as well input so and also
+
+177
+00:11:56,270 --> 00:12:03,140
+so the main novelty of this paper is to
+
+178
+00:12:00,110 --> 00:12:06,380
+change the K point detector it in an
+
+179
+00:12:03,140 --> 00:12:10,300
+unsupervised manner and the other two
+
+180
+00:12:06,380 --> 00:12:15,830
+modules are is similar with the previous
+
+181
+00:12:10,300 --> 00:12:20,030
+method so first of all let's go into
+
+182
+00:12:15,830 --> 00:12:24,470
+details about how they detect the key
+
+183
+00:12:20,030 --> 00:12:26,840
+point in an unsupervised manners first
+
+184
+00:12:24,470 --> 00:12:29,920
+of all this matters and learning the key
+
+185
+00:12:26,840 --> 00:12:36,290
+point detector with the image translator
+
+186
+00:12:29,920 --> 00:12:39,850
+and it will generate a image and
+
+187
+00:12:36,290 --> 00:12:44,210
+background mask instead of the
+
+188
+00:12:39,850 --> 00:12:47,300
+translated image directly then it will
+
+189
+00:12:44,210 --> 00:12:50,090
+use will use the reference image
+
+190
+00:12:47,300 --> 00:12:54,290
+synthesis and the synthesis image and
+
+191
+00:12:50,090 --> 00:12:58,760
+the background mark so mostly to smooth
+
+192
+00:12:54,290 --> 00:13:04,520
+using the list function and we will
+
+193
+00:12:58,760 --> 00:13:07,550
+smoothly blending the blending the mask
+
+194
+00:13:04,520 --> 00:13:14,529
+the background in the image and the
+
+195
+00:13:07,550 --> 00:13:17,379
+translated to the new synthesis image
+
+196
+00:13:14,529 --> 00:13:23,309
+and also the smooth blending idea is not
+
+197
+00:13:17,379 --> 00:13:23,309
+new but the effort effect is very good
+
+198
+00:13:23,759 --> 00:13:32,549
+so as you can see there are three
+
+199
+00:13:27,399 --> 00:13:36,549
+equations under the key point detector I
+
+200
+00:13:32,549 --> 00:13:40,599
+will we are going to details later but
+
+201
+00:13:36,549 --> 00:13:45,639
+first of all I want to know why do we
+
+202
+00:13:40,599 --> 00:13:47,969
+need generator the key point the there
+
+203
+00:13:45,639 --> 00:13:51,339
+are two reasons the first of all
+
+204
+00:13:47,969 --> 00:13:54,789
+following the idea in the everybody
+
+205
+00:13:51,339 --> 00:13:58,899
+dance now the post information is very
+
+206
+00:13:54,789 --> 00:14:03,959
+important to generate the nature within
+
+207
+00:13:58,899 --> 00:14:09,549
+the reasonable and action related video
+
+208
+00:14:03,959 --> 00:14:14,109
+and secondly doing it in an unsupervised
+
+209
+00:14:09,549 --> 00:14:18,309
+way which which can make us extend our
+
+210
+00:14:14,109 --> 00:14:21,699
+scope not only focus on the human action
+
+211
+00:14:18,309 --> 00:14:26,079
+but also other objects key points is
+
+212
+00:14:21,699 --> 00:14:29,859
+more general and also to generate the
+
+213
+00:14:26,079 --> 00:14:36,459
+post post labels for each video
+
+214
+00:14:29,859 --> 00:14:40,179
+each frames it cost aloud so so the
+
+215
+00:14:36,459 --> 00:14:45,579
+novelty of the unsupervised key point
+
+216
+00:14:40,179 --> 00:14:48,279
+and detector is very important so in a
+
+217
+00:14:45,579 --> 00:14:52,409
+high level idea the master takes two
+
+218
+00:14:48,279 --> 00:14:57,249
+frames from same single video as
+
+219
+00:14:52,409 --> 00:15:02,859
+improved and it output either the output
+
+220
+00:14:57,249 --> 00:15:06,539
+is a trans translated image so during
+
+221
+00:15:02,859 --> 00:15:11,619
+this precise first we translate the
+
+222
+00:15:06,539 --> 00:15:16,269
+right reference image to the blue one if
+
+223
+00:15:11,619 --> 00:15:19,709
+our synthetic image is more close to the
+
+224
+00:15:16,269 --> 00:15:24,069
+target that means all the natural
+
+225
+00:15:19,709 --> 00:15:28,010
+captures the dynamics changes between
+
+226
+00:15:24,069 --> 00:15:30,760
+these two images and also
+
+227
+00:15:28,010 --> 00:15:37,670
+we can generate the key points
+
+228
+00:15:30,760 --> 00:15:41,270
+automatically during this precise so to
+
+229
+00:15:37,670 --> 00:15:46,460
+make the translated image more realistic
+
+230
+00:15:41,270 --> 00:15:49,550
+more close closer to the target the
+
+231
+00:15:46,460 --> 00:15:52,010
+author using the adversary laws and
+
+232
+00:15:49,550 --> 00:15:56,960
+perceptual laws to construing the
+
+233
+00:15:52,010 --> 00:16:03,110
+network and to lend the dynamics of the
+
+234
+00:15:56,960 --> 00:16:05,570
+two images because we know that the
+
+235
+00:16:03,110 --> 00:16:08,780
+detecting the key point is actually
+
+236
+00:16:05,570 --> 00:16:12,710
+finding the code Ian's code unit
+
+237
+00:16:08,780 --> 00:16:16,430
+coordinates of the activity points in
+
+238
+00:16:12,710 --> 00:16:19,520
+the future map now we do not have the
+
+239
+00:16:16,430 --> 00:16:23,840
+ground truth coordinates for training
+
+240
+00:16:19,520 --> 00:16:26,990
+how do we generate the coordinating and
+
+241
+00:16:23,840 --> 00:16:31,340
+unsupervised way and how do we calculate
+
+242
+00:16:26,990 --> 00:16:34,910
+the coordinates X Y of the key points
+
+243
+00:16:31,340 --> 00:16:38,750
+during this method and also maintaining
+
+244
+00:16:34,910 --> 00:16:42,230
+the definition very different from the
+
+245
+00:16:38,750 --> 00:16:45,740
+post estimation method which just pick
+
+246
+00:16:42,230 --> 00:16:49,400
+up the most activity activity point
+
+247
+00:16:45,740 --> 00:16:53,420
+which means using like a max pooling or
+
+248
+00:16:49,400 --> 00:16:57,770
+an MS in each channel to pick up one
+
+249
+00:16:53,420 --> 00:17:02,450
+point to represent the the coordinates
+
+250
+00:16:57,770 --> 00:17:05,360
+of this key point here is the user trick
+
+251
+00:17:02,450 --> 00:17:09,800
+which use the idea which based on the
+
+252
+00:17:05,360 --> 00:17:14,000
+idea of the attention let's make an
+
+253
+00:17:09,800 --> 00:17:17,839
+example to make this site calculating
+
+254
+00:17:14,000 --> 00:17:21,079
+the coordinates more clear assume that
+
+255
+00:17:17,839 --> 00:17:24,140
+we want to calculate the x coordinate of
+
+256
+00:17:21,079 --> 00:17:28,820
+this key point suppose our feature map
+
+257
+00:17:24,140 --> 00:17:32,540
+have a size of 10 by 10 first of all we
+
+258
+00:17:28,820 --> 00:17:36,040
+do the reduce mean along the y axis so
+
+259
+00:17:32,540 --> 00:17:39,470
+we can get a sebacean vector after
+
+260
+00:17:36,040 --> 00:17:41,539
+softmax we may get a vector that
+
+261
+00:17:39,470 --> 00:17:44,629
+contains neither rules
+
+262
+00:17:41,539 --> 00:17:48,229
+and only one activated point with your
+
+263
+00:17:44,629 --> 00:17:54,409
+value one let's assume that it added the
+
+264
+00:17:48,229 --> 00:17:58,039
+position 10 so then we do the matrix
+
+265
+00:17:54,409 --> 00:18:01,879
+multiplication of the coordinate and the
+
+266
+00:17:58,039 --> 00:18:05,149
+and the end of the Tibetan vectors and
+
+267
+00:18:01,879 --> 00:18:09,289
+the coordinates is ranging from minus
+
+268
+00:18:05,149 --> 00:18:14,169
+one to one because there are nine zeros
+
+269
+00:18:09,289 --> 00:18:14,169
+and only one in the sea between vectors
+
+270
+00:18:14,320 --> 00:18:21,559
+so after we map multiplication these two
+
+271
+00:18:17,929 --> 00:18:24,769
+vectors we will get a zeros in the
+
+272
+00:18:21,559 --> 00:18:30,399
+coordinating vector and only one in the
+
+273
+00:18:24,769 --> 00:18:35,210
+in in this evaporator right so our
+
+274
+00:18:30,399 --> 00:18:37,970
+coordinate of X will be 1 so what if
+
+275
+00:18:35,210 --> 00:18:40,220
+after the soft maps are acting with
+
+276
+00:18:37,970 --> 00:18:45,649
+activate points appear out of the
+
+277
+00:18:40,220 --> 00:18:50,179
+position 0 then what the coordinates we
+
+278
+00:18:45,649 --> 00:18:55,940
+will obtain so we will gather the manage
+
+279
+00:18:50,179 --> 00:19:00,139
+1 right so we will get so after
+
+280
+00:18:55,940 --> 00:19:03,259
+calculating the X we do the same same
+
+281
+00:19:00,139 --> 00:19:05,749
+thing with Y actives and then
+
+282
+00:19:03,259 --> 00:19:13,179
+concatenative we will gather these key
+
+283
+00:19:05,749 --> 00:19:19,580
+points and the previous matters are many
+
+284
+00:19:13,179 --> 00:19:23,169
+directly regress the XY coordinates
+
+285
+00:19:19,580 --> 00:19:27,229
+it does not contains a Gaussian function
+
+286
+00:19:23,169 --> 00:19:32,389
+this Gaussian function is a step 3 in
+
+287
+00:19:27,229 --> 00:19:40,249
+the key point detector because just
+
+288
+00:19:32,389 --> 00:19:43,460
+regress XY coordinates does not perform
+
+289
+00:19:40,249 --> 00:19:48,320
+as well as generating a Gaussian hit met
+
+290
+00:19:43,460 --> 00:19:51,460
+and why because it is extremely non
+
+291
+00:19:48,320 --> 00:19:55,220
+million precise to make the network
+
+292
+00:19:51,460 --> 00:19:58,130
+networks output two dimensionally
+
+293
+00:19:55,220 --> 00:20:01,340
+coordinates to autumn eyes the name
+
+294
+00:19:58,130 --> 00:20:05,560
+precise directory and the lost function
+
+295
+00:20:01,340 --> 00:20:08,390
+has a week constraint on the weight and
+
+296
+00:20:05,560 --> 00:20:12,530
+the using the Gaussian function to
+
+297
+00:20:08,390 --> 00:20:16,570
+generate a human map we makes Network
+
+298
+00:20:12,530 --> 00:20:20,750
+fully convolutional and second the
+
+299
+00:20:16,570 --> 00:20:23,510
+corresponding heat map of an image has a
+
+300
+00:20:20,750 --> 00:20:26,570
+correlation between key points which can
+
+301
+00:20:23,510 --> 00:20:30,170
+be used to gather the network for Lily
+
+302
+00:20:26,570 --> 00:20:32,990
+and a third one we can kept we can
+
+303
+00:20:30,170 --> 00:20:35,570
+capture the contrast between the
+
+304
+00:20:32,990 --> 00:20:37,820
+foreground and background and it can
+
+305
+00:20:35,570 --> 00:20:42,980
+also be used to gather the nanoworld
+
+306
+00:20:37,820 --> 00:20:45,380
+tool in that it will trigger motion
+
+307
+00:20:42,980 --> 00:20:49,150
+generator for generating the future
+
+308
+00:20:45,380 --> 00:20:54,040
+frames key points the input will be in
+
+309
+00:20:49,150 --> 00:20:57,200
+initial K point and actual action label
+
+310
+00:20:54,040 --> 00:21:00,170
+the ground shoes of the future frames
+
+311
+00:20:57,200 --> 00:21:03,850
+key point is generated by the previous
+
+312
+00:21:00,170 --> 00:21:08,980
+key point detector and is it built and
+
+313
+00:21:03,850 --> 00:21:12,680
+conditional a big variation auto encoder
+
+314
+00:21:08,980 --> 00:21:19,880
+framework and also apply anniversary
+
+315
+00:21:12,680 --> 00:21:23,840
+chaining step and here is the data side
+
+316
+00:21:19,880 --> 00:21:26,600
+that is using in this paper the first of
+
+317
+00:21:23,840 --> 00:21:29,420
+all is a ping action which is a human
+
+318
+00:21:26,600 --> 00:21:31,610
+sports action the total number of the
+
+319
+00:21:29,420 --> 00:21:34,730
+videos in two thousand and three hundred
+
+320
+00:21:31,610 --> 00:21:40,630
+twenty six and number of classes is
+
+321
+00:21:34,730 --> 00:21:43,880
+fifteen and secondly using only UVA Nemo
+
+322
+00:21:40,630 --> 00:21:45,680
+data site it contains one thousand and
+
+323
+00:21:43,880 --> 00:21:49,490
+two hundred thirty-three thirty-four
+
+324
+00:21:45,680 --> 00:21:52,280
+videos of the smiling faces which is
+
+325
+00:21:49,490 --> 00:21:56,890
+Billa splitted into one thousand and one
+
+326
+00:21:52,280 --> 00:22:00,920
+hundred King reduce for training and 124
+
+327
+00:21:56,890 --> 00:22:04,670
+evaluation as I mentioned before this
+
+328
+00:22:00,920 --> 00:22:07,910
+method can not only be limited on human
+
+329
+00:22:04,670 --> 00:22:08,770
+action because of the unsupervised
+
+330
+00:22:07,910 --> 00:22:11,890
+manner
+
+331
+00:22:08,770 --> 00:22:15,460
+of the key point detector it can detect
+
+332
+00:22:11,890 --> 00:22:23,080
+not only the humans key points but also
+
+333
+00:22:15,460 --> 00:22:28,330
+the other objects motions so they use
+
+334
+00:22:23,080 --> 00:22:32,290
+the MGF to evaluate their ideas and they
+
+335
+00:22:28,330 --> 00:22:35,290
+contains the video of the cartoon animal
+
+336
+00:22:32,290 --> 00:22:39,550
+characters simply working or running on
+
+337
+00:22:35,290 --> 00:22:43,390
+that colored background for this data
+
+338
+00:22:39,550 --> 00:22:46,690
+size now 900 videos are used for
+
+339
+00:22:43,390 --> 00:22:53,680
+training and 100 videos are useful
+
+340
+00:22:46,690 --> 00:22:56,470
+evaluation and as previous paper we talk
+
+341
+00:22:53,680 --> 00:23:00,900
+about the image about the image to this
+
+342
+00:22:56,470 --> 00:23:05,590
+we have already seen the PSLRA and
+
+343
+00:23:00,900 --> 00:23:09,160
+iodine which are both the measurement of
+
+344
+00:23:05,590 --> 00:23:12,810
+the quality quality of the image and
+
+345
+00:23:09,160 --> 00:23:16,990
+today I will introduce two measurements
+
+346
+00:23:12,810 --> 00:23:21,370
+one is the inception score and the other
+
+347
+00:23:16,990 --> 00:23:25,000
+is frustrated inception distance the
+
+348
+00:23:21,370 --> 00:23:28,720
+inception score is using an image night
+
+349
+00:23:25,000 --> 00:23:33,700
+printing inception with three network to
+
+350
+00:23:28,720 --> 00:23:37,570
+classify the generated image if it is if
+
+351
+00:23:33,700 --> 00:23:41,350
+it is more realistic the distribution of
+
+352
+00:23:37,570 --> 00:23:44,100
+the output probability after the last
+
+353
+00:23:41,350 --> 00:23:48,520
+layer will be more sharp
+
+354
+00:23:44,100 --> 00:23:52,180
+however this matter highly depends on
+
+355
+00:23:48,520 --> 00:23:56,380
+the image night and it does not consider
+
+356
+00:23:52,180 --> 00:24:00,580
+the real training site you will use so
+
+357
+00:23:56,380 --> 00:24:06,670
+they propose another researchers propose
+
+358
+00:24:00,580 --> 00:24:11,020
+a very inception distance to tackle this
+
+359
+00:24:06,670 --> 00:24:14,950
+problem it will calculate the distance
+
+360
+00:24:11,020 --> 00:24:18,820
+between the real and fake images in a
+
+361
+00:24:14,950 --> 00:24:21,900
+future level instead of the classifying
+
+362
+00:24:18,820 --> 00:24:26,190
+level so it is comparing
+
+363
+00:24:21,900 --> 00:24:32,220
+the training image with our generated
+
+364
+00:24:26,190 --> 00:24:34,920
+image which make more sense it is paper
+
+365
+00:24:32,220 --> 00:24:38,310
+the using the frustrated video distance
+
+366
+00:24:34,920 --> 00:24:41,640
+which is that the expansion of the I Phi
+
+367
+00:24:38,310 --> 00:24:44,970
+D the lower scores means the generates
+
+368
+00:24:41,640 --> 00:24:48,180
+video is closer to the real training
+
+369
+00:24:44,970 --> 00:24:53,160
+video as you can see there matters
+
+370
+00:24:48,180 --> 00:24:57,510
+achieve the street of art comparing with
+
+371
+00:24:53,160 --> 00:25:00,810
+the three baseline and also the also
+
+372
+00:24:57,510 --> 00:25:03,870
+provides the action accuracy results
+
+373
+00:25:00,810 --> 00:25:07,440
+using their motion to nature and also
+
+374
+00:25:03,870 --> 00:25:12,320
+the data user survey to choose they'll
+
+375
+00:25:07,440 --> 00:25:15,720
+generally the video is more realistic so
+
+376
+00:25:12,320 --> 00:25:20,430
+now let's take a look at each quality
+
+377
+00:25:15,720 --> 00:25:25,680
+result among the serrated effect as you
+
+378
+00:25:20,430 --> 00:25:28,410
+can see the result is closer to the real
+
+379
+00:25:25,680 --> 00:25:32,150
+video sequences with creation sequences
+
+380
+00:25:28,410 --> 00:25:35,880
+and as a post they generated actually
+
+381
+00:25:32,150 --> 00:25:39,350
+capture the motion generation as well as
+
+382
+00:25:35,880 --> 00:25:45,840
+you can see in the pitch lab measured
+
+383
+00:25:39,350 --> 00:25:50,820
+their post is not clear or it's just a
+
+384
+00:25:45,840 --> 00:25:54,090
+blur and here is the result they
+
+385
+00:25:50,820 --> 00:25:57,510
+obtained upon another data site as you
+
+386
+00:25:54,090 --> 00:26:02,730
+can see the smell is smilingly generated
+
+387
+00:25:57,510 --> 00:26:06,420
+is dynamic instead of constant or
+
+388
+00:26:02,730 --> 00:26:10,020
+blurring like the basement did and on
+
+389
+00:26:06,420 --> 00:26:13,110
+the MGF data site their results have a
+
+390
+00:26:10,020 --> 00:26:18,390
+very good resolution compared with other
+
+391
+00:26:13,110 --> 00:26:21,630
+series so here I want to further compare
+
+392
+00:26:18,390 --> 00:26:25,320
+with some images synthesis methods like
+
+393
+00:26:21,630 --> 00:26:29,100
+machine gun or big again as you can see
+
+394
+00:26:25,320 --> 00:26:32,250
+in image synthesis and nowadays state of
+
+395
+00:26:29,100 --> 00:26:35,550
+art methods no matter it is
+
+396
+00:26:32,250 --> 00:26:38,910
+conditionally or not Oh
+
+397
+00:26:35,550 --> 00:26:42,440
+no matter it can get a very impressive
+
+398
+00:26:38,910 --> 00:26:45,960
+result including the resolution and
+
+399
+00:26:42,440 --> 00:26:50,160
+college as you can see we talked about
+
+400
+00:26:45,960 --> 00:26:55,580
+before English again they use only one
+
+401
+00:26:50,160 --> 00:27:01,550
+single natural image so and generate the
+
+402
+00:26:55,580 --> 00:27:05,520
+same distribution but totally different
+
+403
+00:27:01,550 --> 00:27:10,620
+images you know very high level quality
+
+404
+00:27:05,520 --> 00:27:14,510
+and also under class conditions image
+
+405
+00:27:10,620 --> 00:27:18,300
+synthesis the began to generate a very
+
+406
+00:27:14,510 --> 00:27:22,980
+high-resolution image and is and it is
+
+407
+00:27:18,300 --> 00:27:25,050
+very realistic but however in the video
+
+408
+00:27:22,980 --> 00:27:28,080
+generation you can see these two demos
+
+409
+00:27:25,050 --> 00:27:32,130
+the height of the player is constant and
+
+410
+00:27:28,080 --> 00:27:36,540
+the movement is viewed and not realistic
+
+411
+00:27:32,130 --> 00:27:40,110
+and there's a resolution credit quality
+
+412
+00:27:36,540 --> 00:27:43,140
+is pretty slow a quite pretty low the
+
+413
+00:27:40,110 --> 00:27:45,540
+main challenges in distance is as I
+
+414
+00:27:43,140 --> 00:27:49,020
+talked about before is the temporal
+
+415
+00:27:45,540 --> 00:27:53,070
+coherence as I mentioned we still have
+
+416
+00:27:49,020 --> 00:27:56,580
+not announced the impressive temporal
+
+417
+00:27:53,070 --> 00:27:59,340
+information with represent method so it
+
+418
+00:27:56,580 --> 00:28:03,890
+is still a long way to go in the video
+
+419
+00:27:59,340 --> 00:28:06,720
+generation so as a last in this paper we
+
+420
+00:28:03,890 --> 00:28:10,940
+propose an action conditional video
+
+421
+00:28:06,720 --> 00:28:14,250
+prediction approach based on an
+
+422
+00:28:10,940 --> 00:28:16,860
+unsupervised keypoints detections first
+
+423
+00:28:14,250 --> 00:28:20,310
+of all let's attack the key points from
+
+424
+00:28:16,860 --> 00:28:23,280
+an input image and secondly they will
+
+425
+00:28:20,310 --> 00:28:26,940
+generate a sequence of future key points
+
+426
+00:28:23,280 --> 00:28:29,700
+of the given action category
+
+427
+00:28:26,940 --> 00:28:34,650
+at last they will translate each key
+
+428
+00:28:29,700 --> 00:28:38,570
+point and frame into a target RGB image
+
+429
+00:28:34,650 --> 00:28:42,090
+the main contribution is we provide an
+
+430
+00:28:38,570 --> 00:28:44,700
+unsupervised keepo indicator which can
+
+431
+00:28:42,090 --> 00:28:46,910
+be general and have no constraints of
+
+432
+00:28:44,700 --> 00:28:49,720
+the data fact so
+
+433
+00:28:46,910 --> 00:28:49,720
+thank you everyone
+

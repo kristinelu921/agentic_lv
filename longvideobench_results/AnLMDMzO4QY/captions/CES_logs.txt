@@ -1,0 +1,26 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Devonna (Woman with brown skin and black hair): Description: A woman wearing a white shirt, denim overalls, and a black apron with "Butter Bakery" written on it, large silver hoop earrings, and a silver necklace.
+Boy (Young boy with dark skin and short black hair): Description: A young boy wearing a white T-shirt and a black apron featuring the "Butter Bakery" logo.
+
+SCENES:
+Scene 1 (Kitchen): Description: A kitchen with dark wood cabinets, granite countertop, and stainless steel appliances. [1-8]
+Scene 2 (Display of Cookies): Description: A display of cookies on a wire rack and a baking sheet. [9-12, 19-23, 36-37, 185-190, 205-214, 219-222]
+Scene 3 (Kitchen Counter): Description: A kitchen counter with various ingredients and utensils. [13-14, 41-78, 82-101, 107-123, 129-130, 135-138, 146-153, 158-184]
+Scene 4 (Title Card): Description: A title card with the text "How To Make: Heath Bar Cookies". [38-39]
+Scene 5 (End Screen): Description: A light blue background with the text "WATCH MORE" and "Click To SUBSCRIBE". [242-252]
+Scene 6 (Tasty Kitchenware Advertisement): Description: A graphic advertisement for Tasty Kitchenware. [253-262]
+
+EVENTS:
+Event 1 (Preparing Cookie Dough): Description: A person is preparing cookie dough by mixing ingredients in a large glass bowl. [41-78]
+Event 2 (Scooping Cookie Dough): Description: A person is scooping cookie dough onto a baking sheet lined with parchment paper. [162-184]
+Event 3 (Baking Cookies): Description: Cookies are being baked in the oven. [185-190]
+Event 4 (Displaying Finished Cookies): Description: The finished cookies are being displayed on a baking sheet and a wire rack. [205-214, 219-222]
+Event 5 (Tasting Cookies): Description: A woman and a boy are standing in the kitchen, holding and eating cookies. [223-224]
+
+================================================================================
+Generated at: 2025-12-05 09:29:11
+================================================================================

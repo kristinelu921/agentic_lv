@@ -1,0 +1,27 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+YEONJUN: Description: Young man with dark hair, wearing a black jacket or shirt, performing on stage.
+TAEHYUN: Description: Young man with dark hair, wearing a black cap and jacket, featured in a promotional graphic.
+SOOBIN: Description: Young man with dark hair, bandaged finger, looking directly at the camera.
+Member with blue hair: Description: Young man with light blue or grayish-blue hair, performing on stage with a black hoodie.
+Member with gray hair: Description: Young man with short gray or grayish-blue hair, performing on stage.
+Member with blond hair: Description: Young man with short blond hair, wearing a black shirt.
+
+SCENES:
+Scene 1 (K-pop Performance Stage): Description: A stage with a blue-lit backdrop, spotlights, and large screens displaying abstract designs or patterns. [1-120]
+Scene 2 (Futuristic/ Cosmic Stage): Description: A stage with a futuristic or cosmic-themed backdrop, featuring blue and purple hues, pyrotechnics, and large screens displaying psychedelic patterns. [61-107]
+Scene 3 (Ice-themed Stage): Description: A stage with an ice or icy landscape-themed backdrop, featuring blue lights and large screens displaying an abstract, icy graphic. [110-116]
+Scene 4 (Purple-lit Stage): Description: A stage with a purple-lit backdrop, featuring yellow fireworks and sparks. [167-180]
+
+EVENTS:
+Event 1 (Individual Performances): Description: Individual members of the K-pop group performing solo on stage, singing into microphones. [1-20]
+Event 2 (Choreographed Dance Routine): Description: The K-pop group performing a synchronized dance routine on a circular stage with bright lights and pyrotechnics. [20-120]
+Event 3 (Energetic Dance Performance): Description: The K-pop group performing an energetic dance routine on a stage with a futuristic or cosmic-themed backdrop. [121-159]
+Event 4 (Dynamic Stage Presence): Description: Individual members showcasing their dynamic stage presence, with gestures, facial expressions, and interactions with the audience. [160-190]
+
+================================================================================
+Generated at: 2025-12-05 09:16:05
+================================================================================

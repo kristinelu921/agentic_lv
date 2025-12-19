@@ -1,0 +1,48 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Woman in blue/black and white striped dress): Description: Dark-skinned woman wearing a navy/blue and white horizontally striped dress/shirt, seen working at a white/marble kitchen countertop with a red and white striped mug, glass bowl, lemon, and other small kitchen tools. Frequently mixing, pouring, cutting, and squeezing ingredients.
+
+SCENES:
+Scene 1 (Modern Home Kitchen Countertop): Description: Indoor home kitchen with white/marble countertop, wooden cabinets, microwave, decorative signs (e.g., “Mum”, “STEPS”), and typical kitchen items. A red and white striped mug, lemon, glass bowl, and kettle/utensils appear on the counter. [~frame_0002–frame_0035]
+
+EVENTS:
+Event 1 (Stirring Mixture in Glass Bowl): Description: Person 1 stands at the kitchen counter stirring a light brown mixture in a glass bowl with a spoon on a white countertop. [~frame_0002]
+
+Event 2 (Preparing Mug and Ingredients on Counter): Description: Person 1 stands behind the counter with a red and white striped mug, a glass bowl, and a lemon arranged on the surface, setting up ingredients. [~frame_0003]
+
+Event 3 (Pouring Hot Water into Mug from Kettle): Description: Person 1 pours hot water from a black electric kettle into a red and white striped mug on the white countertop. [~frame_0004]
+
+Event 4 (Pouring Dark Liquid into Mug): Description: Person 1 pours a dark liquid from a kettle into the red and white striped mug on the kitchen counter; a lemon, a bowl of white powder, and a “STEPS” word sign are visible. [~frame_0008]
+
+Event 5 (Pouring Liquid with Ladle into Mug): Description: Person 1 uses a black ladle to pour liquid into the red and white striped mug on a marble countertop beside a glass bowl and a lemon. [~frame_0010]
+
+Event 6 (Standing with Mug, Bowl, and Lemon Setup): Description: Person 1 stands at the kitchen counter with the red and white striped mug, glass bowl, and lemon, near cabinets with a microwave and a “Mum” sign visible. [~frame_0012]
+
+Event 7 (Holding Mug and Reaching into Bowl): Description: Person 1 holds the red and white mug in the left hand while using a utensil in the right hand to reach into the glass bowl on the counter. [~frame_0016]
+
+Event 8 (Stirring Mug with Spoon): Description: Person 1 stirs the contents of the red and white striped mug with a spoon while holding the mug with the other hand on a white countertop. [~frame_0017]
+
+Event 9 (Lemon-Based Preparation Setup): Description: Person 1 stands behind the marble kitchen counter with the red and white mug, glass bowl of light brown substance, and a whole lemon, indicating preparation of a lemon-based mixture. [~frame_0019]
+
+Event 10 (Sprinkling Brown Powder into Mug): Description: Person 1 sprinkles some brown powder from her hand into the red and white mug on the counter next to a clear glass bowl containing a beige substance and a lemon. [~frame_0021]
+
+Event 11 (Idle/Presentation with Mug and Lemon): Description: Person 1 stands in the kitchen with the red and white striped mug and a lemon on the counter, likely between steps or presenting ingredients. [~frame_0024]
+
+Event 12 (Cutting Lemon with Knife): Description: Person 1 uses a black-handled knife to cut a lemon on a white marble countertop. [~frame_0026–frame_0027]
+
+Event 13 (Grating Lemon): Description: Person 1 uses a metal grater to grate a lemon on a glass cutting board placed on the counter. [~frame_0029]
+
+Event 14 (Slicing Lemon on Glass Board): Description: Person 1 slices a whole lemon with a knife on a glass cutting board on the kitchen counter. [~frame_0030]
+
+Event 15 (Squeezing Lemon into Mug): Description: Person 1 uses a hand-held lemon squeezer to squeeze lemon juice into the red and white mug (which contains a spoon) on a white countertop, with a glass bowl, another lemon, and clothespins nearby. [~frame_0031]
+
+Event 16 (Handling Letter Pieces “DATE”): Description: Person 1 picks up letters that spell out “DATE” from the white marble countertop, possibly arranging decorative text. [~frame_0032]
+
+Event 17 (Standing with Prepared Items): Description: Person 1 stands in the kitchen with a red mug, a lemon, and a bowl on the counter, likely summarizing or transitioning between recipe steps. [~frame_0035]
+
+================================================================================
+Generated at: 2025-12-05 12:50:00
+================================================================================

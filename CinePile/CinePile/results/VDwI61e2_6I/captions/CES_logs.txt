@@ -1,0 +1,33 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Man with Handgun): Description: Standing in a dark hallway, holding a handgun
+Person 2 (Man with Crowbar): Description: Peering through a window, gripping a crowbar
+Person 3 (Person with Handcuffs): Description: Handcuffed to a door handle
+Person 4 (Woman): Description: Looking shocked and scared in a dark room
+Person 5 (Man with Black Watch): Description: Standing beside a door, wearing a black watch
+Person 6 (Person with Latex Glove): Description: Wearing a green latex glove
+Person 7 (Hooded Figure): Description: Using a laptop on a bedside table in a dark room
+Person 8 (Young Boy): Description: Walking down a dark stairway, holding a flashlight and a small key
+
+SCENES:
+Scene 1 (Dark Room with Green-Tinted Window Blinds): Description: A dark room with green-tinted window blinds, creating an ominous atmosphere [Frame 1]
+Scene 2 (Dark Hallway): Description: A dark hallway with a person holding a handgun [Frame 13]
+Scene 3 (Room with Window): Description: A room with a window, where a man is peering through with a crowbar [Frame 19]
+Scene 4 (Dark Room with Door): Description: A dark room with a door, where a person is attempting to open it with handcuffs [Frame 14]
+Scene 5 (Dimly Lit Room): Description: A dimly lit room with a woman looking shocked and scared [Frame 53]
+Scene 6 (Bedroom): Description: A dark bedroom with a person lying on a bed [Frame 50]
+Scene 7 (Stairway): Description: A dark stairway with a young boy walking down, holding a flashlight and a small key [Frame 100]
+Scene 8 (Hospital Room): Description: A hospital room with a person lying on a bed and an electrocardiogram monitor attached [Frame 72]
+
+EVENTS:
+Event 1 (Breaking into a House): Description: A person is breaking into a house through a door with multiple panes [Frame 26]
+Event 2 (Opening a Door with Handcuffs): Description: A person is attempting to open a door using handcuffs as lock-picking tools [Frame 14]
+Event 3 (Searching a Room): Description: A person is searching a dark room, possibly for something or someone [Frame 71]
+Event 4 (Lying on a Bed): Description: A person is lying on a bed in a dark room, possibly sleeping or injured [Frame 50]
+
+================================================================================
+Generated at: 2025-11-25 09:39:44
+================================================================================

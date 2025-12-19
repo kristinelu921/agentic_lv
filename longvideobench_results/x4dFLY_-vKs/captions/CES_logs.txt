@@ -1,0 +1,22 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+1. Female News Anchor: Description: A woman with long, wavy brown hair wearing a black top with ruffles and cut-out details.
+2. Male Reporter: Description: A man wearing a black baseball cap and glasses, reporting live from Cape Canaveral, Florida.
+3. Professor Bob Nichol: Description: A man wearing a black baseball cap and glasses, identified as Professor of Astrophysics at the University of Surrey.
+
+SCENES:
+1. News Studio: Description: A television news studio with multiple screens and monitors displaying various images and text. [1-7, 30, 40-46, 178-186]
+2. Launchpad: Description: A rocket launchpad surrounded by greenery and a body of water. [8-29]
+3. Cape Canaveral, Florida: Description: A location with trees and a bright sky where the male reporter is reporting live. [31-39, 47-264]
+
+EVENTS:
+1. Euclid Space Telescope Launch: Description: The launch of the Euclid space telescope on a rocket from Cape Canaveral, Florida. [8-29, 75-177]
+2. Live Reporting: Description: The male reporter is reporting live from Cape Canaveral, Florida, about the launch of the Euclid space telescope. [31-39, 47-264]
+3. Interview with Professor Bob Nichol: Description: Professor Bob Nichol is being interviewed live on BBC News about the launch of the Euclid space telescope. [50-54]
+
+================================================================================
+Generated at: 2025-12-05 09:25:47
+================================================================================

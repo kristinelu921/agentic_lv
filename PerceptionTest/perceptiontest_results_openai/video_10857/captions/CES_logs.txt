@@ -1,0 +1,29 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Tattooed Arm Person): Description: Individual with visible tattoos on left forearm/arm, frequently seen preparing beverages (coffee/tea) and interacting with items on the black kitchen countertop (kettle, mugs, cans, tiles/cards). [Approx. frames 0004, 0012, 0018, 0019]
+Person 2 (Black T-shirt Person): Description: Person wearing a black t-shirt, seen standing at the black countertop holding a wrapped pastry, near a can of condensed milk and a white mug. [Approx. frame 0008]
+Person 3 (Woman in Black Tank Top): Description: Woman wearing a black tank top, seen wiping the kitchen counter near a black mug, can of condensed milk, and jar of cereal. [Approx. frame 0010]
+Person 4 (Patterned Tan Sweater Person): Description: Person wearing a tan sweater with black patterns, pouring water from a silver kettle into a paper cup on the black countertop. [Approx. frame 0017]
+
+SCENES:
+Scene 1 (Black Granite Kitchen Counter with DJ Controller): Description: Modern kitchen with a black granite countertop, silver electric kettle, various cans (condensed milk, yogurt, Pepsi), mugs, jars, utensils, tissue box labeled “Men”, and a DJ controller/mixer in the background; black-and-white tiled backsplash. Main area where beverages (coffee/tea) are prepared and small cards/tiles with words (MEN/MEM/WEM/CURE) are handled. [Approx. frames 0001–0035]
+
+EVENTS:
+Event 1 (Countertop Items Setup): Description: Static views of the kitchen counter populated with spray cheese, jar of chips, mugs, DJ controller, yogurt, kettle, fork, tissue box labeled “Men”. Establishes main workspace. [Approx. frames 0001–0003]
+Event 2 (Card with Letter “M”): Description: Tattooed person stands near the black countertop holding a card with the letter “M” on it. [Approx. frame 0004]
+Event 3 (Induction Cooker Button Press): Description: A person presses a button on an induction cooker in the kitchen. [Approx. frame 0005]
+Event 4 (Word on Countertop – “MEM”/Variants): Description: Person’s hand points or reaches toward white block letters on the black countertop (“MEM”, later “WEM”, “MEN”), surrounded by food items and mugs, indicating some word/game or labeling activity. [Approx. frames 0006, 0023]
+Event 5 (Making Instant Coffee – Pouring Sachet/Sugar): Description: Person opens/empties sachets (instant coffee, sugar) into a white mug near condensed milk, cereal jar, kettle, and other drink-related items on the black countertop. [Approx. frames 0008–0012]
+Event 6 (Pouring Hot Water into Mug/Cup): Description: Multiple shots of people pouring hot water from a silver electric kettle into white mugs or a paper cup on the black countertop, preparing hot beverages. [Approx. frames 0013–0017]
+Event 7 (Stirring Beverage): Description: Tattooed person (and possibly others) stirs liquid (coffee/tea/other drink) in mugs or disposable cups on the black countertop. [Approx. frames 0018–0022, 0030, 0033]
+Event 8 (Cards/tiles Placement on Counter): Description: Person lays out cards and illuminated Scrabble-style tiles on the kitchen countertop, arranging letters to spell “CURE” and handling small purple “Men” cards/coasters. [Approx. frames 0024–0027]
+Event 9 (Adding Powder/Contents to Tea): Description: Person pours contents of a white packet into a white mug containing green tea on the black countertop, near creamer, condensed milk, kettle, and DJ controller. [Approx. frame 0028]
+Event 10 (Business/Card Pickup and Comb Holding): Description: Person picks up a business card from the countertop and in another shot holds a comb while standing near the DJ mixer, with drink items on the counter. [Approx. frames 0031–0032]
+Event 11 (Reaching for Items on Counter): Description: Repeated shots of a hand reaching toward mugs of yellow liquid, snacks, cans, utensils, purple “Men” coaster, and other items on the black countertop. [Approx. frames 0031, 0034–0035]
+
+================================================================================
+Generated at: 2025-12-05 10:38:46
+================================================================================

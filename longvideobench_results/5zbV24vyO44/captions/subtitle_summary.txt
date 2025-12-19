@@ -1,0 +1,458 @@
+=== SUBTITLE TRANSCRIPT ===
+
+[1s-4s]: in machine learning classification
+[3s-7s]: problems are
+[4s-9s]: very common the input is a set of
+[7s-11s]: features and the output is a continuous
+[9s-14s]: value between
+[11s-16s]: 0 and 1 that we interpret as a
+[14s-18s]: probability
+[16s-19s]: but in reality these values aren't
+[18s-23s]: necessarily
+[19s-26s]: reflective of true probability values
+[23s-27s]: now a main question here is well how
+[26s-30s]: does that even happen
+[27s-31s]: well the primary reason is data
+[30s-33s]: imbalance
+[31s-35s]: in problems like fraud detection where
+[33s-37s]: we have a few positive samples
+[35s-38s]: it makes sense to undersample the
+[37s-40s]: negative class or
+[38s-42s]: overweight the positive class if we want
+[40s-44s]: to train a model
+[42s-46s]: we do this so that the model can detect
+[44s-48s]: these positive instances
+[46s-50s]: but as a result the probabilities
+[48s-53s]: returned by the model may be skewed
+[50s-55s]: higher and in order to make sure that
+[53s-58s]: the values reflect true probabilities
+[55s-60s]: then we need to calibrate the model and
+[58s-62s]: we'll see this in code
+[60s-62s]: later on too
+[63s-68s]: now how do we actually calibrate a model
+[66s-70s]: well we train a model as normal as we
+[68s-71s]: usually would for a classification
+[70s-73s]: problem
+[71s-75s]: we then pipe this output and use it to
+[73s-77s]: train a calibration model
+[75s-80s]: with one feature and the corresponding
+[77s-82s]: label here would be the actual label for
+[80s-83s]: the original model 2.
+[82s-85s]: now there are two main types of
+[83s-87s]: calibration methods that are widely used
+[85s-88s]: one of them is plot regression and then
+[87s-90s]: we have isotonic regression
+[88s-92s]: plot regression basically uses a
+[90s-94s]: logistic regressor
+[92s-96s]: and it is better suited for more
+[94s-98s]: simplistic cases
+[96s-100s]: whereas isotonic aggression fits a more
+[98s-102s]: complex piecewise
+[100s-103s]: linear model and can be used to find
+[102s-106s]: more complex
+[103s-107s]: relationships we can try either method
+[106s-109s]: and see how your model works
+[107s-112s]: and depending on the model and also how
+[109s-115s]: your data is as well
+[112s-118s]: now with that primer out of the way
+[115s-119s]: let's get into some code
+[118s-122s]: alrighty now so let's take a look at
+[119s-125s]: some code i opened up a notebook
+[122s-128s]: um installed scikit learn and imported a
+[125s-129s]: bunch of packages from scikit learn so
+[128s-130s]: first of all we have mate classification
+[129s-132s]: which is used to create our
+[130s-134s]: classification data set
+[132s-135s]: i'm just going to be creating dummy data
+[134s-138s]: calibrated classifier cv
+[135s-140s]: actually performs the calibration behind
+[138s-142s]: the scenes that i discussed previously
+[140s-144s]: calibration curve is a good way to
+[142s-147s]: visualize whether
+[144s-147s]: a model is actually calibrated or not or
+[147s-150s]: how
+[147s-153s]: exactly how well a model is calibrated
+[150s-154s]: train test split used to split your data
+[153s-156s]: into training test sets logistic
+[154s-158s]: aggression this is the main
+[156s-159s]: model that we're going to be using for
+[158s-162s]: our dummy data
+[159s-166s]: excuse me roc and auc
+[162s-167s]: score just um it's a metric that is just
+[166s-169s]: going to quantify how well the model is
+[167s-172s]: performing
+[169s-174s]: uh breyer score loss is kind of like
+[172s-176s]: calibration curve where calibration
+[174s-178s]: curve is good to visualize how well a
+[176s-181s]: model is calibrated
+[178s-182s]: visually via graph whereas briar score
+[181s-185s]: loss is good to
+[182s-187s]: determine how well a model is calibrated
+[185s-188s]: via just like a number
+[187s-190s]: and then we have a bunch of other like
+[188s-192s]: common functions right over here
+[190s-195s]: so let's take the first case where we
+[192s-198s]: create a classification data set
+[195s-200s]: with um 10 000 samples and
+[198s-201s]: it's a balanced data set which means
+[200s-203s]: that well
+[201s-205s]: there's equal number of positive and
+[203s-207s]: negative labels and in this data set
+[205s-209s]: we're going to have 10 features
+[207s-210s]: um all of them are going to be
+[209s-212s]: significant they're going to be
+[210s-214s]: important features
+[212s-215s]: now i'm going to be splitting this up in
+[214s-219s]: this cell
+[215s-221s]: into train dev and test sets with an 80
+[219s-223s]: 10 and 10 split
+[221s-224s]: we're using the train set to train the
+[223s-227s]: model the dev set or the
+[224s-228s]: x val and y val we're going to be using
+[227s-230s]: for calibrating the model
+[228s-233s]: and then the tests for actually testing
+[230s-235s]: the model and getting these results
+[233s-237s]: and you can see like just looking at the
+[235s-237s]: distribution of the labels in the train
+[237s-240s]: set
+[237s-241s]: they're pretty even so four since
+[240s-242s]: there's ten thousand samples eight
+[241s-244s]: thousand that
+[242s-245s]: in the train set one thousand evaluation
+[244s-247s]: set and one thousand
+[245s-249s]: test set so in the eight thousand we
+[247s-252s]: have four thousand four thousand
+[249s-254s]: which is about right fifty fifty
+[252s-255s]: so okay let's first consider the
+[254s-257s]: calibrated model case
+[255s-258s]: so right now we're just gonna fit a
+[257s-260s]: logistic regression model
+[258s-262s]: on the training data and then make some
+[260s-264s]: predictions why pred will be basically a
+[262s-265s]: list of probabilities
+[264s-268s]: so if i look at the distribution of
+[265s-271s]: probabilities um you kind of see
+[268s-273s]: like okay half of them are below 47 half
+[271s-276s]: of them are above 47
+[273s-280s]: which kind of makes sense that's correct
+[276s-282s]: um in this case the roc the auc is about
+[280s-284s]: 94.2 percent pretty good model
+[282s-287s]: we'll roll with it the briar's score
+[284s-290s]: loss is 0.0922
+[287s-291s]: now mathematically the brighter score is
+[290s-293s]: the difference between
+[291s-295s]: the test as well as the predicted
+[293s-297s]: probability
+[295s-298s]: squared it's just the average of those
+[297s-301s]: squares and
+[298s-305s]: so as you can see like if it's lower
+[301s-308s]: then that means it's better basically
+[305s-310s]: uh and this little plot is going to be
+[308s-312s]: of the calibration curve
+[310s-315s]: now like i said before this plot just
+[312s-318s]: signifies how well a model is calibrated
+[315s-320s]: um ideally this should be
+[318s-322s]: um it should be very similar to y is
+[320s-324s]: equal to x
+[322s-325s]: uh i'll just explain what probability of
+[324s-328s]: positives and
+[325s-329s]: fraction of positives is so probability
+[328s-332s]: of positives
+[329s-334s]: each of these x-axis is kind of the the
+[332s-335s]: value of the label prediction
+[334s-338s]: probability and
+[335s-339s]: the y-axis is like how many of these
+[338s-342s]: labels are
+[339s-342s]: what percentage of these labels are
+[342s-345s]: actually
+[342s-347s]: you know positive labels which ideally
+[345s-350s]: should be equal
+[347s-351s]: um a good way to though understand what
+[350s-353s]: calibration curve
+[351s-355s]: really does behind the scenes is kind of
+[353s-356s]: just to open the github repo which i
+[355s-359s]: have right over here
+[356s-360s]: of its implementation uh so right now we
+[359s-363s]: passed in
+[360s-364s]: bins is equal to 10 and this default is
+[363s-367s]: five so what it's going to do
+[364s-368s]: is actually take the entire array of
+[367s-371s]: from like zero to one
+[368s-372s]: and just segment it into ten equal parts
+[371s-374s]: which is like
+[372s-375s]: zero to zero point one is one bin zero
+[374s-378s]: point one to zero point two
+[375s-381s]: is another bin and so on and that
+[378s-382s]: happens let me actually put that up
+[381s-384s]: right here in the code
+[382s-386s]: that happens right over here on this
+[384s-388s]: line 875
+[386s-390s]: where we're just creating equal bins and
+[388s-392s]: then what we do
+[390s-393s]: later is that we're going to take all of
+[392s-396s]: the 1000
+[393s-398s]: evaluation examples and just do
+[396s-400s]: and just like put it into the bins where
+[398s-402s]: it where the probability lies so we have
+[400s-404s]: 1000 samples if it lies between 0 and
+[402s-406s]: 0.1 put in the first bin
+[404s-407s]: if it lies between 0 0.1 and 0.2 put in
+[406s-408s]: the second bin
+[407s-410s]: and then what we do is we're going to
+[408s-411s]: count compute whatever was on the x and
+[410s-415s]: the y axis
+[411s-415s]: so prob true right here is basically
+[415s-418s]: saying
+[415s-419s]: what fraction of in each case like what
+[418s-421s]: was the fraction
+[419s-423s]: of samples that were of the positive
+[421s-425s]: class for every single bin
+[423s-427s]: we're gonna compute it and then
+[425s-428s]: prediction probability is like in every
+[427s-429s]: single bin
+[428s-430s]: you know each of them actually
+[429s-432s]: corresponds to a probability value that
+[430s-434s]: was returned by the model
+[432s-436s]: what is the average for each of those
+[434s-438s]: bins now in every case
+[436s-440s]: they should be as close to each other as
+[438s-444s]: possible so which is why
+[440s-445s]: you see like this ideally should be a
+[444s-449s]: straight line
+[445s-451s]: right um and when we actually look here
+[449s-452s]: it kind of does look pretty straight it
+[451s-454s]: almost is like a y is equal to x
+[452s-457s]: which means that the values that are
+[454s-458s]: returned by this logistic regression
+[457s-461s]: function over here
+[458s-462s]: are pretty good yeah they do are
+[461s-466s]: representative
+[462s-467s]: of probabilities or pretty close to that
+[466s-469s]: all right so now that we have the
+[467s-471s]: uncalibrated model set
+[469s-473s]: what happens if we calibrate this
+[471s-475s]: balanced data set
+[473s-478s]: so basically what happens is we take clf
+[475s-479s]: which is the trained classifier and then
+[478s-481s]: we pass it into this calibrated
+[479s-482s]: classifier cv
+[481s-484s]: and what we're doing here is just saying
+[482s-487s]: hey we've already
+[484s-489s]: pre-fit this model class clf so
+[487s-491s]: all we're going to do is apply an
+[489s-494s]: isotonic regression on it
+[491s-495s]: and then calibrate the model and how
+[494s-496s]: we're going to calibrate it is using the
+[495s-500s]: evaluation data which is
+[496s-503s]: another set of like 1000 examples
+[500s-504s]: and so what we're doing here is
+[503s-507s]: we're going to make the predictions
+[504s-508s]: right here with predict proba
+[507s-510s]: and then you can see that the
+[508s-512s]: distribution of like the predictions
+[510s-514s]: of the calibrated model are pretty
+[512s-515s]: similar to what we saw
+[514s-517s]: previously with the train set right up
+[515s-518s]: here so you can see like before it was
+[517s-520s]: like
+[518s-522s]: 0.47 was the median and now it's like
+[520s-523s]: 0.5 which honestly isn't much of a
+[522s-525s]: difference
+[523s-528s]: auc is kind of similar too and the briar
+[525s-532s]: score is very comparable 0.092 which
+[528s-534s]: i think was the same previously it was
+[532s-535s]: so basically calibration doesn't really
+[534s-537s]: do too much here
+[535s-538s]: and yeah we still get you know a curve
+[537s-541s]: that's very similar to y
+[538s-542s]: is equal to x and by the way i think i
+[541s-545s]: have to correct myself
+[542s-546s]: real quick here so this curve when i
+[545s-548s]: think i mentioned
+[546s-550s]: that it was created by only a thousand
+[548s-553s]: samples of the valuation set
+[550s-555s]: um that's wrong it was actually computed
+[553s-556s]: by a thousand samples of the test set
+[555s-558s]: i'm not sure if i clarified that
+[556s-562s]: correctly oh well now you know
+[558s-565s]: this is computed from the test set uh
+[562s-566s]: oh and this is also computed from the
+[565s-568s]: test set as well
+[566s-570s]: because we are calibrating the model and
+[568s-572s]: then we are making predictions via
+[570s-574s]: a test set we're calibrating it using
+[572s-576s]: the valuation set though
+[574s-577s]: but we're making this plot via the test
+[576s-579s]: set
+[577s-581s]: i think i've repeated myself three times
+[579s-582s]: there but that's okay as long as we all
+[581s-584s]: understand
+[582s-585s]: um so yeah basically calibration didn't
+[584s-587s]: really do much
+[585s-588s]: to to this because it's a well-balanced
+[587s-590s]: data set and logistic regression is
+[588s-593s]: pretty good at
+[590s-595s]: returning probabilities now this is like
+[593s-598s]: kind of like an extra thing where
+[595s-600s]: you know i i've just seen where
+[598s-601s]: not a non-so recommended approach of
+[600s-604s]: basically using
+[601s-605s]: your training set to also calibrate your
+[604s-606s]: model
+[605s-608s]: probably not the best approach again
+[606s-611s]: because you're training and calibrating
+[608s-613s]: at the same time
+[611s-615s]: this may lead to certain biases but i've
+[613s-617s]: seen it in certain
+[615s-619s]: tutorials out there so i'm throwing it
+[617s-622s]: out here anyways but it's good
+[619s-625s]: to at least refer all right now
+[622s-626s]: moving on to the unbalanced dataset case
+[625s-628s]: now
+[626s-630s]: these are cases like you know the case
+[628s-631s]: of fraud data where you might have only
+[630s-633s]: a few cases of fraud but like
+[631s-635s]: an abundance of just normal transactions
+[633s-637s]: that occur
+[635s-639s]: so in this case i'm also creating 10 000
+[637s-642s]: examples with 10 features
+[639s-643s]: all of them significant and we have of
+[642s-646s]: these 10 000
+[643s-647s]: 1000 of them are positive and the other
+[646s-650s]: nine thousand of them
+[647s-653s]: are negative samples and
+[650s-654s]: right here i'm kind of doing a split of
+[653s-657s]: train test
+[654s-659s]: and evaluation again eighty ten ten
+[657s-660s]: and you can see here we still have like
+[659s-663s]: a one is to nine uh
+[660s-665s]: one is denied uh ratio which kind of
+[663s-667s]: agrees with the weights that we've given
+[665s-669s]: so kind of representative of what we
+[667s-673s]: would see with like you know
+[669s-675s]: fraud data so like that like we've done
+[673s-677s]: before for the balanced data set case
+[675s-679s]: let's look at what happens if we pass
+[677s-681s]: this into an uncalibrated model
+[679s-682s]: so we'll basically pass into a logistic
+[681s-684s]: regression and what we're doing here is
+[682s-686s]: we're passing in a parameter called
+[684s-688s]: class weight is equal to balanced
+[686s-690s]: what this does is that you know because
+[688s-692s]: it's an unbalanced data set
+[690s-693s]: the positive labels are going to be
+[692s-696s]: weighted like nine times
+[693s-699s]: more than that of the negative labels or
+[696s-703s]: i should say the negative examples
+[699s-703s]: so yeah this is done so that the model
+[703s-706s]: is
+[703s-707s]: better able to pick up on these positive
+[706s-710s]: examples
+[707s-711s]: and is also kind of a requirement so
+[710s-713s]: once we're done there we'll fit the
+[711s-716s]: model we'll make predictions
+[713s-716s]: we see that the aoc is like 90 pretty
+[716s-720s]: good
+[716s-723s]: briar score 0.087 again okay that's fine
+[720s-724s]: um and now when we describe the
+[723s-726s]: predictions though
+[724s-728s]: looking at the predictions of just this
+[726s-731s]: uncalibrated model
+[728s-732s]: we can see that like 50 of them are
+[731s-735s]: under 10
+[732s-737s]: the prediction is under like 10 okay so
+[735s-739s]: this is just something to keep in mind
+[737s-741s]: because let's we'll be comparing it
+[739s-742s]: later to the calibrated model case and
+[741s-744s]: you'll see the difference in
+[742s-746s]: probabilities
+[744s-748s]: so now if we were to just create the
+[746s-752s]: calibration curve on the test set
+[748s-755s]: you can see that it's very deviated now
+[752s-757s]: from the um from
+[755s-759s]: from y is equal to x from that straight
+[757s-760s]: diagonal line
+[759s-762s]: so this is indicative when i look at
+[760s-764s]: this plot i see okay the model is really
+[762s-766s]: not that calibrated which means that
+[764s-767s]: these probability values that we see
+[766s-770s]: that are being returned in
+[767s-773s]: um y print df are actually not very
+[770s-776s]: representative of probabilities
+[773s-778s]: so now okay it becomes pretty apparent
+[776s-779s]: so what do we do here
+[778s-781s]: let's try to calibrate the model so we
+[779s-783s]: have our classifier again
+[781s-785s]: and we pass it to our calibrator
+[783s-787s]: calibrated classifier cv
+[785s-788s]: we calibrate the model with the
+[787s-789s]: valuation data set and then we make
+[788s-791s]: predictions
+[789s-793s]: now we have an auc that's not too
+[791s-796s]: different from before but look at our
+[793s-798s]: briar score it's now 0.05
+[796s-800s]: which is definitely better than the 0.08
+[798s-803s]: that we saw previously
+[800s-804s]: which is good and now
+[803s-806s]: when you kind of look at the predictions
+[804s-808s]: right over here
+[806s-810s]: the kind of predictions that are
+[808s-811s]: basically returned by our calibration
+[810s-814s]: model
+[811s-816s]: are like 1.5 that's the median
+[814s-818s]: before the median was 10 so you can see
+[816s-820s]: that the probability values
+[818s-822s]: have now completely decreased compared
+[820s-823s]: to what they were in the uncalibrated
+[822s-825s]: case
+[823s-827s]: and this is kind of what i hinted at
+[825s-829s]: back in the explanation before i showed
+[827s-831s]: all this code
+[829s-832s]: now these should be more representative
+[831s-834s]: true probabilities
+[832s-837s]: why is that the case well if we look at
+[834s-840s]: this calibration curve right now
+[837s-841s]: you can see it's much closer to a y is
+[840s-844s]: equal to x
+[841s-847s]: and so these values are actually more
+[844s-850s]: representative of true probabilities
+[847s-851s]: and yeah and this is just like the same
+[850s-851s]: case what i mentioned before where we're
+[851s-854s]: like
+[851s-855s]: training and evaluation happens on using
+[854s-859s]: this just like one
+[855s-861s]: set of data at the same time one shebang
+[859s-862s]: so yeah that's kind of all about like
+[861s-864s]: model calibration
+[862s-866s]: and an interesting place where you would
+[864s-867s]: use this is like anywhere where
+[866s-869s]: like you really need absolute
+[867s-870s]: probability values to be representative
+[869s-872s]: of
+[870s-873s]: actual probability values kind of like
+[872s-875s]: you know an expectation problems when
+[873s-878s]: you're finding the expected value of
+[875s-878s]: perhaps you know one of your features
+[878s-880s]: and this
+[878s-882s]: actually i have illustrated very
+[880s-886s]: detailed in another
+[882s-887s]: video on expectations so i think it was
+[886s-889s]: a video that came out before this so if
+[887s-892s]: you want to check out a cool
+[889s-893s]: implementation using probabilities and
+[892s-895s]: calibration
+[893s-897s]: i suggest you check that video out other
+[895s-898s]: than that though i have some references
+[897s-900s]: down in the description below
+[898s-902s]: or either and rather actually right here
+[900s-904s]: on the end of this notebook
+[902s-905s]: and this code will be available on
+[904s-907s]: github link also in the description
+[905s-909s]: below
+[907s-910s]: so yeah just please comment like
+[909s-911s]: subscribe
+[910s-914s]: do everything you need to do to get the
+[911s-915s]: word out trying to grow a good channel
+[914s-917s]: here so
+[915s-920s]: stay tuned stay safe and i'll see you
+[917s-920s]: later bye bye

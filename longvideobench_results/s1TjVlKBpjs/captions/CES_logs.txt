@@ -1,0 +1,49 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Soldier 1: Description: Soldiers in green uniforms and helmets, carrying stretchers or rifles, and engaging in various military actions.
+General Hubert Gough: Description: Middle-aged man with a grey mustache, wearing a military uniform.
+General Hubert Plumer: Description: Military general with distinct uniform and insignia.
+General Francois Anthoine: Description: Military general with distinct uniform and insignia.
+Military Officer: Description: Middle-aged man with a mustache, wearing a military uniform and sitting at a desk.
+
+SCENES:
+Scene 1 (War-torn Landscape): Description: Desolate, muddy, and barren landscape with barbed wire, destroyed trees, and scattered debris. [1-15]
+Scene 2 (Military Office): Description: Office with a desk, chair, and maps on the walls, where a military officer is sitting and talking on the phone. [16-27]
+Scene 3 (Submarine Dock): Description: A submarine docked at a pier in front of a large red brick building. [28-30]
+Scene 4 (Train Station): Description: Train platform where two formally dressed men are shaking hands. [31-34]
+Scene 5 (Garrison or Barracks): Description: Grassy field with soldiers marching or standing, near a row of gray houses. [35-44]
+Scene 6 (Military Generals' Portraits): Description: Digital illustrations of three military generals, each with distinct uniforms and accessories. [45-55]
+Scene 7 (Trench Warfare): Description: Soldiers in green uniforms and helmets, standing in a trench and aiming their rifles. [56-60, 73-79]
+Scene 8 (Cannon or Artillery): Description: Graphic illustrations of large green cannons or artillery. [61-67]
+Scene 9 (Battlefield): Description: Chaotic battle scenes with soldiers in various uniforms and helmets, engaging in combat. [68-72]
+Scene 10 (Desolate Wasteland): Description: Barren and desolate landscape with dead trees, a pond, and various debris. [80-90]
+Scene 11 (Trench with Soldiers and Equipment): Description: Soldiers in green uniforms and helmets, standing or kneeling in a trench with barbed wire. [91-94]
+Scene 12 (Muddy Trench with Tank): Description: A tank stuck in the mud in a trench during a rainstorm. [95-97]
+Scene 13 (War-torn Battlefield with Soldiers Carrying Stretcher): Description: Soldiers carrying a wounded comrade on a stretcher through a devastated battlefield. [102-111]
+Scene 14 (Urban Warfare): Description: Soldiers in green uniforms and helmets, engaging in combat in a desolate urban landscape. [112-121]
+Scene 15 (Muddy Trench with Soldiers Charging): Description: Soldiers charging forward with rifles and bayonets in a muddy trench. [122-126]
+Scene 16 (Battle Scene with Soldiers Firing Rifles): Description: Soldiers in green uniforms and helmets, engaging in intense combat. [127-129]
+Scene 17 (Military Officer Portrait): Description: Cartoon illustrations of a senior British military officer standing in front of a Union Jack flag. [130-137]
+Scene 18 (Trench with Soldiers Observing): Description: Soldiers in green uniforms and helmets, observing the surroundings from a trench. [138-139]
+Scene 19 (Trench with Soldiers at Attention): Description: Soldiers standing at attention in a row, holding rifles with bayonets. [143-151]
+Scene 20 (War-torn Cityscape): Description: Soldiers navigating through a war-torn cityscape with rubble and debris. [152-167]
+Scene 21 (Silhouetted Soldiers on a Hill): Description: Silhouetted soldiers standing on a hill against a vibrant orange and yellow sunset. [168-181]
+Scene 22 (Patreon Page or Book Cover): Description: Screenshots of a Patreon page or book covers featuring cartoon soldiers. [182-212]
+
+EVENTS:
+Event 1 (Soldiers Carrying Stretcher): Description: Soldiers carrying a wounded comrade on a stretcher through a war-torn landscape. [1-15, 102-111]
+Event 2 (Military Officer on Phone): Description: A military officer sitting at a desk, talking on the phone and writing on a piece of paper. [16-27]
+Event 3 (Formal Meeting at Train Station): Description: Two formally dressed men shaking hands on a train platform. [31-34]
+Event 4 (Soldiers Marching): Description: Soldiers marching in unison, carrying rifles. [35-44]
+Event 5 (Trench Warfare): Description: Soldiers standing in a trench, aiming their rifles at an unseen target. [56-60, 73-79]
+Event 6 (Battle Scene): Description: Chaotic battle scenes with soldiers engaging in combat. [68-72, 112-121, 127-129]
+Event 7 (Tank Stuck in Mud): Description: A tank stuck in the mud in a trench during a rainstorm. [95-97]
+Event 8 (Soldiers Charging): Description: Soldiers charging forward with rifles and bayonets in a muddy trench. [122-126]
+Event 9 (Casualty Report): Description: Text overlay displaying casualty numbers for British and Empire troops and German troops. [172-181]
+
+================================================================================
+Generated at: 2025-12-05 09:26:47
+================================================================================

@@ -1,0 +1,82 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Middle-aged Man at Striped Table): Description: Man wearing a dark blue/blue long-sleeve sweater/jacket and light/gray pants, repeatedly interacting with items on a dining/kitchen table (blue mug, milk carton, tea/coffee supplies, placemats, paper cutouts). [Appears frames 0001–0035]
+
+SCENES:
+Scene 1 (Striped Table in Kitchen/Dining Area): Description: Indoor kitchen/dining area with a rectangular table covered by a purple/multi-colored striped tablecloth, often with a pink/red/orange placemat, a blue mug, carton of milk/creamer, tea/coffee containers, basket of napkins/bread, orange, tennis ball, tissue box, and cardboard box of cards/paper cutouts. [frames 0001–0035]
+
+EVENTS:
+Event 1 (LOVE Paper Cutout Arrangement): Description: Person 1 stands beside the striped table where white paper cutouts spelling “LOVE” are arranged on a pink placemat. [frame 0001]
+
+Event 2 (Sorting Cards into Cardboard Box): Description: Person 1, in blue long-sleeve shirt and gray pants, stands at the striped table placing colored cards into a cardboard box among various items (blue mug, spoon, tennis ball, orange, creamer, “DOOG” paper, napkin basket). [frame 0002]
+
+Event 3 (Placing Paper Numbers “300”): Description: Person 1 arranges white paper numbers “300” on a red placemat on the striped table, surrounded by tea box, mug, milk carton, spoon, napkin basket. [frame 0003]
+
+Event 4 (Rummaging Tea Box & Paper Cutouts): Description: Person 1 in blue sweater rummages through a box of tea bags and interacts with paper cutouts on a pink placemat on the striped table. [frame 0004]
+
+Event 5 (Reaching for Spoon): Description: Person 1 reaches for a spoon on the table in the kitchen area. [frame 0005]
+
+Event 6 (Placing Used Tissue on Placemat): Description: Person 1 in blue sweater places a used tissue on a salmon/pink placemat on the striped table near tissue box, basket, mug, and milk container. [frame 0006]
+
+Event 7 (Preparing Coffee in Blue Mug): Description: Person 1 sits at the striped table preparing a cup of coffee using a blue mug, milk carton, spoon, and coffee packet. [frame 0007]
+
+Event 8 (Working with Box of Colored Cards): Description: Person 1 stands at the striped table with an open box of colored cards and other items (blue mug, milk carton, spoon, bread bowl, napkins, salmon placemat). [frame 0008]
+
+Event 9 (Interacting with Brown Box and Mug): Description: Person 1 stands near the striped table, handling a brown box and blue mug in the dining area. [frame 0009]
+
+Event 10 (Preparing Tea with Teabag): Description: Person 1 in long-sleeved gray/blue shirt prepares tea by using a teabag in a blue mug on the striped table with a pink placemat. [frame 0010]
+
+Event 11 (General Food Preparation): Description: Person 1 in blue sweatshirt prepares food at the striped table (details of items unclear). [frame 0011]
+
+Event 12 (Handling Various Food Items & Small Objects): Description: Person 1 stands at the striped table with plastic container, orange, parmesan cheese box, cup, spoon, and a cardboard box with small items on a red placemat near napkin basket. [frame 0012]
+
+Event 13 (Leaning on Table): Description: Person 1 leans on the rectangular table covered with purple striped tablecloth. [frame 0013]
+
+Event 14 (Pouring Liquid from Thermos): Description: Person 1 in blue sweater pours dark/black liquid from a thermos or black pot into a blue mug on the colorful striped table. [frames 0014–0015]
+
+Event 15 (Pouring Hot Water from Kettle): Description: Person 1, in blue jacket and khaki pants, pours hot water from a kettle into a blue mug on the striped table. [frame 0016]
+
+Event 16 (Preparing to Eat While Seated): Description: Person 1, wearing blue long-sleeve shirt, sits at the purple striped tablecloth table, appearing ready to eat. [frame 0017]
+
+Event 17 (Grabbing Milk Carton): Description: Person 1 stands in the kitchen, grabbing a carton of milk from the striped purple table. [frame 0018]
+
+Event 18 (Holding Milk Carton While Seated): Description: Person 1 sits at the striped table, holding a blue milk carton. [frame 0019]
+
+Event 19 (Pouring from Box into Mug): Description: Person 1 in blue sweater pours contents from a box into a blue mug on the striped table. [frame 0020]
+
+Event 20 (Handling Package and Green Object): Description: Person 1 stands at the striped table, holding a package and a green object while a paper cutout lies on an orange placemat near a jar of powder, tennis ball, and bread container. [frame 0021]
+
+Event 21 (Standing with Milk Carton by Table): Description: Person 1 stands at the striped table holding a carton of milk in front of the purple tablecloth. [frame 0022]
+
+Event 22 (Holding Paper with Scissors): Description: Person 1 stands by the striped table holding a paper that has scissors on it. [frame 0023]
+
+Event 23 (Removing Masking Tape): Description: Person 1 stands at the striped table, removing masking tape with both hands. [frame 0024]
+
+Event 24 (Wrapping Cookie with Paper Holder): Description: Person 1 in blue shirt folds a paper holder around a brown cookie on the purple striped table near blue mug, black coffee maker, milk carton, orange, green tennis ball, and white laundry basket with napkins. [frame 0025]
+
+Event 25 (Sticking White Label): Description: Person 1 carefully sticks a white label onto the colorful striped tablecloth (or surface on it). [frame 0026]
+
+Event 26 (Assembling Paper Napkin Holder): Description: Person 1 in dark blue sweater stands at the striped table assembling a paper napkin holder. [frame 0027]
+
+Event 27 (Handling Cardboard Puzzle Piece): Description: Person 1 holds a cardboard puzzle piece over a red placemat on the striped table near open puzzle box, blue mug, milk carton, tennis ball, orange, plastic basket, and trash can. [frame 0028]
+
+Event 28 (Tearing Paper into Strips): Description: Person 1 stands at the striped table with a red placemat, carefully tearing a piece of paper into strips. [frame 0029]
+
+Event 29 (Holding Three-Pronged White Paper Shape): Description: Person 1 bends over the striped table, holding a white paper in the shape of a three-pronged fork/Hebrew “Shin” on an orange placemat, surrounded by blue mug, milk box, orange, tennis ball, trash can, and laundry basket with towels. [frame 0030]
+
+Event 30 (Arranging Letters “DOOC” on Orange Placemat): Description: Person 1 arranges white cut-out letters spelling “DOOC” on an orange placemat on the striped table among various objects. [frame 0031]
+
+Event 31 (Arranging Letters “DOOC” on Pink Placemat): Description: Person 1 in blue jacket arranges white cut-out letters spelling “DOOC” on a pink placemat on the purple striped table near blue mug, coffee box, fruit, and other items. [frame 0032]
+
+Event 32 (Rearranging “DOOC” on Orange Placemat): Description: Person 1 in blue shirt and gray pants arranges white paper cutouts spelling “DOOC” on an orange placemat on the purple striped table near tea box, blue mug, spoon, milk carton, orange, and basket of croissants. [frame 0033]
+
+Event 33 (Forming “COOD” from Letters): Description: Person 1 in blue jacket rearranges letters so they spell “COOD” on an orange placemat on the purple/red/yellow striped tablecloth. [frame 0034]
+
+Event 34 (Forming “COCO” from Letters): Description: Person 1 in blue jacket places white paper cutouts that spell “COCO” on a red placemat on the striped table, surrounded by blue mug, milk carton, orange, and tennis ball. [frame 0035]
+
+================================================================================
+Generated at: 2025-12-05 10:56:48
+================================================================================

@@ -1,0 +1,512 @@
+1
+00:00:01,280 --> 00:00:04,960
+if you're in scorching heat or when your
+
+2
+00:00:03,040 --> 00:00:07,720
+body is working hard and you've got hot
+
+3
+00:00:04,960 --> 00:00:09,519
+hot sweat all over sticky and stifling
+
+4
+00:00:07,720 --> 00:00:11,840
+does wiping off the sweat help you cool
+
+5
+00:00:09,519 --> 00:00:13,040
+off or is it better to leave it on
+
+6
+00:00:11,840 --> 00:00:14,280
+obviously we're ignoring all social
+
+7
+00:00:13,040 --> 00:00:16,080
+norms and medical advice and just
+
+8
+00:00:14,280 --> 00:00:17,400
+talking from a pure physics perspective
+
+9
+00:00:16,080 --> 00:00:18,840
+and in physics there are two main ways
+
+10
+00:00:17,400 --> 00:00:20,560
+you can use water alone to cool
+
+11
+00:00:18,840 --> 00:00:22,359
+something down the first water cooling
+
+12
+00:00:20,560 --> 00:00:23,680
+method is to run cool water over or
+
+13
+00:00:22,359 --> 00:00:25,400
+through the hot object so the water
+
+14
+00:00:23,680 --> 00:00:27,279
+warms up and takes away the Heat and
+
+15
+00:00:25,400 --> 00:00:28,720
+therefore cools the object down this
+
+16
+00:00:27,279 --> 00:00:30,800
+direct transfer of heat is the basic
+
+17
+00:00:28,720 --> 00:00:32,759
+idea behind the radiators car engines
+
+18
+00:00:30,800 --> 00:00:34,680
+liquid cooling of fancy gaming computers
+
+19
+00:00:32,759 --> 00:00:36,600
+and water cooling of power plants for a
+
+20
+00:00:34,680 --> 00:00:38,239
+human being this would mean drinking say
+
+21
+00:00:36,600 --> 00:00:39,960
+a liter of freezing cold water every
+
+22
+00:00:38,239 --> 00:00:41,719
+hour letting your body heat the water up
+
+23
+00:00:39,960 --> 00:00:43,600
+to body temperature and then removing it
+
+24
+00:00:41,719 --> 00:00:45,360
+from your body by urinating or sweating
+
+25
+00:00:43,600 --> 00:00:46,960
+and then wiping off the sweat a liter of
+
+26
+00:00:45,360 --> 00:00:48,680
+water can move one calorie of heat per
+
+27
+00:00:46,960 --> 00:00:50,160
+degree celsius it heats up so using
+
+28
+00:00:48,680 --> 00:00:52,160
+water for liquid cooling can remove at
+
+29
+00:00:50,160 --> 00:00:54,280
+most around 37 calories of heat every
+
+30
+00:00:52,160 --> 00:00:56,160
+hour 1 calorie for every degree celsius
+
+31
+00:00:54,280 --> 00:00:57,680
+between freezing and body temperature
+
+32
+00:00:56,160 --> 00:00:59,160
+the second water cooling method is to
+
+33
+00:00:57,680 --> 00:01:01,160
+put water on the object and let it
+
+34
+00:00:59,160 --> 00:01:03,640
+evaporate liter of water to evaporate
+
+35
+00:01:01,160 --> 00:01:05,720
+absorbs around 540 calories of heat
+
+36
+00:01:03,640 --> 00:01:07,360
+which is a lot more than the 37 calories
+
+37
+00:01:05,720 --> 00:01:09,200
+removed by drinking and urinating ice
+
+38
+00:01:07,360 --> 00:01:11,240
+water but a human body can't necessarily
+
+39
+00:01:09,200 --> 00:01:12,759
+evaporate a liter of water every hour a
+
+40
+00:01:11,240 --> 00:01:14,080
+square meter under room temperature
+
+41
+00:01:12,759 --> 00:01:15,479
+conditions will only evaporate about a
+
+42
+00:01:14,080 --> 00:01:17,080
+third of a liter per hour and the
+
+43
+00:01:15,479 --> 00:01:19,439
+surface area of a human is only between
+
+44
+00:01:17,080 --> 00:01:21,360
+1 and 2 square m so we could expect a
+
+45
+00:01:19,439 --> 00:01:24,000
+sweaty human body to lose at most maybe
+
+46
+00:01:21,360 --> 00:01:25,640
+180 to 360 calories of heat every hour
+
+47
+00:01:24,000 --> 00:01:27,360
+from evaporative cooling which is still
+
+48
+00:01:25,640 --> 00:01:29,200
+5 to 10 times more cooling power than
+
+49
+00:01:27,360 --> 00:01:31,280
+liquid cooling obviously evaporation is
+
+50
+00:01:29,200 --> 00:01:32,880
+also super dependent if it's hotter or
+
+51
+00:01:31,280 --> 00:01:34,280
+windier or drier then the power of
+
+52
+00:01:32,880 --> 00:01:36,000
+evaporative cooling increases
+
+53
+00:01:34,280 --> 00:01:37,560
+substantially while if it's cooler or
+
+54
+00:01:36,000 --> 00:01:39,600
+more humid then evaporation is less
+
+55
+00:01:37,560 --> 00:01:41,079
+effective but either way it seems pretty
+
+56
+00:01:39,600 --> 00:01:42,479
+safe to say that for human bodies
+
+57
+00:01:41,079 --> 00:01:44,159
+evaporative cooling is far more
+
+58
+00:01:42,479 --> 00:01:45,520
+effective than liquid cooling in other
+
+59
+00:01:44,159 --> 00:01:47,320
+words letting your sweat evaporate is
+
+60
+00:01:45,520 --> 00:01:48,759
+far more effective than wiping it off
+
+61
+00:01:47,320 --> 00:01:50,360
+which actually isn't that surprising
+
+62
+00:01:48,759 --> 00:01:51,799
+sweating is our evolutionary means of
+
+63
+00:01:50,360 --> 00:01:53,240
+cooling off so perhaps it's not
+
+64
+00:01:51,799 --> 00:01:55,000
+surprising that letting your body do its
+
+65
+00:01:53,240 --> 00:01:56,840
+thing turns out to be a good idea but
+
+66
+00:01:55,000 --> 00:01:58,560
+it's amazing how effective it really is
+
+67
+00:01:56,840 --> 00:02:00,240
+and luckily your body can use both
+
+68
+00:01:58,560 --> 00:02:01,920
+methods of water cooling if if you drink
+
+69
+00:02:00,240 --> 00:02:03,439
+cold water you benefit from direct heat
+
+70
+00:02:01,920 --> 00:02:04,920
+transfer while your body warms the water
+
+71
+00:02:03,439 --> 00:02:06,320
+up to body temperature and then you
+
+72
+00:02:04,920 --> 00:02:08,280
+benefit from evaporative cooling when
+
+73
+00:02:06,320 --> 00:02:09,640
+the water evaporates a sweat and physics
+
+74
+00:02:08,280 --> 00:02:11,039
+doesn't completely prohibit wiping off
+
+75
+00:02:09,640 --> 00:02:12,840
+your sweat If sweat is literally
+
+76
+00:02:11,039 --> 00:02:14,440
+dripping off of you a it's not going to
+
+77
+00:02:12,840 --> 00:02:16,160
+help evaporatively cool you once it's on
+
+78
+00:02:14,440 --> 00:02:17,360
+the ground and B chances are you're
+
+79
+00:02:16,160 --> 00:02:19,000
+producing sweat faster than it can
+
+80
+00:02:17,360 --> 00:02:20,879
+evaporate so it's probably okay to wipe
+
+81
+00:02:19,000 --> 00:02:22,519
+some of the sweat off or perhaps better
+
+82
+00:02:20,879 --> 00:02:23,920
+yet smear it around to make sure it has
+
+83
+00:02:22,519 --> 00:02:25,800
+the most possible surface area for the
+
+84
+00:02:23,920 --> 00:02:27,200
+most effective cooling as a reminder
+
+85
+00:02:25,800 --> 00:02:29,840
+nothing in this video constitutes
+
+86
+00:02:27,200 --> 00:02:31,640
+medical or hygiene advice but if you're
+
+87
+00:02:29,840 --> 00:02:33,280
+sweat is dripping it's much better for
+
+88
+00:02:31,640 --> 00:02:34,959
+the purposes of evaporative cooling to
+
+89
+00:02:33,280 --> 00:02:36,920
+smear it around rather than wipe it off
+
+90
+00:02:34,959 --> 00:02:39,280
+entirely and if you're hot and sweaty
+
+91
+00:02:36,920 --> 00:02:40,360
+but it's not dripping physics says leave
+
+92
+00:02:39,280 --> 00:02:42,760
+it
+
+93
+00:02:40,360 --> 00:02:44,239
+on okay we've now covered is it better
+
+94
+00:02:42,760 --> 00:02:45,840
+to walk or run in the rain should you
+
+95
+00:02:44,239 --> 00:02:47,239
+walk or run when it's cold should you
+
+96
+00:02:45,840 --> 00:02:48,760
+wipe off your sweat and should you
+
+97
+00:02:47,239 --> 00:02:50,640
+donate to the against malaria Foundation
+
+98
+00:02:48,760 --> 00:02:52,080
+or Helen Keller International actually
+
+99
+00:02:50,640 --> 00:02:53,800
+no that last one is the sponsor of this
+
+100
+00:02:52,080 --> 00:02:55,959
+video give well the nonprofit that
+
+101
+00:02:53,800 --> 00:02:57,440
+researches and vets charities for you in
+
+102
+00:02:55,959 --> 00:02:58,920
+particular give well searches out the
+
+103
+00:02:57,440 --> 00:03:00,519
+nonprofits that immediately and directly
+
+104
+00:02:58,920 --> 00:03:02,040
+benefit or save the most people's lives
+
+105
+00:03:00,519 --> 00:03:03,360
+for the least money like health and
+
+106
+00:03:02,040 --> 00:03:04,799
+economic programs in developing
+
+107
+00:03:03,360 --> 00:03:06,040
+countries you can look at give Well's
+
+108
+00:03:04,799 --> 00:03:07,319
+full charity recommendation list on
+
+109
+00:03:06,040 --> 00:03:09,000
+their website the list currently
+
+110
+00:03:07,319 --> 00:03:10,440
+includes both the against malaria
+
+111
+00:03:09,000 --> 00:03:11,920
+foundation and Helen Keller
+
+112
+00:03:10,440 --> 00:03:13,400
+International and you can also give
+
+113
+00:03:11,920 --> 00:03:14,720
+directly to any of those Charities or to
+
+114
+00:03:13,400 --> 00:03:16,680
+a fund directed to the current top
+
+115
+00:03:14,720 --> 00:03:18,400
+choices through givewell 100% of your
+
+116
+00:03:16,680 --> 00:03:19,879
+donation goes to the Charities on top of
+
+117
+00:03:18,400 --> 00:03:21,560
+that if you're a first-time donor give
+
+118
+00:03:19,879 --> 00:03:24,360
+well will match your donation dollar for
+
+119
+00:03:21,560 --> 00:03:25,840
+dooll up to $100 go to give.org Minit
+
+120
+00:03:24,360 --> 00:03:27,720
+physics to donate and to make sure your
+
+121
+00:03:25,840 --> 00:03:29,120
+donation gets matched at checkout on the
+
+122
+00:03:27,720 --> 00:03:31,360
+how did you hear about givewell question
+
+123
+00:03:29,120 --> 00:03:33,000
+select YouTube and then minute physics
+
+124
+00:03:31,360 --> 00:03:34,599
+again that's YouTube with fundraiser
+
+125
+00:03:33,000 --> 00:03:36,080
+code minute physics and your donation to
+
+126
+00:03:34,599 --> 00:03:38,720
+give Well's recommended Charities will
+
+127
+00:03:36,080 --> 00:03:38,720
+get matched up to
+
+128
+00:03:40,080 --> 00:03:43,080
+$100
+

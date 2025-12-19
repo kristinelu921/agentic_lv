@@ -1,0 +1,51 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Adult in black shirt/tank top): Description: Adult wearing a black t-shirt or sleeveless top with white text/logo/design, repeatedly seen standing or sitting behind the round patterned table while handling kettle, bottle, jar of white powder, mug, salad bowl, and arranging white letters on the table. [frames 0001–0035]
+Person 2 (Child at table): Description: Child standing behind the same round patterned table, with the usual items (white kettle, white bottle, jar of white powder, mug, salad bowl, blue container) and white letters in front reading “OLVE”. [frame 0031]
+
+SCENES:
+Scene 1 (Indoor room with round patterned table): Description: Indoor room with white tiled floor, glass display case/bookshelf in background, and a round table covered with a beige/brown patterned or lattice tablecloth. On the table are a white plastic bottle, white teapot/kettle with beige handle and black lid, glass jar of white powder, white mug, glass bowl with salad (lettuce, sometimes tomato), blue metal container with lid, and large white letters that change arrangement (LEOV/LOVE/LIVE/OLVE). A fan and aquarium sometimes visible in background. [frames 0001–0035]
+
+EVENTS:
+Event 1 (Handling plant on table): Description: Person 1 stands behind the table and holds/places a small green plant in a glass pot among the other items. [frame 0001]
+Event 2 (Picking from blue container): Description: Person 1 uses left hand to pick up an item from a small blue container on the table near the kettle, bottle, jar, and mug. [frame 0002]
+Event 3 (Stirring blue container): Description: Person 1 stirs contents of the blue container with a spoon while standing behind the table with kettle, bottle, jar, mug, and LEOV letters. [frame 0003]
+Event 4 (Holding small plastic bag): Description: Person 1 sits at the table and holds a small plastic bag with both hands near the usual set of table items and LEOV letters. [frame 0004]
+Event 5 (Preparing a drink – general): Description: Person 1 in black top is preparing a drink at the round table with kettle, plastic bottle, jar of powder, mug, and bowl of greens. [frame 0005]
+Event 6 (General seated preparation among items): Description: Person 1 sits at the table with all items (white plastic bottle, kettle, jar of powder, mug, salad bowl, blue cup, blue lid, LEOV letters) laid out, appearing to be in the middle of preparation or demonstration. [frame 0006]
+Event 7 (Drink preparation near salad and LEOV): Description: Person 1 prepares a drink at the table while the kettle, plastic bottle, powder jar, mug, salad bowl, blue container, and LEOV letters are present. [frame 0007]
+Event 8 (Pouring liquid from kettle onto table/containers): Description: Person 1 pours a white liquid from the white kettle onto the table area where items (jar of white powder, mug, salad bowl, small blue-lidded containers, LEOV letters) are arranged; fan and glass aquarium visible. [frame 0008]
+Event 9 (Stirring powder in teapot): Description: Person 1 stirs white powder inside the white teapot using a yellow spoon on the round patterned table with LEOV letters and surrounding objects. [frame 0009]
+Event 10 (Pouring from teapot into mug): Description: Person 1 pours white liquid from the white teapot into the white mug on the table with bottle, powder jar, blue container of clear liquid, blue lid, and LEOV letters. [frame 0010]
+Event 11 (Mug being filled on table): Description: Liquid is being poured into a white mug from a white lamp-shaped/teapot container while LEOV letters and other ingredients are on the table. [frame 0011]
+Event 12 (Pouring milk from jug into cup): Description: A hand pours milk from a white jug into a white cup on the brown patterned table with white bottle, jar, plate with lettuce and fork, blue container, and LEOV letters. [frame 0012]
+Event 13 (Pouring water from kettle into glass jar): Description: Person 1 pours water from the white kettle into a glass jar on the brown patterned table. [frame 0013]
+Event 14 (Standing with arranged items and LEOV): Description: Person 1 stands behind the table where kettle, plastic bottle, powder jar, mug, salad bowl, blue container, and LEOV letters are neatly arranged, as if presenting or explaining them. [frame 0014]
+Event 15 (Items staged with LEOV visible): Description: Person 1 stands at the table with kettle, bottle, powder jar, mug, salad bowl, blue container, and clearly visible LEOV letters, in a neutral staged position. [frame 0015]
+Event 16 (Stirring white substance in cup): Description: Person 1 stirs a white substance in a white cup with a spoon at the patterned round table, surrounded by kettle, bottle, jar of powder, salad bowl, and LEOV letters. [frame 0016]
+Event 17 (Close stirring of mug): Description: Close view of Person 1 stirring a white mug on a brown coaster next to the glass jar of white powder on the patterned round table. [frame 0017]
+Event 18 (Pouring from bottle into kettle): Description: Person 1 pours white liquid from the white plastic bottle into the white kettle on the table with usual surrounding objects and LEOV letters. [frame 0018]
+Event 19 (Pouring liquid into salad bowl): Description: Person 1 pours a liquid from the white bottle into the glass bowl containing green leaves and a fork while the other hand is near jar of powder and teapot; LEOV text visible. [frame 0019]
+Event 20 (Pouring powder into mug): Description: Person 1 pours white powder from a white paper container into a white mug containing a spoon, next to kettle, jar of white powder, blue cup, blue lid, and LEOV letters. [frame 0020]
+Event 21 (Pouring water into teapot): Description: Person 1, in a black outfit with red lining, stands behind the round table and pours water from a white bottle into the white teapot. [frame 0021]
+Event 22 (Stirring mug on table with LEOV): Description: Person 1 stirs contents of a white mug on the brown patterned table, with kettle, jar of white powder, salad bowl, and LEOV wooden letters around. [frame 0022]
+Event 23 (Seated stirring of mug): Description: Person 1, seated and wearing a black t-shirt with white/gray design, stirs a white mug with a spoon at the table. [frame 0023]
+Event 24 (Seated with full setup): Description: Person 1 sits at the round table with bottle, teapot, jar of white powder, mug, salad bowl, and blue container visible, appearing to discuss or demonstrate. [frame 0024]
+Event 25 (Seated with items and spoon in mug): Description: Person 1 sits at the table with the standard items, a spoon in the mug, and salad bowl with fork and lettuce; blue cup present. [frame 0025]
+Event 26 (Arranging wooden letters “LEOV”): Description: Person 1 sits at the table and manipulates the white wooden alphabet letters that spell “LEOV” near the kettle and bottle, with jar of powder and mug in background. [frame 0026]
+Event 27 (Working with white ceramic object): Description: Person 1 stands near the round table, intently working with a white ceramic object (likely the kettle/teapot) among the bottle, powder jar, teapot, and vegetable bowl. [frame 0027]
+Event 28 (Arranging letters to spell “LOVE”): Description: Person 1 stands at the table and arranges the white wooden letters to spell “LOVE” next to the white plastic bottle, white teapot with yellow tube, and jar of white powder. [frame 0028]
+Event 29 (Arranging letters to spell “LIVE”): Description: Person 1 (described as woman in sleeveless top) arranges white wooden letters spelling “LIVE” on the table beside the white kettle, plastic bottle, and glass jar of white powder. [frame 0029]
+Event 30 (Preparing teapot with hands over white object): Description: Person 1 stands behind the table, preparing/handling the white ceramic teapot with beige handle and black lid, with hands near a white object and nearby white letters. [frame 0030]
+Event 31 (Child with “OLVE” letters): Description: Child (Person 2) stands behind the table with the standard items, and the white letters in front read “OLVE,” suggesting rearrangement of the same set. [frame 0031]
+Event 32 (Adding green leaf to cup): Description: A person behind the table takes a green leaf from a clear glass bowl and adds it into a white cup with a spoon, as if flavoring a drink. [frame 0032]
+Event 33 (Pouring milk into jar of powder – “olive milk”): Description: Person 1 stands behind the table and pours milk from the large white bottle into a jar containing white powder, apparently preparing “olive milk,” with kettle, cup and spoon, salad bowl, and blue container nearby. [frame 0033]
+Event 34 (Pouring drink from teapot into cup): Description: Person 1 pours a drink from the white teapot into a white cup containing a spoon on the patterned table. [frame 0034]
+Event 35 (Stirring mug with “OLVE” letters present): Description: Person 1 stirs a white mug with a spoon near the white teapot, jar of white powder, and plastic bottle, with the letters “OLVE” placed beside a blue tin container on the table. [frame 0035]
+
+================================================================================
+Generated at: 2025-12-05 11:55:39
+================================================================================

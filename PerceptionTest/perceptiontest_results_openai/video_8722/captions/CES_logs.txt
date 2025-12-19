@@ -1,0 +1,36 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Outdoor Floor Cook/Handler): Description: Person wearing a black top with red sleeves or a black garment with red accents, sometimes with a pink long-sleeved shirt and blue pants under a black apron, working on or near a brown/grey tiled floor, handling food (bread, lime), a stone mortar/box, and arranging various objects like books, boxes, and a rubber duck.
+
+SCENES:
+Scene 1 (Cluttered Outdoor Tiled Area with Books and Boxes): Description: Brown/grey tiled floor in an outdoor-looking area, cluttered with a stack of colorful notebooks/books, cardboard boxes labeled “SAPPORO” with a rainbow logo, a small gray stone mortar/box, a wooden cutting board, snacks in plastic bags, an avocado, a yellow rubber duck, and a bicycle visible in the background. [Approx. frames 0001–0011]
+
+EVENTS:
+Event 1 (Initial Floor Preparation): Description: Person 1 crouches on the tiled floor, using a chopping board to prepare food beside a stack of colorful notebooks. [Approx. frame 0001]
+
+Event 2 (Table/Surface Layout of Objects): Description: View of a wooden table or flat surface featuring stacked notebooks wrapped in patterned paper, a SAPPORO cardboard box with rainbow logo, a small gray stone box and spoon, and assorted scattered objects. [Approx. frame 0002]
+
+Event 3 (Reaching into Stone Mortar): Description: Person 1, standing on tiled floor, reaches into a small gray stone mortar with a pestle beside the SAPPORO box, books, and a rubber duck. [Approx. frame 0003]
+
+Event 4 (Placing Item into Stone Mold/Box): Description: Person 1, in black garment with red sleeves, places an unidentified item into a stone mold/box near books and SAPPORO boxes. [Approx. frame 0004]
+
+Event 5 (Handling Cardboard Box on Floor): Description: Person 1 sits in front of books and a cardboard box while lifting or holding another cardboard box on the tiled floor. [Approx. frame 0005]
+
+Event 6 (Crouched Sorting Among Objects): Description: Person 1, in jeans and black shirt, crouches beside stack of books, cardboard boxes, and various scattered objects on the tiled floor. [Approx. frame 0006]
+
+Event 7 (Squeezing Lime in Mortar): Description: Close-up of Person 1’s hand pressing a green lime into a small gray stone mortar on the floor, next to books, snack bag, rubber duck, and SAPPORO box. [Approx. frame 0007]
+
+Event 8 (Covering Cement Box): Description: Person 1 covers an open cement/stone box with a wooden plank on the brown tiled floor, with books, rubber duck, and SAPPORO box nearby. [Approx. frame 0008]
+
+Event 9 (Cutting Bread on Floor): Description: Person 1, wearing a pink long-sleeved shirt and blue pants under a black apron, cuts a piece of bread with a knife on a wooden cutting board placed on the tiled floor, surrounded by books and boxes. [Approx. frame 0009]
+
+Event 10 (Standing Overview Among Objects): Description: Person 1 stands in the cluttered outdoor area, surrounded by objects including an avocado, rubber duck, and SAPPORO cardboard boxes. [Approx. frame 0010]
+
+Event 11 (Standing Next to Stack of Books and Board): Description: Person 1 stands next to a stack of books, a wooden board, and other objects on the tiled floor, with a bicycle visible in the background. [Approx. frame 0011]
+
+================================================================================
+Generated at: 2025-12-05 10:27:21
+================================================================================

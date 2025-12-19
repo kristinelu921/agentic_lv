@@ -1,0 +1,31 @@
+# Perception Test Pipeline Requirements
+# These are the dependencies needed to run the pipeline on Perception Test dataset
+
+# Core Python packages
+argparse
+asyncio
+typing
+
+# Model APIs
+together>=1.0.0
+openai>=1.0.0
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+
+# Image Processing
+pillow>=9.0.0
+
+# Data Processing
+numpy>=1.24.0
+datasets>=2.14.0
+
+# Progress tracking
+tqdm>=4.65.0
+
+# Note: ffmpeg is required but must be installed separately:
+#   sudo apt-get install ffmpeg
+# Or on macOS:
+#   brew install ffmpeg

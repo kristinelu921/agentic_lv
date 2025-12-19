@@ -1,0 +1,32 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Man in gray/grayish-green T-shirt): Description: Light-brown-skinned man wearing a short-sleeved gray or grayish-green T-shirt (sometimes described as white/gray due to lighting), seen standing behind or near a glass-topped red table, preparing food and drinks (cracking eggs, pouring from a thermos, stirring a mug, scooping white powder, handling containers and a milk carton). [Frames 0001–0024]
+
+SCENES:
+Scene 1 (Bright living room/kitchen with glass-topped red table): Description: Brightly lit room with white walls and a window with sheer white curtains; central glass-topped table/coffee table with a red or red-leather base, cluttered with kitchen and food items (green toaster/container, box/carton, mug, thermos, bottle of yellow oil, loaf of bread in plastic, potato, avocado, yogurt, sugar/white powder containers). Functions as a combined living room/kitchen prep area. [Frames 0001–0024]
+
+EVENTS:
+Event 1 (Initial table setup and box handling): Description: Man stands behind the glass-topped table with various items (box, mug, oil, bread) and opens/handles a green box or carton on the red glass-topped table. [Frames 0001–0005]
+
+Event 2 (Cracking eggs into bowl): Description: Man cracks eggs with both hands into a clear glass bowl on the glass-topped table. [Frame 0006]
+
+Event 3 (Pouring hot water/tea from thermos/kettle): Description: Man pours hot water from a silver thermos or kettle into a clear glass mug on the glass-topped table among food and kitchen items (green toaster/container, yogurt tub, oil bottle, bread loaf). [Frames 0007–0008, 0013]
+
+Event 4 (Using fog-machine-like device with mug): Description: Man uses a large shiny silver device with a black handle (fog-machine-like) to spray/smoke into a glass cup on the cluttered red glass table with food items (green container, white powder jar, yellow oil, bread, avocado, potato, utensils). [Frames 0009–0010]
+
+Event 5 (Using automatic egg boiler): Description: Man operates a silver and black automatic egg boiler placed on the glass top of the red table. [Frame 0011]
+
+Event 6 (Standing/idle near prepared tea and items): Description: Man stands near the red glass-topped table with a partially consumed or steeping cup of tea/coffee, potato, jar of sugar/white powder, bottle of oil, and loaf of bread; some shots show him resting a hand on the table. [Frames 0012, 0014, 0016]
+
+Event 7 (Stirring drink in mug): Description: Man stirs a clear glass mug containing tea or coffee/white mixture on the glass-topped red table surrounded by potato, bottle(s), containers, bread, green box, etc. [Frames 0015, 0017, 0019, 0020, 0021, 0023]
+
+Event 8 (Opening/handling plastic container): Description: Man opens or closes a white plastic container on the red glass-topped table while standing in the same room. [Frames 0018, 0022]
+
+Event 9 (Scooping white powder from green box into glass): Description: Man scoops white powder from a green box into a clear glass mug on the glass-topped table. [Frame 0024]
+
+================================================================================
+Generated at: 2025-12-05 11:00:33
+================================================================================

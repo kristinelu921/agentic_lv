@@ -1,0 +1,33 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+1. Female Medical Professional (Nurse/Radiologic Technologist): Description: Wearing white short-sleeved uniform, often with black or maroon trim, and sometimes with a lanyard or ID badge.
+2. Patient (Middle-aged Woman with Brown Hair): Description: Wearing a blue and white checkered shirt, gray pants, and appears in various scenes in the hospital waiting room.
+3. Patient (Woman with Long Brown Hair in Hospital Gown): Description: Wearing a white hospital gown with black or blue patterns, undergoing medical procedures.
+4. Male Patient: Description: Wearing a blue and white checkered shirt, sitting in a green chair in the hospital waiting room.
+5. Female Medical Professional (Doctor/Radiologist): Description: Wearing a white lab coat, often sitting at a desk with computer monitors displaying medical scans.
+
+SCENES:
+1. Title Slide: Description: White background with "Having a CT Scan" in large purple text and the Cancer Research UK logo. [Frame 1-2]
+2. Medical Imaging Room: Description: Large white CT scanner machine labeled "SOMATOM Definition Edge" in a clinical room. [Frame 3-5]
+3. Hospital Hallway: Description: Medical professionals walking down a well-lit hallway. [Frame 7-8]
+4. Controlled Area: Description: Sign indicating a controlled area with X-rays, mounted on a white wall. [Frame 9-10]
+5. Medical Examination Room: Description: Medical professionals discussing or examining a patient near a medical bed or CT scanner. [Frame 11-13, 44-46]
+6. Hospital Waiting Room: Description: Patients and medical professionals interacting in a waiting area with green chairs and white walls adorned with posters. [Frame 17-29]
+7. Medical Procedure Room: Description: Medical professionals performing procedures like blood sampling or injections on patients. [Frame 30-43]
+8. CT Scan Room: Description: Patients being prepared for or undergoing a CT scan on a large white "SOMATOM Definition Edge" machine. [Frame 47-49, 54-56, 66-73]
+9. Medical Office: Description: Medical professionals viewing medical scans on computer monitors in an office setting. [Frame 77-78, 86-87, 95-96]
+10. Hospital Room: Description: Patients lying on hospital beds, sometimes with medical equipment or professionals nearby. [Frame 79-85, 90-94]
+
+EVENTS:
+1. Medical Professionals Discussing: Description: Medical professionals engaged in conversation, likely discussing patient care or procedures. [Frame 11-13]
+2. Patient Preparation: Description: Patients being prepared for a CT scan, including receiving instructions or injections. [Frame 17-29, 30-43]
+3. CT Scan Procedure: Description: Patients undergoing a CT scan, with medical professionals assisting. [Frame 47-49, 54-56, 66-73]
+4. Medical Imaging Analysis: Description: Medical professionals analyzing CT scan images on computer monitors. [Frame 14-16, 77-78, 86-87, 95-98]
+5. Patient Care: Description: Medical professionals providing care to patients, including administering injections or taking blood samples. [Frame 30-43]
+
+================================================================================
+Generated at: 2025-11-19 12:08:51
+================================================================================

@@ -1,0 +1,256 @@
+=== SUBTITLE TRANSCRIPT ===
+
+[0s-8s]: what if reading I don't know what photos
+[4s-10s]: that I did I did I don't eat sweets I'm
+[8s-12s]: here in Sintra Portugal at the
+[10s-13s]: invitation of the European Central Bank
+[12s-16s]: and they've invited me to come here to
+[13s-18s]: make a video about economics which is a
+[16s-20s]: subject that I know absolutely nothing
+[18s-22s]: about but fortunately there are some
+[20s-25s]: people here who I've been able to ask
+[22s-28s]: for some help with at least the basics
+[25s-31s]: it's a great question what is economics
+[28s-32s]: it's a very difficult question okay you
+[31s-33s]: know I think the first thing to bear in
+[32s-35s]: mind is there isn't one answer and
+[33s-38s]: economics is appealing because it's sort
+[35s-41s]: of in some broad sense it's the study of
+[38s-44s]: how humans make decisions we the
+[41s-48s]: definition is something to do with the
+[44s-50s]: management of limited resources why do I
+[48s-50s]: get the impression I'm in over my head
+[50s-52s]: here
+[50s-54s]: we're here in central because there's a
+[52s-55s]: conference happening about central
+[54s-58s]: banking and so there are a bunch of
+[55s-59s]: incredibly important economists here
+[58s-61s]: like people who head up at Central
+[59s-63s]: Bank's from all over the world but I'm
+[61s-65s]: not here to talk to them I've been
+[63s-67s]: brought here by the ECB to talk to some
+[65s-70s]: PhD students who are here presenting
+[67s-71s]: their research to these economists so I
+[70s-73s]: was brought here to have a chat with
+[71s-77s]: them about their theses my name is Colin
+[73s-79s]: Chino and my research is in subsidies in
+[77s-81s]: the housing market in so my name is
+[79s-82s]: Jonathan sometimes I go by Joe I'm
+[81s-83s]: interested in weight setting my name is
+[82s-89s]: Rome foo
+[83s-99s]: so my PhD focuses on financial economics
+[89s-102s]: and macro economics I am the definition
+[99s-104s]: maybe say my name is Michelle I'm a PhD
+[102s-108s]: student at the University of Oxford and
+[104s-110s]: my research is in macroeconomics supply
+[108s-112s]: chains in monetary policy now if you're
+[110s-114s]: anything like me before I came here you
+[112s-117s]: might think of economics is something
+[114s-119s]: that is practiced by banks rather than
+[117s-122s]: something that is researched like a
+[119s-124s]: science there is the question is
+[122s-125s]: economics of science which I asked the
+[124s-127s]: PhD students and these were their
+[125s-129s]: responses the obvious answer is what is
+[127s-132s]: the science you know that's not like and
+[129s-134s]: not a helpful answer macroeconomics is
+[132s-141s]: the macro economy isn't probably
+[134s-143s]: yes they said enough of an answer no so
+[141s-145s]: to give you some background on what a
+[143s-147s]: PhD in economics is like what you
+[145s-149s]: research I wanted to give these students
+[147s-151s]: a platform on my channel just to very
+[149s-155s]: briefly in this video talk about what
+[151s-156s]: their PhDs are about so let's take let's
+[155s-158s]: take the beginning of the sort of a
+[156s-161s]: financial crisis the Great Recession in
+[158s-165s]: the US UK Europe suddenly unemployment
+[161s-167s]: goes from you know 5% to 10% and in a
+[165s-169s]: few months maybe a year why does that
+[167s-170s]: happen I thought this would be something
+[169s-172s]: that macro economists understood really
+[170s-174s]: well but one of the exciting things
+[172s-176s]: about the research I do is that we don't
+[174s-179s]: yet fully understand my first chapter is
+[176s-182s]: about stalkery term prediction using
+[179s-183s]: flexible models so that one is kind of
+[182s-186s]: like econometrics
+[183s-189s]: so I study the mortgage interest
+[186s-192s]: deductibility which is a subsidy on
+[189s-194s]: mortgages and borrowing and I study what
+[192s-197s]: happens when that one the subsidy is
+[194s-199s]: removed on for example what happens with
+[197s-202s]: house prices what what happens with the
+[199s-204s]: level of debt in the economy and
+[202s-207s]: ultimately our households better or
+[204s-210s]: worse off if the subsidies removed my
+[207s-212s]: second paper which I'm going to present
+[210s-214s]: here is my financial aid equation in the
+[212s-217s]: changing world is about like measuring
+[214s-221s]: financial integration and how to predict
+[217s-222s]: us and whether it increases or not over
+[221s-224s]: time the basic question I'm trying to
+[222s-226s]: answer is the following standard models
+[224s-228s]: assume that if you want to produce a car
+[226s-230s]: you just bring people in the producer
+[228s-231s]: call I would like this assumption I see
+[230s-233s]: if you need to produce a car to produce
+[231s-235s]: tires and she produced a metal from
+[233s-237s]: which the car is made you need to
+[235s-239s]: produce the glass for the for the car as
+[237s-242s]: well and I'm trying to incorporate this
+[239s-243s]: features into macroeconomic models and I
+[242s-244s]: show that incorporating that is very
+[243s-246s]: very important for understanding
+[244s-249s]: monetary policy I think my research
+[246s-251s]: matters a lot for for the average
+[249s-253s]: households like purchasing a house is
+[251s-255s]: one of the probably the biggest
+[253s-259s]: financial decision or investment you
+[255s-261s]: make in your life so how this mortgage
+[259s-264s]: market is set up how how much debt you
+[261s-267s]: can use to finance your mortgage or if
+[264s-269s]: to finance your house purchase
+[267s-271s]: if it's important for for most people
+[269s-273s]: the question you want to answer is why
+[271s-275s]: does unemployment arise so far and so
+[273s-277s]: far this recession stopped them and if
+[275s-279s]: we want to stop this this sort of this
+[277s-280s]: phenomenon with enormous social
+[279s-283s]: consequences we need to understand why
+[280s-285s]: it happens and what I'm doing when I'm
+[283s-288s]: looking at sort of large online datasets
+[285s-290s]: job postings with wages is helping thing
+[288s-292s]: to reach the root cause of why
+[290s-292s]: unemployment rises so much which is
+[292s-295s]: something that we don't yet fully
+[292s-296s]: understand even in 2018
+[295s-298s]: so there's your background all these
+[296s-299s]: guys are studying very different
+[298s-302s]: projects and so they're gonna have very
+[299s-303s]: different responses to the big question
+[302s-305s]: the reason you're watching this video
+[303s-307s]: how is the world gonna change what is
+[305s-310s]: coming it's gonna change the world
+[307s-314s]: economy oh that's such an easy question
+[310s-315s]: if I ever knew that would be great
+[314s-317s]: the media narrative is that artificial
+[315s-320s]: intelligence is super important but it
+[317s-323s]: in practice we haven't yet measured it
+[320s-325s]: carefully enough to know for sure and
+[323s-327s]: this is something M great let me say two
+[325s-329s]: things if you started with
+[327s-331s]: cryptocurrencies I think it's also a big
+[329s-333s]: thing why because we are moving from
+[331s-336s]: cryptocurrencies as Bitcoin or some
+[333s-338s]: other similar cryptocurrencies to this
+[336s-340s]: whole conversation about script the
+[338s-343s]: currency issued by a central bank you
+[340s-345s]: know ten years ago an investment
+[343s-347s]: professional would be extremely valuable
+[345s-348s]: but today they might not be because you
+[347s-350s]: could train an algorithm to do many of
+[348s-353s]: the same chances this narrative is
+[350s-355s]: popular but it's quite hard to test it's
+[353s-358s]: one of the things I'm doing is trying to
+[355s-361s]: get data that can let us test this the
+[358s-362s]: second big topic is fiscal policy why
+[361s-365s]: because you know that economists often
+[362s-367s]: talk about the monetary policy as being
+[365s-370s]: in the science of our you know over our
+[367s-372s]: discipline the risk of possibly alchemy
+[370s-376s]: there's still very limited understanding
+[372s-378s]: of how exactly action by you know the
+[376s-380s]: government either spending on goods and
+[378s-382s]: services or the government doing some
+[380s-384s]: taxation how exactly what is the optimal
+[382s-387s]: way of doing that I think we shouldn't
+[384s-388s]: worry too much about this because just
+[387s-390s]: like 100
+[388s-395s]: ago when we was really in touch with
+[390s-397s]: life reform like also we also have
+[395s-400s]: machines like replacing like all the
+[397s-403s]: houses and technology is kind of like
+[400s-405s]: the key for economic growth I'll be
+[403s-406s]: honest I feel like I left this
+[405s-409s]: conference with more questions than
+[406s-411s]: answers like if yours like very very
+[409s-412s]: little is certain in economics if
+[411s-414s]: anything as the result of this trip I
+[412s-416s]: now think of economics more and more
+[414s-417s]: like climate science like there's this
+[416s-419s]: vastly complicated system that you're
+[417s-420s]: trying to model you have different
+[419s-422s]: models for it and depending on the
+[420s-424s]: assumptions that go into those models
+[422s-426s]: you get really different outcomes they
+[424s-427s]: really quite similar fields but not just
+[426s-429s]: that
+[427s-431s]: talking to the phd's has really made it
+[429s-434s]: clear to me that we're more alike than
+[431s-435s]: we are different we all have a lot in
+[434s-437s]: common
+[435s-440s]: I mean it's been tough a lot of work but
+[437s-442s]: it's also been fun and it's I mean it's
+[440s-444s]: an amazing freedom to be able to do
+[442s-445s]: whatever you want to study exactly what
+[444s-448s]: you're interested in
+[445s-448s]: it's really hard to be originated all
+[448s-451s]: right
+[448s-456s]: especially just as a PhD student as a
+[451s-458s]: start and it's kind of like impossible
+[456s-460s]: for you to come up with like a totally
+[458s-463s]: totally new idea and you think you would
+[460s-466s]: change the whole world with this idea
+[463s-468s]: that's because you hadn't really enough
+[466s-469s]: literature well whenever they tell you
+[468s-472s]: okay the next time we'll check up on
+[469s-475s]: using about 18 months time you suddenly
+[472s-477s]: get a lot of temptation to start doing
+[475s-480s]: very casual you know recreational
+[477s-482s]: thinking pondering about macroeconomics
+[480s-484s]: instead of producing results of course I
+[482s-487s]: hope that my PhD in social utility but I
+[484s-489s]: do it in some level most of all because
+[487s-491s]: I love doing and so I don't have to
+[489s-493s]: justify to anyone because we who say why
+[491s-496s]: are you doing it I'd say do it because
+[493s-498s]: it's my passion and it might experience
+[496s-502s]: be think to do and really get a lot out
+[498s-504s]: of a PhD you need to you need to want to
+[502s-509s]: do it for the pure joy of it
+[504s-512s]: irrespective of how much it might
+[509s-514s]: improve the world because that's a very
+[512s-516s]: hard thing to do and you know it's a
+[514s-519s]: very lofty and perhaps unattainable goal
+[516s-521s]: for research see it's not just me thanks
+[519s-524s]: to the ECB for inviting me to come
+[521s-526s]: make this video I would encourage you to
+[524s-528s]: follow them on Twitter and to check out
+[526s-530s]: their website because before I came here
+[528s-533s]: I didn't know anything about ECB what it
+[530s-535s]: was or what it did and is this really
+[533s-538s]: important institution for Europe and I
+[535s-539s]: think it's worth learning about so go to
+[538s-541s]: those links they'll be in the
+[539s-543s]: description but also come back next week
+[541s-545s]: because I'm gonna be posting a vlog
+[543s-547s]: about my time here in sintra and all the
+[545s-549s]: landscapes you seen behind an amazing
+[547s-550s]: Palace down there this has been the
+[549s-551s]: venue for the conference and I'm gonna
+[550s-553s]: be doing this blog about my couple of
+[551s-555s]: days here but meeting the students about
+[553s-557s]: making this video and hopefully more
+[555s-559s]: than that getting answers to questions
+[557s-561s]: that you posted on social media about
+[559s-564s]: economics I'm gonna do my very best
+[561s-565s]: tomorrow to get answers to those so make
+[564s-567s]: sure you subscribe to the channel so you
+[565s-569s]: don't miss that if you enjoyed this
+[567s-571s]: video make sure you give it a like and
+[569s-573s]: thank you very much for watching I hope
+[571s-576s]: you've learned something like I have in
+[573s-577s]: the process of making it thank you for
+[576s-579s]: watching and I'll see you in the next
+[577s-579s]: one

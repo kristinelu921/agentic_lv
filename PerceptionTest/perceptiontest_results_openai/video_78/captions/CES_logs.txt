@@ -1,0 +1,20 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Adult with blue-painted fingernails): Description: Person with blue painted fingernails and a gold ring on one hand, wearing black capri pants, seen standing near a mustard yellow couch and handling a white shoe box and a Kinder marshmallow figurine.
+
+Character 2 (Kinder Marshmallow Figurine): Description: White and red Kinder figurine/character with a smiling face, red hat, orange shoes, waving hand, and the word "Kinder" on its body, found inside a white shoe box on a coffee table.
+
+SCENES:
+Scene 1 (Living Room with Yellow Couch): Description: Indoor living room area with a mustard yellow couch, light-brown wooden coffee table, and light-brown wooden floor; objects on the table include a white shoe box, a blue blister pack of pills, and a green object. [~frame_0004–frame_0011]
+
+EVENTS:
+Event 1 (Opening Shoe Box to Reveal Figurine): Description: Person 1 stands next to the mustard yellow couch and opens a white shoe box on the wooden coffee table, revealing the smiling Kinder marshmallow figurine inside; nearby are a blue blister pack of pills and a green object on the table. [~frame_0004]
+
+Event 2 (Holding Kinder Figurine Over Shoe Box): Description: Person 1 holds the white and red Kinder figurine with a smiling face and waving hand over the open white shoe box on the coffee table in front of the yellow couch. [~frame_0011]
+
+================================================================================
+Generated at: 2025-12-05 13:12:33
+================================================================================

@@ -1,0 +1,17 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+
+SCENES:
+Scene 1 (Black Table with Food) : Description: A black table with half-eaten burgers and fries on it, with "New York" written on the surface or nearby objects. [frame_0109]
+Scene 2 (Black Background with Text) : Description: A black background with white text, crediting music for a video about New York. [frame_0112]
+
+EVENTS:
+Event 1 (Display of Food) : Description: Multiple half-eaten burgers and fries are displayed on a black table. [frame_0109]
+Event 2 (Music Credit Display) : Description: The screen displays the music credit for the video. [frame_0112]
+
+================================================================================
+Generated at: 2025-11-14 07:12:50
+================================================================================

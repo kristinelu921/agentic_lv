@@ -1,0 +1,32 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Tony Stark/Iron Man (Middle-aged Man in Brown Suit): Description: A middle-aged man with short brown hair, wearing a brown suit, often seen in various scenes interacting with other characters.
+Man in Yellow Shirt (Middle-aged Man): Description: A man wearing a yellow shirt, often seen with black suspenders, appearing in various scenes, sometimes with a shocked or surprised expression.
+Man in Gray Shirt (Young Man): Description: A young man with short blond or brown hair, wearing a gray shirt, seen in different scenes, sometimes showing concern or shock.
+
+SCENES:
+Scene 1 (Bedroom): Description: A luxurious bedroom with a bed, dresser, and mirror, often seen with the Man in Yellow Shirt and Man in Gray Shirt. [frames/frame_0001 - frames/frame_0054]
+Scene 2 (Study/Library): Description: A dimly lit study or library with bookshelves, a desk, and comfortable seating, where the Man in Brown Suit is often seen. [frames/frame_0055 - frames/frame_0085]
+Scene 3 (Kitchen): Description: A modern kitchen with sleek appliances and a breakfast bar, where the Man in Brown Suit and Man in Blue Shirt interact. [frames/frame_0100 - frames/frame_0112]
+Scene 4 (Restaurant/Diner): Description: A dimly lit restaurant or diner, where the Man in Brown Suit and Man in Blue Shirt have a conversation. [frames/frame_0113 - frames/frame_0126]
+Scene 5 (Outdoor/Street): Description: An outdoor setting, possibly a city street or parking lot, where a blonde woman interacts with a man in a dark jacket. [frames/frame_0134 - frames/frame_0143]
+Scene 6 (Coffee Shop): Description: A coffee shop with a vintage espresso machine, where a blonde woman works. [frames/frame_0144 - frames/frame_0146]
+Scene 7 (Staircase/Hallway): Description: A staircase or hallway in a house, where a man and a blonde woman embrace. [frames/frame_0147 - frames/frame_0153]
+Scene 8 (Fandango MovieClips Advertisement): Description: A digital advertisement for Fandango MovieClips, featuring a dark blue and blue background with promotional text. [frames/frame_0157 - frames/frame_0166]
+
+EVENTS:
+Event 1 (Man in Yellow Shirt Falling): Description: The Man in Yellow Shirt falls from a bed as the Man in Gray Shirt stands nearby. [frames/frame_0010]
+Event 2 (Conversation in Bedroom): Description: The Man in Yellow Shirt and Man in Gray Shirt have a conversation in a bedroom, with the Man in Gray Shirt gesturing. [frames/frame_0020 - frames/frame_0023]
+Event 3 (Preparing for an Event): Description: The Man in Yellow Shirt prepares himself in front of a mirror, with the Man in Gray Shirt watching or assisting. [frames/frame_0024 - frames/frame_0035]
+Event 4 (Argument in Bedroom): Description: The Man in Yellow Shirt and Man in Gray Shirt have an argument in a luxurious bedroom. [frames/frame_0043 - frames/frame_0045]
+Event 5 (Conversation in Study): Description: The Man in Brown Suit has a conversation with the Man in Gray Shirt in a study or library. [frames/frame_0055 - frames/frame_0085]
+Event 6 (Making a Drink): Description: The Man in Brown Suit makes a drink for the Man in Blue Shirt in a kitchen. [frames/frame_0100 - frames/frame_0105]
+Event 7 (Conversation in Restaurant): Description: The Man in Brown Suit and Man in Blue Shirt have a conversation in a dimly lit restaurant or diner. [frames/frame_0113 - frames/frame_0126]
+Event 8 (Embracing on Staircase): Description: A man and a blonde woman embrace on a staircase in a house. [frames/frame_0147 - frames/frame_0153]
+
+================================================================================
+Generated at: 2025-11-26 07:56:12
+================================================================================

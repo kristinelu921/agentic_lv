@@ -1,0 +1,23 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+It looks like the frame-by-frame captions didn’t come through—your message just shows an empty set: `[]`.
+
+Right now I don’t have any information about the characters, setting, or events in the video, so I can’t produce a meaningful global summary.
+
+Please either:
+- Paste the captions data again (even if it’s long, that’s fine), or  
+- Upload/attach the file containing the captions text, or  
+- Provide at least a sample segment so I can infer style and content.
+
+Once I can see the captions, I’ll give you a concise global summary covering:
+- Main characters  
+- Setting(s)  
+- Plot arc  
+- Tone/vibes  
+- Notable recurring details or themes.
+
+================================================================================
+Generated at: 2025-12-05 13:50:36
+================================================================================

@@ -1,0 +1,26 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Man in Light Blue Shirt: Description: A man with short brown hair, wearing a light blue collared shirt and khaki pants.
+Young Boy: Description: A young boy wearing a white shirt and khaki shorts, often seen being carried or comforted by the Man in Light Blue Shirt.
+Middle-aged Woman: Description: A woman with light brown or blonde hair, seen wearing different outfits such as a brown dress with white polka dots or a beige checkered shirt.
+Woman in Brown Polka Dot Shirt: Description: A woman wearing a brown shirt with white polka dots, seen in a hallway.
+Police Officer: Description: A man wearing a black tie, light blue shirt, and black pants, seen standing in a doorway.
+
+SCENES:
+Scene 1 (Garden/Woods): Description: A garden or wooded area with lush greenery, where the Man in Light Blue Shirt is seen carrying the Young Boy. [Frames 1-4, 49-81]
+Scene 2 (Hallway/House): Description: A hallway or interior of a house with white walls and a black-and-white checkered floor, where various characters are seen walking or standing. [Frames 5-14, 40-44]
+Scene 3 (Living Room): Description: A living room with a couch, coffee table, and various decorative items, where the Man in Light Blue Shirt, Woman, and Young Boy are seen interacting. [Frames 19-39]
+Scene 4 (Movie Clips Website): Description: A website page displaying movie clips and related information, with a dark background and white and blue text. [Frames 85-114]
+
+EVENTS:
+Event 1 (Man Carrying Boy): Description: The Man in Light Blue Shirt is seen carrying the Young Boy through various locations, including a garden and a house. [Frames 1-4, 7-12]
+Event 2 (Tending to Boy's Wound): Description: The Man in Light Blue Shirt and Woman are seen tending to the Young Boy's head wound on a couch in a living room. [Frames 19-32]
+Event 3 (Gardening): Description: The Man in Light Blue Shirt and Woman are seen working together in a garden, planting and tending to plants. [Frames 49-81]
+Event 4 (Movie Clips Browsing): Description: The website page displays various movie clips and related information, with a focus on the movie "Asylum". [Frames 85-114]
+
+================================================================================
+Generated at: 2025-11-25 20:18:00
+================================================================================

@@ -1,0 +1,26 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Adult Male in Black Shirt and Camouflage Shorts/Pants): Description: Adult man wearing a black t-shirt (sometimes with gray/white side stripes) and black or beige camouflage-patterned shorts or pants, seen standing at/working around a light-colored wooden countertop or glass-fronted cabinet, manipulating kitchen objects like kettles, mugs, fruit, letter tiles, and small appliances.
+
+SCENES:
+Scene 1 (Wooden Countertop with Glass-Fronted Cabinet/Lower Shelf): Description: Indoor room with a light-colored wooden counter or table, often with a glass-fronted lower cabinet or glass panel. Various kitchen and decorative items appear on the counter: white electric kettle or pitcher, metal bowl with yellow apple or pear, red tomato or red egg, teal/blue mug with spoon, yellow swan/duck figurine, metal canisters, small appliances (egg boiler/steamer, slicer, grinder), and letter tiles spelling words like “CAFE” or “APPLE.” Background sometimes shows a white/beige wall, a glass door/window, or a desk with computer keyboard and mouse. [Approx. frames 0001–0034]
+
+EVENTS:
+Event 1 (Object Arrangement and Letter Tile Placement): Description: Person 1 stands at the wooden counter/cabinet arranging objects such as kettle, tomato, metal bowl with apple, teal mug, and letter tiles (e.g., forming “CAFE” or “APPLE”) on the surface. [Approx. frames 0001, 0003–0007, 0015–0017, 0019–0021, 0023–0025, 0031, 0033–0034]
+
+Event 2 (Pouring and Preparing Drinks): Description: Person 1 prepares drinks by pouring liquid from jars, bottles, or a white kettle into teal/blue/white mugs and stirring with a spoon, sometimes near a computer desk setup. [Approx. frames 0002, 0010–0011, 0018, 0022]
+
+Event 3 (Using/Washing with Water and Soap): Description: Person 1 pours water onto the countertop or into devices and washes/scrubs hands with soap at the same wooden counter, often near egg boilers, swan-shaped soap dispenser, and other kitchen items. [Approx. frames 0012, 0026, 0029, 0032]
+
+Event 4 (Handling Food Items – Banana, Egg, Tomato, Fruit): Description: Person 1 manipulates food items including peeling or holding a banana, operating an egg slicer with a tomato and boiled egg, and working around metal bowls with yellow apples or pears. [Approx. frames 0013, 0030]
+
+Event 5 (Interacting with Small Appliances and Devices): Description: Person 1 handles or operates small white devices such as an electric food steamer/egg boiler, an egg holder/boiler, an egg slicer, and possibly a grinder, pressing buttons or positioning food items inside. [Approx. frames 0009, 0021, 0023, 0029–0030]
+
+Event 6 (Using/Handling Metal Containers and Utensils): Description: Person 1 uses metal cups/containers and utensils, reaching into or arranging them near fruit, tomato, kettle, and other items on the wooden counter. [Approx. frames 0016–0020, 0028]
+
+================================================================================
+Generated at: 2025-12-05 10:51:58
+================================================================================

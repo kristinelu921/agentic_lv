@@ -1,0 +1,68 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Kitchen Man in Sweater/Apron): Description: Adult male, typically wearing a dark or grey/blue cable-knit or ribbed sweater; sometimes also wearing a dark/black apron. Seen working at a dark kitchen counter with tea items, eggs, and a sugar jar labeled “Zucchero,” preparing tea and cracking eggs. [frames 0001–0035]
+
+SCENES:
+Scene 1 (Home Kitchen Counter with Tea Setup): Description: Indoor home-style kitchen with a dark/black counter or dark brown surface. Counter often has a green mug (sometimes with logo text), a Twinings tea box (English Breakfast or Vanilla), a shiny metal kettle or container, a sugar jar labeled “Zucchero” with a red lid, brown and white eggs (sometimes stacked in/onto the sugar jar), and white paper cutouts/letters (e.g., large “D”). Background includes toaster, cabinets, bottles, and general kitchen clutter. [frames 0001–0035]
+
+EVENTS:
+Event 1 (Initial Tea Items on Counter): Description: Person 1 stands at the kitchen counter with hands over a shiny metal object and a black plastic object with a “C”-like logo; tea box (Twinings Vanilla), sugar jar “Zucchero,” and eggs visible, establishing the tea/egg setup. [frame 0001]
+
+Event 2 (Handling Mug and Setup): Description: Person 1, in sweater and black apron, places hands on black countertop, fingers around a black mug on saucer near toaster, sugar jar “Zucchero,” and an egg on its red lid, preparing or presenting the setup. [frame 0003]
+
+Event 3 (Cutting Paper on Counter): Description: Person 1 (blue cable-knit sweater) cuts a piece of white paper with a knife on the black countertop, possibly preparing letter/paper props. [frame 0004]
+
+Event 4 (Holding Food Item at Counter): Description: Person 1 in dark blue sweater stands in kitchen holding a small piece of food in left hand over dark brown table with various items, likely part of prep or demonstration. [frame 0005]
+
+Event 5 (Showing Tea Box and Mug): Description: Person 1 in dark grey cable-knit sweater holds a Twinings English Breakfast tea box in left hand and a dark green mug in right hand, presenting ingredients. [frame 0006]
+
+Event 6 (Adding Sugar with Packet and Spoon): Description: Person 1 in blue sweater holds a sugar packet in left hand and spoon in right over the dark countertop, preparing to add sugar to green mug amid tea box, metal container, sugar jar “Zucchero,” and egg. [frame 0007]
+
+Event 7 (Stirring Tea While Holding Tea Box): Description: Person 1 stirs contents of green mug with spoon in right hand while holding a brown tea box in left; tea setup includes toaster, red placemat with letters, sugar jar “Zucchero,” and eggs. [frame 0008]
+
+Event 8 (Gesturing/Explaining with Tea Setup): Description: Person 1 in blue sweater stands behind counter, gesturing with hands next to green mug and tea box, near a large white “D,” egg, and sugar jar “Zucchero” with an egg on top, likely explaining or presenting. [frame 0009]
+
+Event 9 (Pouring Hot Water from Kettle): Description: Person 1 in dark blue sweater pours from a silver kettle into a green mug on black counter, beginning to brew tea. [frame 0010]
+
+Event 10 (Close Pour of Tea from Kettle): Description: Close view of Person 1 pouring from shiny metal kettle into dark green mug on counter with red mat, Twinings tea box, and other kitchen items. [frame 0011]
+
+Event 11 (Pour with Visible Props): Description: Person 1 in dark blue sweater with ribbed cuffs pours from stainless-steel kettle into green mug on black table, next to white stencil letter “D,” brown egg, Twinings box, and “Zucchero” container, emphasizing tea preparation. [frame 0012]
+
+Event 12 (Pouring from Measuring Cup): Description: Person 1 in dark gray sweater pours liquid from a silver metal measuring cup, possibly into a mug or container as part of recipe or tea making. [frame 0013]
+
+Event 13 (Placing Tea Bag into Mug): Description: Person 1 in dark green sweater with black stripes holds a silver metal mug in left hand and puts a tea bag into a green mug on black countertop with letters “D” and “E,” Twinings tea, sugar jar “Zucchero,” and egg. [frame 0014]
+
+Event 14 (Cracking Egg into Bowl): Description: Person 1 in blue cable-knit sweater cracks an egg into a white bowl on black countertop, starting an egg-related preparation. [frame 0015]
+
+Event 15 (General Tea Making at Counter): Description: Person 1 in green sweater stands at kitchen counter involved in making tea, likely arranging or interacting with mug and tea items. [frame 0016]
+
+Event 16 (Presenting Branded Tea Cup and Box): Description: Person 1 in dark grey cable-knit sweater holds a dark green tea cup with white logo/text “CAD TEA 2004” and a brown Twinings tea box with yellow label, presenting them to camera. [frame 0020]
+
+Event 17 (Putting Tea Bag into Mug on Floral Cloth): Description: Person 1 in dark gray long-sleeve sweater places a tea bag into a green mug on brown counter with red floral tablecloth, Twinings box, egg, and sugar jar “Zucchero” with egg on lid. [frame 0021]
+
+Event 18 (Pouring Packaged Tea into PG Tips Mug): Description: Person 1 in dark green cable-knit sweater pours packet of Twinings English Breakfast tea into dark green mug labeled “PG tips,” with silver canister, red floral placemat, white “D,” egg, and “Zucchero” sugar jar on counter. [frame 0022]
+
+Event 19 (Stirring Mug Among Multiple Items): Description: Person 1 in dark gray long-sleeved shirt stirs dark green mug on kitchen counter surrounded by silver container, tea packet, sugar jar “Zucchero” with blue label and checkered pattern, and two eggs. [frame 0024]
+
+Event 20 (Close Stirring of Mug): Description: Close view of Person 1 stirring green mug with spoon next to metal canister, Twinings tea packet, stacked sugar jars labeled “Zucchero,” and an egg. [frame 0025]
+
+Event 21 (Adding Tea Bag to Mug – Dark Sweater): Description: Person 1 in dark blue sweater stands behind kitchen counter and prepares a cup of tea by adding a tea bag to dark green mug. [frame 0026]
+
+Event 22 (Tea Prep with Two Eggs and Vanilla Box): Description: Person 1 in gray long-sleeved sweater prepares tea in green mug on dark counter with metal container, Twinings vanilla tea packet/box, sugar jar “Zucchero,” and two eggs (one inside jar, one on counter). [frame 0027]
+
+Event 23 (Paper with Black Square on Counter): Description: Person 1 wearing grey check-patterned shirt under black apron stands with hands on counter, in front of a white paper with a black square, possibly introducing or demonstrating something. [frame 0030]
+
+Event 24 (Reaching Toward White Object and Ingredients): Description: Person 1 in grey sweater and black apron reaches toward white object on counter; nearby are an egg, brown box, and sugar jar “Zucchero” with red lid holding an egg. [frame 0031]
+
+Event 25 (Holding Paper While Tea and Eggs Visible): Description: Person 1 in gray long-sleeved shirt holds a white piece of paper in left hand, right hand hovering over countertop with Twinings box, Zucchero sugar jar with red lid and white egg on top, and brown egg, preparing or explaining setup. [frame 0032]
+
+Event 26 (Counter Layout with Letter D and Arrow): Description: Person 1 in dark blue apron stands behind black countertop with metal container, white paper cutout of letter “D” with right-pointing arrow, green mug, Twinings tea box, brown egg, Zucchero sugar bottle, and white egg on red lid, showcasing arrangement. [frame 0034]
+
+Event 27 (Static Setup with Corduroy Apron): Description: Person 1 in dark blue corduroy apron stands behind counter with silver coffee pot, dark green coffee mug, vanilla tea box, sugar jar “Zucchero” with red lid, and two eggs, presenting the full ingredient/prop layout. [frame 0035]
+
+================================================================================
+Generated at: 2025-12-05 12:33:46
+================================================================================

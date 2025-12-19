@@ -1,0 +1,29 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Stick Figure: Description: A simple, hand-drawn figure with a round head and stick limbs, often depicted sweating or experiencing distress.
+Hand holding a marker: Description: A fair-skinned hand holding various markers or pens, used for drawing on a white surface.
+
+SCENES:
+Scene 1 (Simple Drawing on White Surface): Description: A hand draws simple cartoons and diagrams on a white surface, illustrating concepts related to heat, sweating, and cooling. [1-12]
+Scene 2 (Disclaimer on Whiteboard): Description: A hand writes a disclaimer on a whiteboard, stating "Disclaimer: Physics can be gross." [13-16]
+Scene 3 (Diagrams on Whiteboard): Description: Simple diagrams illustrating water cooling, heat exchangers, and other concepts related to thermodynamics are drawn on a whiteboard. [17-27]
+Scene 4 (Simple Cartoons on White Surface): Description: A hand draws simple cartoons depicting various scenarios, including a car, computer, and factory emitting heat. [30-35]
+Scene 5 (Stick Figure Diagrams): Description: Stick figures are used to illustrate various concepts, including drinking cold water, sweating, and generating calories. [39-56]
+Scene 6 (Pie and Liquid Diagrams): Description: Simple drawings depict a pie being filled with a blue liquid, representing a concept related to calories or heat transfer. [59-68]
+Scene 7 (Stick Figure Experiencing Distress): Description: A stick figure is drawn with a sad or distressed expression, surrounded by squiggly lines indicating heat or sweat. [70-72]
+Scene 8 (Earth and Sun Diagrams): Description: Simple drawings depict the Earth and Sun, illustrating concepts related to evaporation and heat transfer. [73-99]
+Scene 9 (Stick Figure Activities): Description: Stick figures are used to illustrate various activities, including exercising, drinking water, and sweating, with accompanying text describing caloric expenditure. [101-107]
+Scene 10 (Stick Figure Illness): Description: Stick figures are depicted with feverish expressions, blue dots, and red squiggly lines, illustrating a concept related to illness or infection. [111-117]
+Scene 11 (GiveWell Website): Description: Screenshots of the GiveWell website are displayed, featuring information on top charities, donation options, and supporter lists. [173-221]
+
+EVENTS:
+Event 1 (Drawing Simple Cartoons): Description: A hand draws simple cartoons on a white surface, illustrating various concepts related to heat and thermodynamics. [1-12]
+Event 2 (Writing Disclaimer): Description: A hand writes a disclaimer on a whiteboard, stating "Disclaimer: Physics can be gross." [13-16]
+Event 3 (Illustrating Concepts): Description: Simple diagrams and cartoons are drawn to illustrate various concepts related to thermodynamics, heat transfer, and caloric expenditure. [17-221]
+
+================================================================================
+Generated at: 2025-12-05 09:24:20
+================================================================================

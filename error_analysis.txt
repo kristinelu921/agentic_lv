@@ -1,0 +1,28 @@
+VIDEOMME:
+id 001: 001-3: how many stockings, finds the right frame, counts wrong. (VLM CAPABILITY)
+
+002-1: need captions
+002-2: need captions
+
+005-1: can't count
+005-3: can't tell left from right (confusing display)
+
+009-3: need captions
+012-1: right
+013-2: need to lower scene threshold
+
+014-3: need captions
+018-2: horrible at counting across time. consider scene changes. 
+
+019-1: some philosophical view, needs better context from the full video. 
+
+020-3: need audio captions
+022-2: unsolvable
+
+028-1 unable to tell difference between heart and liver
+
+028-3 very bad at motion tracking people throughout videos.
+
+overall contexts
+
+CinePile:

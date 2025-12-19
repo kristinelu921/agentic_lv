@@ -1,0 +1,15 @@
+argparse
+asyncio
+typing
+together
+google
+google-genai
+openai
+torch
+torchvision
+transformers
+pillow
+tqdm
+datasets
+yt-dlp
+numpy

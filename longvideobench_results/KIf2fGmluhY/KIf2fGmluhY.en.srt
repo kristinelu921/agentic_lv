@@ -1,0 +1,3208 @@
+1
+00:00:00,719 --> 00:00:06,420
+hello everyone my name is yogesh rawat
+
+2
+00:00:03,600 --> 00:00:08,160
+and I'm an assistant professor in Center
+
+3
+00:00:06,420 --> 00:00:10,620
+for research and computer vision at
+
+4
+00:00:08,160 --> 00:00:12,420
+University of Central Florida today I
+
+5
+00:00:10,620 --> 00:00:16,460
+will talk about spatial temporal
+
+6
+00:00:12,420 --> 00:00:16,460
+learning in videos with limited labels
+
+7
+00:00:16,680 --> 00:00:19,859
+this is going to be the outline for my
+
+8
+00:00:18,779 --> 00:00:22,500
+talk
+
+9
+00:00:19,859 --> 00:00:25,019
+first uh we'll briefly talk about what
+
+10
+00:00:22,500 --> 00:00:27,420
+spatial temporal learning is in videos
+
+11
+00:00:25,019 --> 00:00:30,240
+then I will give some motivation of why
+
+12
+00:00:27,420 --> 00:00:32,040
+we need a limited level learning
+
+13
+00:00:30,240 --> 00:00:34,200
+then I will talk about two different
+
+14
+00:00:32,040 --> 00:00:37,200
+aspects of how we can learn from limited
+
+15
+00:00:34,200 --> 00:00:39,059
+labels the first one will cover semi
+
+16
+00:00:37,200 --> 00:00:42,180
+supervised learning and the second part
+
+17
+00:00:39,059 --> 00:00:44,579
+is going to cover sparse Active Learning
+
+18
+00:00:42,180 --> 00:00:47,340
+so let's first try to understand uh what
+
+19
+00:00:44,579 --> 00:00:49,200
+spatial temporal learning in video means
+
+20
+00:00:47,340 --> 00:00:52,020
+so given a video
+
+21
+00:00:49,200 --> 00:00:54,719
+let's say we have a task where we want
+
+22
+00:00:52,020 --> 00:00:56,879
+to specio Temporary localize uh
+
+23
+00:00:54,719 --> 00:00:59,579
+something in that video so that will
+
+24
+00:00:56,879 --> 00:01:01,500
+require localization at frame level and
+
+25
+00:00:59,579 --> 00:01:04,680
+this could include either burning boxes
+
+26
+00:01:01,500 --> 00:01:06,720
+or pixel wise segmentation and here I'm
+
+27
+00:01:04,680 --> 00:01:09,540
+showing two different videos on the left
+
+28
+00:01:06,720 --> 00:01:12,320
+you can see uh we are interested in
+
+29
+00:01:09,540 --> 00:01:15,240
+detecting this kid playing with a ball
+
+30
+00:01:12,320 --> 00:01:17,040
+and we The annotation we need is the
+
+31
+00:01:15,240 --> 00:01:19,140
+bonding box surrounding the ball or the
+
+32
+00:01:17,040 --> 00:01:21,900
+baby so that will be like bounding box
+
+33
+00:01:19,140 --> 00:01:23,520
+every frame and on the right we have a
+
+34
+00:01:21,900 --> 00:01:25,619
+pixel wise annotation which is also you
+
+35
+00:01:23,520 --> 00:01:29,220
+can say a kind of segmentation where we
+
+36
+00:01:25,619 --> 00:01:32,580
+need like every pixel to be annotated
+
+37
+00:01:29,220 --> 00:01:34,140
+now apart from that uh annotation we
+
+38
+00:01:32,580 --> 00:01:36,299
+also need instance level prediction
+
+39
+00:01:34,140 --> 00:01:38,820
+which means that if you are trying to
+
+40
+00:01:36,299 --> 00:01:41,520
+localize some instance in this long
+
+41
+00:01:38,820 --> 00:01:43,500
+video then for each instance you should
+
+42
+00:01:41,520 --> 00:01:45,240
+know like what is happening at that
+
+43
+00:01:43,500 --> 00:01:46,740
+particular location for example the
+
+44
+00:01:45,240 --> 00:01:48,780
+video I'm showing right here you can see
+
+45
+00:01:46,740 --> 00:01:50,759
+like a card is entering so let's say if
+
+46
+00:01:48,780 --> 00:01:54,420
+you're interested in those activities
+
+47
+00:01:50,759 --> 00:01:56,280
+then we will localize uh that card and
+
+48
+00:01:54,420 --> 00:01:57,960
+then you can see that that activity is
+
+49
+00:01:56,280 --> 00:02:00,180
+actually splitting into two a person
+
+50
+00:01:57,960 --> 00:02:01,680
+like is getting out of the car so then
+
+51
+00:02:00,180 --> 00:02:04,020
+we will so those two will be like two
+
+52
+00:02:01,680 --> 00:02:05,820
+independent instances so we'll have to
+
+53
+00:02:04,020 --> 00:02:07,979
+make predictions about those two
+
+54
+00:02:05,820 --> 00:02:09,899
+instances separately
+
+55
+00:02:07,979 --> 00:02:11,580
+now let's try to understand what are the
+
+56
+00:02:09,899 --> 00:02:13,680
+different tasks which actually come
+
+57
+00:02:11,580 --> 00:02:16,620
+under this umbrella the first one is
+
+58
+00:02:13,680 --> 00:02:19,080
+video action detection and the idea here
+
+59
+00:02:16,620 --> 00:02:20,580
+is given a long untrimmed video or a
+
+60
+00:02:19,080 --> 00:02:23,099
+trend video
+
+61
+00:02:20,580 --> 00:02:25,020
+you want to detect what activity is
+
+62
+00:02:23,099 --> 00:02:25,800
+being performed by a reactor in the
+
+63
+00:02:25,020 --> 00:02:27,420
+video
+
+64
+00:02:25,800 --> 00:02:30,180
+and there could be multiple activities
+
+65
+00:02:27,420 --> 00:02:32,160
+happening at the same time and here what
+
+66
+00:02:30,180 --> 00:02:35,459
+we want is we want to space you
+
+67
+00:02:32,160 --> 00:02:37,620
+temporarily localize that actor and also
+
+68
+00:02:35,459 --> 00:02:40,040
+identify which action is being performed
+
+69
+00:02:37,620 --> 00:02:42,959
+by that actor in the video
+
+70
+00:02:40,040 --> 00:02:45,300
+then a closely related task is active
+
+71
+00:02:42,959 --> 00:02:47,220
+action detection where instead of just
+
+72
+00:02:45,300 --> 00:02:49,319
+having humans as actors we can have like
+
+73
+00:02:47,220 --> 00:02:52,560
+any other objects as well performing
+
+74
+00:02:49,319 --> 00:02:54,540
+some kind of activities okay
+
+75
+00:02:52,560 --> 00:02:56,040
+and then another interesting task in
+
+76
+00:02:54,540 --> 00:02:58,440
+this category is video segmentation
+
+77
+00:02:56,040 --> 00:03:00,599
+where we are interested in like
+
+78
+00:02:58,440 --> 00:03:01,620
+segmenting different objects present in
+
+79
+00:03:00,599 --> 00:03:03,540
+the video
+
+80
+00:03:01,620 --> 00:03:04,739
+so in this one mean we might not be
+
+81
+00:03:03,540 --> 00:03:06,599
+interested in what kind of activities
+
+82
+00:03:04,739 --> 00:03:10,879
+are being performed but we only want to
+
+83
+00:03:06,599 --> 00:03:10,879
+segment those uh actors or those objects
+
+84
+00:03:11,400 --> 00:03:16,200
+now let's try to understand if we have
+
+85
+00:03:14,099 --> 00:03:17,940
+to solve such a task what kind of
+
+86
+00:03:16,200 --> 00:03:20,159
+annotations will be required as you have
+
+87
+00:03:17,940 --> 00:03:22,140
+seen so far like this require like dense
+
+88
+00:03:20,159 --> 00:03:24,360
+annotations which will be on every frame
+
+89
+00:03:22,140 --> 00:03:26,519
+and if it's pixel wise it will be very
+
+90
+00:03:24,360 --> 00:03:28,080
+costly even if it's bonding box that's
+
+91
+00:03:26,519 --> 00:03:31,159
+going to be very costly because it's on
+
+92
+00:03:28,080 --> 00:03:33,900
+every frame and if if it's a long video
+
+93
+00:03:31,159 --> 00:03:35,760
+then again if you if you count that like
+
+94
+00:03:33,900 --> 00:03:38,280
+if you try to count that annotation cost
+
+95
+00:03:35,760 --> 00:03:40,860
+it's going to be a lot okay so this uh
+
+96
+00:03:38,280 --> 00:03:43,319
+you can also say is a dense labeling for
+
+97
+00:03:40,860 --> 00:03:46,019
+example this video we uh which we uh saw
+
+98
+00:03:43,319 --> 00:03:47,519
+earlier you can see uh each pixel is
+
+99
+00:03:46,019 --> 00:03:50,280
+being segmented so this is actually
+
+100
+00:03:47,519 --> 00:03:52,980
+output of a trained model but to be
+
+101
+00:03:50,280 --> 00:03:54,840
+successfully able to train that model we
+
+102
+00:03:52,980 --> 00:03:56,519
+need this kind of annotation even before
+
+103
+00:03:54,840 --> 00:04:00,540
+starting
+
+104
+00:03:56,519 --> 00:04:02,400
+okay so the the whole idea is this these
+
+105
+00:04:00,540 --> 00:04:03,860
+uh dense prediction tasks require a lot
+
+106
+00:04:02,400 --> 00:04:05,280
+of annotations
+
+107
+00:04:03,860 --> 00:04:07,200
+[Music]
+
+108
+00:04:05,280 --> 00:04:09,000
+that's the motivation of my talk today
+
+109
+00:04:07,200 --> 00:04:11,220
+and how we can actually save the
+
+110
+00:04:09,000 --> 00:04:14,280
+sanitation cost
+
+111
+00:04:11,220 --> 00:04:16,919
+now the first point is do we really need
+
+112
+00:04:14,280 --> 00:04:18,120
+like these annotations to be dense Okay
+
+113
+00:04:16,919 --> 00:04:20,040
+so
+
+114
+00:04:18,120 --> 00:04:21,900
+can we actually
+
+115
+00:04:20,040 --> 00:04:24,060
+save in terms of when we are actually
+
+116
+00:04:21,900 --> 00:04:26,160
+annotating these uh these these videos
+
+117
+00:04:24,060 --> 00:04:29,639
+so basically we will cover two different
+
+118
+00:04:26,160 --> 00:04:32,280
+aspects the first one is we'll look into
+
+119
+00:04:29,639 --> 00:04:34,800
+do we annotate every video so for
+
+120
+00:04:32,280 --> 00:04:36,780
+example we have 100 000 videos then it
+
+121
+00:04:34,800 --> 00:04:39,180
+could be like not all videos are very
+
+122
+00:04:36,780 --> 00:04:41,100
+important uh to train the model and in
+
+123
+00:04:39,180 --> 00:04:42,419
+this aspect we are going to uh we are
+
+124
+00:04:41,100 --> 00:04:44,100
+going to look into how we can actually
+
+125
+00:04:42,419 --> 00:04:46,860
+perform semi-supervised learning for
+
+126
+00:04:44,100 --> 00:04:48,600
+these dense spatial temporal tasks and
+
+127
+00:04:46,860 --> 00:04:50,639
+the idea will be we'll try to utilize
+
+128
+00:04:48,600 --> 00:04:51,720
+the unlabeled videos as well when we
+
+129
+00:04:50,639 --> 00:04:54,780
+learn
+
+130
+00:04:51,720 --> 00:04:57,180
+the second aspect is
+
+131
+00:04:54,780 --> 00:04:58,800
+okay all videos might be important but
+
+132
+00:04:57,180 --> 00:05:00,360
+the question is like do we really need
+
+133
+00:04:58,800 --> 00:05:01,259
+to annotate each and every frame in the
+
+134
+00:05:00,360 --> 00:05:03,360
+video
+
+135
+00:05:01,259 --> 00:05:05,280
+so in this aspect we'll look into how we
+
+136
+00:05:03,360 --> 00:05:07,680
+can actually use active learning to
+
+137
+00:05:05,280 --> 00:05:09,780
+select which frames to annotate and the
+
+138
+00:05:07,680 --> 00:05:11,340
+the main idea is how we can utilize the
+
+139
+00:05:09,780 --> 00:05:13,380
+temporal continuity which is present in
+
+140
+00:05:11,340 --> 00:05:16,380
+videos
+
+141
+00:05:13,380 --> 00:05:18,180
+okay so then we have these two uh
+
+142
+00:05:16,380 --> 00:05:20,699
+these two on the agenda today let's
+
+143
+00:05:18,180 --> 00:05:23,100
+start with 7 supervised learning this is
+
+144
+00:05:20,699 --> 00:05:27,360
+based on one of our recent work my PhD
+
+145
+00:05:23,100 --> 00:05:29,280
+student Akash did for cdpr 2022
+
+146
+00:05:27,360 --> 00:05:30,780
+uh so basically we'll start with video
+
+147
+00:05:29,280 --> 00:05:32,460
+action detection but it's like a very
+
+148
+00:05:30,780 --> 00:05:34,440
+generalized approach and later I will
+
+149
+00:05:32,460 --> 00:05:37,680
+show you that this can also be used for
+
+150
+00:05:34,440 --> 00:05:39,960
+video object segmentation
+
+151
+00:05:37,680 --> 00:05:42,600
+now let's try to understand this video
+
+152
+00:05:39,960 --> 00:05:45,000
+action detection task in more detail
+
+153
+00:05:42,600 --> 00:05:46,740
+so the first thing is we need
+
+154
+00:05:45,000 --> 00:05:48,600
+action classification which is like
+
+155
+00:05:46,740 --> 00:05:50,699
+given a video we need to know what
+
+156
+00:05:48,600 --> 00:05:52,320
+different activities are happening so
+
+157
+00:05:50,699 --> 00:05:53,880
+that's the first part the second part is
+
+158
+00:05:52,320 --> 00:05:55,320
+the spatial temporal localization which
+
+159
+00:05:53,880 --> 00:05:57,479
+we have been discussing
+
+160
+00:05:55,320 --> 00:05:59,340
+and here are some sample videos where
+
+161
+00:05:57,479 --> 00:06:01,259
+you can see that uh this is basically
+
+162
+00:05:59,340 --> 00:06:03,960
+not pixel level this is a bounding box
+
+163
+00:06:01,259 --> 00:06:06,139
+detections so for each frame you have
+
+164
+00:06:03,960 --> 00:06:10,380
+these mounting boxes available
+
+165
+00:06:06,139 --> 00:06:12,780
+and so Under The semi-score Voice setter
+
+166
+00:06:10,380 --> 00:06:14,940
+we'll see how we can utilize like some
+
+167
+00:06:12,780 --> 00:06:17,940
+of the unlabeled videos
+
+168
+00:06:14,940 --> 00:06:19,800
+or for learning a good uh good spatial
+
+169
+00:06:17,940 --> 00:06:22,440
+temporal detection model
+
+170
+00:06:19,800 --> 00:06:24,600
+okay so most of the existing approaches
+
+171
+00:06:22,440 --> 00:06:26,759
+uh it's it's kind of supervised learning
+
+172
+00:06:24,600 --> 00:06:29,340
+we assume that annotations are available
+
+173
+00:06:26,759 --> 00:06:32,100
+for all the videos which will include
+
+174
+00:06:29,340 --> 00:06:34,080
+the video level uh video level labels
+
+175
+00:06:32,100 --> 00:06:37,139
+and then the spatial temporary bonding
+
+176
+00:06:34,080 --> 00:06:39,000
+boxes or pixel wise annotations
+
+177
+00:06:37,139 --> 00:06:40,680
+there are some Works which are actually
+
+178
+00:06:39,000 --> 00:06:44,100
+looking into weak supervision and the
+
+179
+00:06:40,680 --> 00:06:45,360
+idea here is we only have annotation at
+
+180
+00:06:44,100 --> 00:06:46,979
+a video level
+
+181
+00:06:45,360 --> 00:06:48,600
+so which which means to say is that we
+
+182
+00:06:46,979 --> 00:06:51,419
+don't have detections and the idea is
+
+183
+00:06:48,600 --> 00:06:53,520
+can we utilize some image based person
+
+184
+00:06:51,419 --> 00:06:55,800
+detections or object detection for the
+
+185
+00:06:53,520 --> 00:06:58,560
+for the tense detection but video level
+
+186
+00:06:55,800 --> 00:07:00,000
+annotation for uh the the week
+
+187
+00:06:58,560 --> 00:07:01,620
+supervision
+
+188
+00:07:00,000 --> 00:07:04,919
+this is an interesting idea but the
+
+189
+00:07:01,620 --> 00:07:06,479
+issue is when we when we try to
+
+190
+00:07:04,919 --> 00:07:08,880
+when we try to compare the performance
+
+191
+00:07:06,479 --> 00:07:11,340
+of such a method against supervised they
+
+192
+00:07:08,880 --> 00:07:13,759
+actually are uh they perform very very
+
+193
+00:07:11,340 --> 00:07:13,759
+badly
+
+194
+00:07:15,600 --> 00:07:20,940
+okay so then um the idea is semi
+
+195
+00:07:19,020 --> 00:07:23,280
+supervised learning as I said so we'll
+
+196
+00:07:20,940 --> 00:07:25,860
+have a small set of labeled or videos
+
+197
+00:07:23,280 --> 00:07:29,460
+where we'll have both class level labels
+
+198
+00:07:25,860 --> 00:07:31,199
+as well as frame level annotations
+
+199
+00:07:29,460 --> 00:07:32,520
+okay which means that you will have some
+
+200
+00:07:31,199 --> 00:07:34,440
+videos where you will know which
+
+201
+00:07:32,520 --> 00:07:36,120
+activity is happening and then you will
+
+202
+00:07:34,440 --> 00:07:38,400
+also have frame wise annotations for
+
+203
+00:07:36,120 --> 00:07:39,840
+these and apart from these we'll have
+
+204
+00:07:38,400 --> 00:07:41,759
+lot of unlabeled videos and we'll
+
+205
+00:07:39,840 --> 00:07:44,720
+utilize both labeled and unlabeled
+
+206
+00:07:41,759 --> 00:07:47,720
+videos at the same time
+
+207
+00:07:44,720 --> 00:07:47,720
+foreign
+
+208
+00:07:50,479 --> 00:07:55,500
+there is a lot of research uh in in case
+
+209
+00:07:53,699 --> 00:07:56,940
+of image classification and even
+
+210
+00:07:55,500 --> 00:07:58,800
+recently like we have seen a lot of work
+
+211
+00:07:56,940 --> 00:08:00,180
+in object detection
+
+212
+00:07:58,800 --> 00:08:01,800
+now basically there are two different
+
+213
+00:08:00,180 --> 00:08:04,800
+approaches the first one is pseudo
+
+214
+00:08:01,800 --> 00:08:06,979
+labeling where uh we train a model using
+
+215
+00:08:04,800 --> 00:08:09,419
+whatever annotations we have available
+
+216
+00:08:06,979 --> 00:08:10,860
+and then we try to create Studio labels
+
+217
+00:08:09,419 --> 00:08:12,419
+on the unlabeled set and then we keep
+
+218
+00:08:10,860 --> 00:08:15,240
+repeating that process in an iterating
+
+219
+00:08:12,419 --> 00:08:17,720
+iterative approach now the issue with
+
+220
+00:08:15,240 --> 00:08:19,860
+such an approach is in case of videos
+
+221
+00:08:17,720 --> 00:08:22,199
+training models actually require a lot
+
+222
+00:08:19,860 --> 00:08:24,539
+of time so having that iterative
+
+223
+00:08:22,199 --> 00:08:25,680
+approach is not a favorable uh way to
+
+224
+00:08:24,539 --> 00:08:27,780
+move forward
+
+225
+00:08:25,680 --> 00:08:30,120
+so the other variation is consistency
+
+226
+00:08:27,780 --> 00:08:32,700
+regulation which is actually a single
+
+227
+00:08:30,120 --> 00:08:35,700
+step process and we try to utilize the
+
+228
+00:08:32,700 --> 00:08:37,979
+unlabeled uh samples not using pseudo
+
+229
+00:08:35,700 --> 00:08:39,599
+levels but based on like some kind of
+
+230
+00:08:37,979 --> 00:08:43,320
+consistency between two different views
+
+231
+00:08:39,599 --> 00:08:45,600
+of those samples okay so we will try to
+
+232
+00:08:43,320 --> 00:08:46,980
+utilize this consistency regulation uh
+
+233
+00:08:45,600 --> 00:08:49,680
+when we talk about some supervised
+
+234
+00:08:46,980 --> 00:08:52,680
+learning for spatial temporal detection
+
+235
+00:08:49,680 --> 00:08:52,680
+foreign
+
+236
+00:08:56,000 --> 00:09:00,660
+supervised learning
+
+237
+00:08:57,959 --> 00:09:02,940
+for image level uh classification we
+
+238
+00:09:00,660 --> 00:09:04,920
+know that we can actually use the
+
+239
+00:09:02,940 --> 00:09:07,080
+prediction and compute consistency
+
+240
+00:09:04,920 --> 00:09:09,000
+between two different views of images
+
+241
+00:09:07,080 --> 00:09:10,320
+and at classification level it's
+
+242
+00:09:09,000 --> 00:09:13,560
+actually uh
+
+243
+00:09:10,320 --> 00:09:16,320
+easy to do and same can be extended to
+
+244
+00:09:13,560 --> 00:09:18,660
+object detection in images
+
+245
+00:09:16,320 --> 00:09:20,760
+the the challenge is how this can be
+
+246
+00:09:18,660 --> 00:09:22,620
+extended to videos where we have not
+
+247
+00:09:20,760 --> 00:09:24,600
+just like video level predictions we
+
+248
+00:09:22,620 --> 00:09:26,700
+also have spatial temporal or you can
+
+249
+00:09:24,600 --> 00:09:28,140
+say like dense predictions okay of
+
+250
+00:09:26,700 --> 00:09:30,420
+course we can make use of classification
+
+251
+00:09:28,140 --> 00:09:31,920
+consistency consistency so that part is
+
+252
+00:09:30,420 --> 00:09:34,019
+going to be there
+
+253
+00:09:31,920 --> 00:09:36,000
+the second part is the spatial temporal
+
+254
+00:09:34,019 --> 00:09:37,680
+consistency now the issue is if you just
+
+255
+00:09:36,000 --> 00:09:40,380
+try to extend these approaches uh what
+
+256
+00:09:37,680 --> 00:09:42,300
+we have for images
+
+257
+00:09:40,380 --> 00:09:44,880
+either for classification or object
+
+258
+00:09:42,300 --> 00:09:47,700
+detection they it doesn't cover like the
+
+259
+00:09:44,880 --> 00:09:49,920
+temporal aspect of video okay so
+
+260
+00:09:47,700 --> 00:09:52,200
+specifically focusing on that uh we look
+
+261
+00:09:49,920 --> 00:09:53,160
+into like two type of constraints we
+
+262
+00:09:52,200 --> 00:09:55,260
+have
+
+263
+00:09:53,160 --> 00:09:57,120
+which we can be utilized for spatial
+
+264
+00:09:55,260 --> 00:09:58,620
+temporal consistency and they are
+
+265
+00:09:57,120 --> 00:10:00,540
+exploiting the temporal contradicting
+
+266
+00:09:58,620 --> 00:10:02,339
+videos the first one is temporal
+
+267
+00:10:00,540 --> 00:10:03,839
+coherence and the second is temporal
+
+268
+00:10:02,339 --> 00:10:06,060
+gradient and both these ideas actually
+
+269
+00:10:03,839 --> 00:10:08,519
+try to utilize that you will have some
+
+270
+00:10:06,060 --> 00:10:10,620
+kind of continuity in in videos your
+
+271
+00:10:08,519 --> 00:10:13,440
+actors or your objects are not going to
+
+272
+00:10:10,620 --> 00:10:14,940
+move like suddenly across frames as you
+
+273
+00:10:13,440 --> 00:10:17,580
+move a long time
+
+274
+00:10:14,940 --> 00:10:19,860
+and we try to exploit that continuity
+
+275
+00:10:17,580 --> 00:10:22,080
+now let's talk about the first aspect
+
+276
+00:10:19,860 --> 00:10:24,360
+which is temporal coherence
+
+277
+00:10:22,080 --> 00:10:27,180
+so in in this uh
+
+278
+00:10:24,360 --> 00:10:30,720
+in this aspect what we try to do is we
+
+279
+00:10:27,180 --> 00:10:32,880
+try to estimate how much the how much
+
+280
+00:10:30,720 --> 00:10:36,000
+the object is actually moving
+
+281
+00:10:32,880 --> 00:10:37,920
+as we move along a long time so we're
+
+282
+00:10:36,000 --> 00:10:40,200
+looking into the short term fine rate
+
+283
+00:10:37,920 --> 00:10:43,019
+changes in the pixel values
+
+284
+00:10:40,200 --> 00:10:45,360
+and what we do is if we have let's say
+
+285
+00:10:43,019 --> 00:10:46,740
+detect it at each pixel whether we have
+
+286
+00:10:45,360 --> 00:10:49,140
+an object present on some activity
+
+287
+00:10:46,740 --> 00:10:51,480
+happening or not we try to look into the
+
+288
+00:10:49,140 --> 00:10:53,640
+neighborhood the for the the future the
+
+289
+00:10:51,480 --> 00:10:56,100
+future frames and the previous frames
+
+290
+00:10:53,640 --> 00:10:58,920
+and then we try to compute the variance
+
+291
+00:10:56,100 --> 00:11:01,860
+map how much of a change like we are
+
+292
+00:10:58,920 --> 00:11:04,079
+observing okay so this change should be
+
+293
+00:11:01,860 --> 00:11:06,360
+should have some kind of continuity as
+
+294
+00:11:04,079 --> 00:11:07,980
+we move along time and we try to use
+
+295
+00:11:06,360 --> 00:11:10,440
+that as a constraint when we train the
+
+296
+00:11:07,980 --> 00:11:12,480
+model on unlabeled samples
+
+297
+00:11:10,440 --> 00:11:14,220
+okay this is like one sample which shows
+
+298
+00:11:12,480 --> 00:11:15,779
+that let's say this activity uh
+
+299
+00:11:14,220 --> 00:11:16,680
+happening on the on the video shown on
+
+300
+00:11:15,779 --> 00:11:19,140
+the left
+
+301
+00:11:16,680 --> 00:11:20,820
+and if the detection of this activity if
+
+302
+00:11:19,140 --> 00:11:24,000
+you try to compute the the variance
+
+303
+00:11:20,820 --> 00:11:26,220
+across time then the heat map for that
+
+304
+00:11:24,000 --> 00:11:28,320
+is actually shown on the on the right so
+
+305
+00:11:26,220 --> 00:11:30,779
+this is in a way is
+
+306
+00:11:28,320 --> 00:11:33,800
+is telling you where the motion is
+
+307
+00:11:30,779 --> 00:11:33,800
+actually happening in the video
+
+308
+00:11:34,140 --> 00:11:39,600
+okay so moving on to the second aspect
+
+309
+00:11:36,300 --> 00:11:41,519
+we have temporal gradient
+
+310
+00:11:39,600 --> 00:11:43,500
+the idea here is it's somewhat like
+
+311
+00:11:41,519 --> 00:11:45,300
+relevant to what we uh when we're trying
+
+312
+00:11:43,500 --> 00:11:47,880
+to compute the variance but in this case
+
+313
+00:11:45,300 --> 00:11:50,279
+we're trying to look into derivatives
+
+314
+00:11:47,880 --> 00:11:53,279
+so if we compute first order derivative
+
+315
+00:11:50,279 --> 00:11:54,540
+across frames for like detection from
+
+316
+00:11:53,279 --> 00:11:56,579
+the network which is saying whether some
+
+317
+00:11:54,540 --> 00:11:58,320
+activity is happening or not then the
+
+318
+00:11:56,579 --> 00:12:01,320
+first order derivative is going to give
+
+319
+00:11:58,320 --> 00:12:03,000
+you like some kind of flow map how the
+
+320
+00:12:01,320 --> 00:12:05,880
+pixels are actually moving or what kind
+
+321
+00:12:03,000 --> 00:12:06,959
+of motion do you have okay so that is
+
+322
+00:12:05,880 --> 00:12:08,279
+the first order the second order
+
+323
+00:12:06,959 --> 00:12:10,019
+derivative if you compute that it's
+
+324
+00:12:08,279 --> 00:12:12,480
+going to give you change in first order
+
+325
+00:12:10,019 --> 00:12:14,519
+right so that's kind of how fast that
+
+326
+00:12:12,480 --> 00:12:16,140
+action was actually happening or the
+
+327
+00:12:14,519 --> 00:12:17,760
+rate of change of action
+
+328
+00:12:16,140 --> 00:12:19,860
+okay so we look into the second order
+
+329
+00:12:17,760 --> 00:12:21,420
+derivative here and again similar to
+
+330
+00:12:19,860 --> 00:12:23,399
+variance map we try to compute gradient
+
+331
+00:12:21,420 --> 00:12:25,740
+map for each pixel across the videos
+
+332
+00:12:23,399 --> 00:12:29,600
+which will tell you like the long term
+
+333
+00:12:25,740 --> 00:12:29,600
+smoothness in any of videos
+
+334
+00:12:29,940 --> 00:12:33,540
+and this is another example we have a
+
+335
+00:12:31,800 --> 00:12:35,820
+video on the left where some activities
+
+336
+00:12:33,540 --> 00:12:38,820
+happening and on the right uh it's
+
+337
+00:12:35,820 --> 00:12:41,160
+showing you the gradient map of this
+
+338
+00:12:38,820 --> 00:12:43,440
+this activity okay again you can look at
+
+339
+00:12:41,160 --> 00:12:45,420
+that like this is a kind of
+
+340
+00:12:43,440 --> 00:12:46,860
+trying to focus on those regions where
+
+341
+00:12:45,420 --> 00:12:50,959
+some activities happening and the rate
+
+342
+00:12:46,860 --> 00:12:50,959
+of change is actually very very high
+
+343
+00:12:51,360 --> 00:12:55,440
+now putting all those two constraints
+
+344
+00:12:53,639 --> 00:12:57,779
+together let me quickly go over how we
+
+345
+00:12:55,440 --> 00:13:00,720
+can utilize those constraints to train
+
+346
+00:12:57,779 --> 00:13:03,120
+any spatial temporal detection model
+
+347
+00:13:00,720 --> 00:13:05,279
+and uh this is like the overall approach
+
+348
+00:13:03,120 --> 00:13:07,440
+but let me walk uh work it through each
+
+349
+00:13:05,279 --> 00:13:09,060
+step of this
+
+350
+00:13:07,440 --> 00:13:11,579
+now since you know we have both
+
+351
+00:13:09,060 --> 00:13:13,320
+unlabeled and labeled videos so what we
+
+352
+00:13:11,579 --> 00:13:15,060
+do is irrespective of whether it's a
+
+353
+00:13:13,320 --> 00:13:17,339
+label video or unlabeled video we take
+
+354
+00:13:15,060 --> 00:13:19,560
+that we create two different views of
+
+355
+00:13:17,339 --> 00:13:21,899
+that video so first is the original view
+
+356
+00:13:19,560 --> 00:13:24,420
+second is the augmented View
+
+357
+00:13:21,899 --> 00:13:25,980
+and we take like a base model so this
+
+358
+00:13:24,420 --> 00:13:27,779
+could be any model which can actually
+
+359
+00:13:25,980 --> 00:13:29,700
+given a video perform video action
+
+360
+00:13:27,779 --> 00:13:33,779
+detection or any other task
+
+361
+00:13:29,700 --> 00:13:35,579
+okay so we we take that a video pass it
+
+362
+00:13:33,779 --> 00:13:37,139
+to the model and the model will tell you
+
+363
+00:13:35,579 --> 00:13:38,700
+which activity is happening and it will
+
+364
+00:13:37,139 --> 00:13:41,519
+also tell you this patient Emperor
+
+365
+00:13:38,700 --> 00:13:43,560
+localization so using that spatial
+
+366
+00:13:41,519 --> 00:13:45,300
+temporal localization we try to compute
+
+367
+00:13:43,560 --> 00:13:47,639
+the variance maps and the gradient Maps
+
+368
+00:13:45,300 --> 00:13:50,880
+as we discussed in the previous slides
+
+369
+00:13:47,639 --> 00:13:53,040
+now once we have these Maps
+
+370
+00:13:50,880 --> 00:13:56,339
+let's see how we utilize these when we
+
+371
+00:13:53,040 --> 00:13:58,019
+compute loss for this model training so
+
+372
+00:13:56,339 --> 00:13:59,820
+first we'll have the supervised loss
+
+373
+00:13:58,019 --> 00:14:01,500
+which is uh like straightforward you
+
+374
+00:13:59,820 --> 00:14:03,180
+have the class labels for the supervised
+
+375
+00:14:01,500 --> 00:14:04,920
+samples right and then you have this
+
+376
+00:14:03,180 --> 00:14:07,620
+page number localization as well so you
+
+377
+00:14:04,920 --> 00:14:09,959
+can compute those standard losses
+
+378
+00:14:07,620 --> 00:14:12,180
+now in addition to that we can have
+
+379
+00:14:09,959 --> 00:14:14,040
+consistency loss which can be computed
+
+380
+00:14:12,180 --> 00:14:16,440
+for unlabeled samples so we don't have
+
+381
+00:14:14,040 --> 00:14:19,860
+any kind of annotation
+
+382
+00:14:16,440 --> 00:14:22,380
+and while we do so what we do is we
+
+383
+00:14:19,860 --> 00:14:25,079
+utilize these variance and gradient Maps
+
+384
+00:14:22,380 --> 00:14:27,120
+to to allow the network to focus on
+
+385
+00:14:25,079 --> 00:14:29,160
+these spatial regions where actually the
+
+386
+00:14:27,120 --> 00:14:30,839
+activity is happening
+
+387
+00:14:29,160 --> 00:14:32,399
+okay so let me walk you through like the
+
+388
+00:14:30,839 --> 00:14:34,079
+training objectives we have this is the
+
+389
+00:14:32,399 --> 00:14:36,120
+supervised laws the classification and
+
+390
+00:14:34,079 --> 00:14:38,279
+localization and in terms of
+
+391
+00:14:36,120 --> 00:14:40,139
+unsupervised losses first of all we can
+
+392
+00:14:38,279 --> 00:14:42,060
+have the consistency loss which is again
+
+393
+00:14:40,139 --> 00:14:43,440
+classification consistency so that's
+
+394
+00:14:42,060 --> 00:14:45,540
+same as like what you use for image
+
+395
+00:14:43,440 --> 00:14:47,220
+classification now the additional term
+
+396
+00:14:45,540 --> 00:14:49,199
+here on the left uh for which we have
+
+397
+00:14:47,220 --> 00:14:50,760
+weight Lambda 2 you can see like we have
+
+398
+00:14:49,199 --> 00:14:52,620
+two different terms the first one is
+
+399
+00:14:50,760 --> 00:14:54,839
+coming from uh the variance credit
+
+400
+00:14:52,620 --> 00:14:56,760
+variance Maps the second term is coming
+
+401
+00:14:54,839 --> 00:15:00,000
+from gradient map so it will slash it
+
+402
+00:14:56,760 --> 00:15:01,680
+kind of so it kind of shows you that you
+
+403
+00:15:00,000 --> 00:15:03,660
+can utilize utilize like either of these
+
+404
+00:15:01,680 --> 00:15:06,120
+two okay
+
+405
+00:15:03,660 --> 00:15:10,380
+so what we do is
+
+406
+00:15:06,120 --> 00:15:13,440
+we we try to compute the L2 loss of the
+
+407
+00:15:10,380 --> 00:15:17,100
+spatial temporal detection and use these
+
+408
+00:15:13,440 --> 00:15:19,620
+variance or gradient Maps as mask so
+
+409
+00:15:17,100 --> 00:15:21,779
+which tells you like where to focus on
+
+410
+00:15:19,620 --> 00:15:23,940
+and we do the same for the gradient Maps
+
+411
+00:15:21,779 --> 00:15:25,620
+as well and then we combine these two
+
+412
+00:15:23,940 --> 00:15:27,420
+supervised and unsupervised losses
+
+413
+00:15:25,620 --> 00:15:28,800
+together the full model can be trained
+
+414
+00:15:27,420 --> 00:15:31,019
+ended
+
+415
+00:15:28,800 --> 00:15:33,240
+okay now let's try to see how this kind
+
+416
+00:15:31,019 --> 00:15:34,800
+of approach can work for video action
+
+417
+00:15:33,240 --> 00:15:36,839
+detection and later we'll see how we can
+
+418
+00:15:34,800 --> 00:15:39,120
+generalize this to a video object
+
+419
+00:15:36,839 --> 00:15:41,519
+segmentation as well
+
+420
+00:15:39,120 --> 00:15:44,100
+so we have like a couple of data sets
+
+421
+00:15:41,519 --> 00:15:46,680
+here ucf101 and jhndb we are Computing
+
+422
+00:15:44,100 --> 00:15:50,579
+our fmap scores at different thresholds
+
+423
+00:15:46,680 --> 00:15:52,500
+now if you look at like uh so the this
+
+424
+00:15:50,579 --> 00:15:55,260
+semi-supervised approaches at the bottom
+
+425
+00:15:52,500 --> 00:15:56,279
+which is a proposed approach and you can
+
+426
+00:15:55,260 --> 00:15:58,560
+see
+
+427
+00:15:56,279 --> 00:16:01,199
+if you have like a fully supervised
+
+428
+00:15:58,560 --> 00:16:03,300
+model which is the second last row
+
+429
+00:16:01,199 --> 00:16:04,920
+and if you look at the last row which is
+
+430
+00:16:03,300 --> 00:16:07,019
+using Samsung voice learning only using
+
+431
+00:16:04,920 --> 00:16:09,540
+20 of labels and 80 of unlabeled videos
+
+432
+00:16:07,019 --> 00:16:12,720
+the performances almost almost similar
+
+433
+00:16:09,540 --> 00:16:14,279
+which means that just utilizing 20 of
+
+434
+00:16:12,720 --> 00:16:16,860
+label videos we can actually match the
+
+435
+00:16:14,279 --> 00:16:19,740
+performance of a supervisor approach and
+
+436
+00:16:16,860 --> 00:16:22,920
+same is true for jhmdb jhmdb this goes
+
+437
+00:16:19,740 --> 00:16:24,660
+up a little low the reason is in ucf101
+
+438
+00:16:22,920 --> 00:16:27,480
+we have our pawning boxes annotations
+
+439
+00:16:24,660 --> 00:16:28,980
+and on jhmdb we have a pixel wise
+
+440
+00:16:27,480 --> 00:16:31,139
+annotations which makes it a little more
+
+441
+00:16:28,980 --> 00:16:34,320
+challenging
+
+442
+00:16:31,139 --> 00:16:36,180
+now comparing this to weekly supervised
+
+443
+00:16:34,320 --> 00:16:38,459
+approaches uh we can see that like
+
+444
+00:16:36,180 --> 00:16:39,660
+weekly service approaches didn't perform
+
+445
+00:16:38,459 --> 00:16:42,000
+that well
+
+446
+00:16:39,660 --> 00:16:45,300
+so the performance is like uh quite High
+
+447
+00:16:42,000 --> 00:16:47,600
+uh when we compare to these
+
+448
+00:16:45,300 --> 00:16:49,620
+now we can also try to extend
+
+449
+00:16:47,600 --> 00:16:51,360
+semi-supervised approaches for object
+
+450
+00:16:49,620 --> 00:16:52,139
+detection or classification for this
+
+451
+00:16:51,360 --> 00:16:54,300
+task
+
+452
+00:16:52,139 --> 00:16:55,980
+and here we can see like if we compare
+
+453
+00:16:54,300 --> 00:16:57,600
+like there's a huge
+
+454
+00:16:55,980 --> 00:17:00,019
+there's huge gap in in terms of
+
+455
+00:16:57,600 --> 00:17:00,019
+performance
+
+456
+00:17:00,959 --> 00:17:04,319
+now the question is because we have a
+
+457
+00:17:03,240 --> 00:17:06,000
+lot of losses there we have
+
+458
+00:17:04,319 --> 00:17:09,000
+classification consistency localization
+
+459
+00:17:06,000 --> 00:17:10,740
+consistency and uh we we look into like
+
+460
+00:17:09,000 --> 00:17:12,780
+two different constraints which are like
+
+461
+00:17:10,740 --> 00:17:15,419
+gradient maps and variance map
+
+462
+00:17:12,780 --> 00:17:16,860
+so one thing we observed is for spatial
+
+463
+00:17:15,419 --> 00:17:19,020
+temporal detection classification
+
+464
+00:17:16,860 --> 00:17:21,059
+consistency although it work it's it's
+
+465
+00:17:19,020 --> 00:17:24,059
+not as good as localization consistency
+
+466
+00:17:21,059 --> 00:17:25,799
+alone which is shown in the uh the top
+
+467
+00:17:24,059 --> 00:17:27,419
+table here so you can see like the
+
+468
+00:17:25,799 --> 00:17:29,100
+center row is when we are only using
+
+469
+00:17:27,419 --> 00:17:30,600
+localization consistency the performance
+
+470
+00:17:29,100 --> 00:17:33,299
+performance is actually much better than
+
+471
+00:17:30,600 --> 00:17:34,320
+just the classification consistency and
+
+472
+00:17:33,299 --> 00:17:36,419
+also when we are using both
+
+473
+00:17:34,320 --> 00:17:38,880
+classification and localization
+
+474
+00:17:36,419 --> 00:17:40,679
+now the table on the bottom on the left
+
+475
+00:17:38,880 --> 00:17:42,360
+uh there we have like different
+
+476
+00:17:40,679 --> 00:17:43,440
+applications where we can see when we
+
+477
+00:17:42,360 --> 00:17:45,720
+are using
+
+478
+00:17:43,440 --> 00:17:48,299
+the the variance map for the gradient
+
+479
+00:17:45,720 --> 00:17:50,640
+maps and what we saw is like uh just
+
+480
+00:17:48,299 --> 00:17:53,460
+combining the L2 losses with variance uh
+
+481
+00:17:50,640 --> 00:17:56,480
+Maps is actually better than all other
+
+482
+00:17:53,460 --> 00:17:56,480
+consistency constraints
+
+483
+00:17:59,100 --> 00:18:04,320
+now since we can use like uh this kind
+
+484
+00:18:02,520 --> 00:18:06,600
+of approach for different level of
+
+485
+00:18:04,320 --> 00:18:09,000
+annotations uh these plots are showing
+
+486
+00:18:06,600 --> 00:18:11,340
+how the performance actually improves
+
+487
+00:18:09,000 --> 00:18:14,700
+when we include more and more annotation
+
+488
+00:18:11,340 --> 00:18:16,860
+uh in in the data okay so starting from
+
+489
+00:18:14,700 --> 00:18:17,760
+the left it's five percent um videos are
+
+490
+00:18:16,860 --> 00:18:19,440
+annotated
+
+491
+00:18:17,760 --> 00:18:21,780
+and on the right extreme like 20 of
+
+492
+00:18:19,440 --> 00:18:23,160
+videos are annotated and it's kind of
+
+493
+00:18:21,780 --> 00:18:26,220
+matching the hundred percent performance
+
+494
+00:18:23,160 --> 00:18:29,400
+which is like the which is like the the
+
+495
+00:18:26,220 --> 00:18:31,440
+pink line on the top
+
+496
+00:18:29,400 --> 00:18:33,240
+now another interesting aspect is we can
+
+497
+00:18:31,440 --> 00:18:34,919
+also throw in like a lot of lot of
+
+498
+00:18:33,240 --> 00:18:37,020
+unlabeled videos right so this plot
+
+499
+00:18:34,919 --> 00:18:38,760
+shows here if we have more unlabeled
+
+500
+00:18:37,020 --> 00:18:41,160
+videos how the performance actually uh
+
+501
+00:18:38,760 --> 00:18:43,559
+improves and we can see that uh it's
+
+502
+00:18:41,160 --> 00:18:46,020
+improving but uh as we go further like
+
+503
+00:18:43,559 --> 00:18:49,380
+it's kind of saturating
+
+504
+00:18:46,020 --> 00:18:51,240
+which is uh which is reasonable now
+
+505
+00:18:49,380 --> 00:18:53,880
+another interesting thing we observed is
+
+506
+00:18:51,240 --> 00:18:55,440
+what if we have unlabeled videos from a
+
+507
+00:18:53,880 --> 00:18:57,780
+different kind of data set so this is
+
+508
+00:18:55,440 --> 00:18:59,280
+like we have ucf101 then what if we
+
+509
+00:18:57,780 --> 00:19:01,320
+throw in like some unlabeled videos from
+
+510
+00:18:59,280 --> 00:19:03,660
+Kinetics data set and here we can see
+
+511
+00:19:01,320 --> 00:19:05,520
+that like even like uh having videos
+
+512
+00:19:03,660 --> 00:19:06,960
+from a different data set we have some
+
+513
+00:19:05,520 --> 00:19:09,419
+kind of improvement
+
+514
+00:19:06,960 --> 00:19:10,919
+so on the the I think the red and the
+
+515
+00:19:09,419 --> 00:19:12,840
+yellow one is like having videos from
+
+516
+00:19:10,919 --> 00:19:14,700
+Kinetics when we are training on ucf11
+
+517
+00:19:12,840 --> 00:19:17,240
+so we still see some improvement from
+
+518
+00:19:14,700 --> 00:19:20,400
+those unlabeled videos
+
+519
+00:19:17,240 --> 00:19:22,200
+now since this approaches uh generalized
+
+520
+00:19:20,400 --> 00:19:24,000
+so it's not like very specific to video
+
+521
+00:19:22,200 --> 00:19:26,039
+action detection we can use it for like
+
+522
+00:19:24,000 --> 00:19:28,320
+any spatial temporal learning task
+
+523
+00:19:26,039 --> 00:19:31,020
+and we show uh show here that if we use
+
+524
+00:19:28,320 --> 00:19:32,820
+it for video object segmentation
+
+525
+00:19:31,020 --> 00:19:34,860
+um we have like a huge Improvement if we
+
+526
+00:19:32,820 --> 00:19:37,280
+compare with the Baseline supervised
+
+527
+00:19:34,860 --> 00:19:37,280
+approaches
+
+528
+00:19:37,860 --> 00:19:42,120
+so in conclusion like we we saw that how
+
+529
+00:19:40,260 --> 00:19:44,520
+we can utilize the temporal continuity
+
+530
+00:19:42,120 --> 00:19:45,600
+in videos uh to make use of unlabeled
+
+531
+00:19:44,520 --> 00:19:48,240
+videos
+
+532
+00:19:45,600 --> 00:19:50,220
+to perform semi-supervised learning and
+
+533
+00:19:48,240 --> 00:19:51,960
+we we saw that like merely 20 of
+
+534
+00:19:50,220 --> 00:19:54,480
+annotations actually outperforms the
+
+535
+00:19:51,960 --> 00:19:56,820
+fully supervised approaches and we also
+
+536
+00:19:54,480 --> 00:19:59,880
+saw that auto distribution data uh is
+
+537
+00:19:56,820 --> 00:20:02,580
+also helping and this approach is kind
+
+538
+00:19:59,880 --> 00:20:04,380
+of generalized and it's it's it can be
+
+539
+00:20:02,580 --> 00:20:06,419
+used for any spatial temporal learning
+
+540
+00:20:04,380 --> 00:20:08,400
+task
+
+541
+00:20:06,419 --> 00:20:10,140
+now let's move on to the second segment
+
+542
+00:20:08,400 --> 00:20:12,480
+I have so in this one we'll talk about
+
+543
+00:20:10,140 --> 00:20:14,820
+how we can use Active Learning uh for uh
+
+544
+00:20:12,480 --> 00:20:16,620
+spatial temporal learning
+
+545
+00:20:14,820 --> 00:20:18,480
+now higher nutrition cost we already
+
+546
+00:20:16,620 --> 00:20:19,740
+discussed like uh we need these dense
+
+547
+00:20:18,480 --> 00:20:22,380
+annotations
+
+548
+00:20:19,740 --> 00:20:24,299
+and the hypothesis of uh
+
+549
+00:20:22,380 --> 00:20:26,400
+this part is
+
+550
+00:20:24,299 --> 00:20:28,440
+what if we don't annotate like all the
+
+551
+00:20:26,400 --> 00:20:29,940
+frames which are present in the video so
+
+552
+00:20:28,440 --> 00:20:31,740
+we're going to see how we can use active
+
+553
+00:20:29,940 --> 00:20:35,400
+learning to actually perform frame
+
+554
+00:20:31,740 --> 00:20:37,919
+selection and show that with like only
+
+555
+00:20:35,400 --> 00:20:40,320
+annotating few frames in a video we can
+
+556
+00:20:37,919 --> 00:20:43,640
+actually learn a very very strong models
+
+557
+00:20:40,320 --> 00:20:43,640
+for spatial temporary learning
+
+558
+00:20:44,220 --> 00:20:48,059
+okay so the idea is we will first have
+
+559
+00:20:46,140 --> 00:20:50,100
+to identify the most informative frames
+
+560
+00:20:48,059 --> 00:20:52,260
+and for that we'll need like some cost
+
+561
+00:20:50,100 --> 00:20:53,760
+functions which can tell you which
+
+562
+00:20:52,260 --> 00:20:54,840
+frames are important and which frames
+
+563
+00:20:53,760 --> 00:20:57,059
+are not
+
+564
+00:20:54,840 --> 00:20:59,400
+and then the second aspect will be
+
+565
+00:20:57,059 --> 00:21:01,200
+because the traditional methods you need
+
+566
+00:20:59,400 --> 00:21:03,120
+you need annotations and all the frames
+
+567
+00:21:01,200 --> 00:21:05,160
+but in this case if you are selecting
+
+568
+00:21:03,120 --> 00:21:06,960
+few frames then we will what we will
+
+569
+00:21:05,160 --> 00:21:09,120
+need is a loss function to train your
+
+570
+00:21:06,960 --> 00:21:11,220
+models where annotation is not available
+
+571
+00:21:09,120 --> 00:21:13,020
+for all the frames okay so that's you
+
+572
+00:21:11,220 --> 00:21:14,520
+can say is like you will link loss
+
+573
+00:21:13,020 --> 00:21:16,880
+formulations when you have sparse
+
+574
+00:21:14,520 --> 00:21:16,880
+annotations
+
+575
+00:21:16,919 --> 00:21:20,940
+so these are the two different aspects
+
+576
+00:21:19,080 --> 00:21:24,240
+when you have to use Active Learning uh
+
+577
+00:21:20,940 --> 00:21:27,419
+at a frame level so the first one is you
+
+578
+00:21:24,240 --> 00:21:30,059
+need like some kind of cost function and
+
+579
+00:21:27,419 --> 00:21:32,100
+what what we uh found is
+
+580
+00:21:30,059 --> 00:21:34,559
+a simple uncertainty based frame
+
+581
+00:21:32,100 --> 00:21:37,919
+selection is actually pretty useful
+
+582
+00:21:34,559 --> 00:21:39,360
+okay so what we do is if we we get first
+
+583
+00:21:37,919 --> 00:21:42,179
+of all the spatial temporal detection
+
+584
+00:21:39,360 --> 00:21:44,400
+from the model and then we can compute
+
+585
+00:21:42,179 --> 00:21:46,200
+uncertainty at each pixel how certain
+
+586
+00:21:44,400 --> 00:21:47,220
+the model is and there are like a lot of
+
+587
+00:21:46,200 --> 00:21:50,280
+different ways how to compute
+
+588
+00:21:47,220 --> 00:21:51,960
+uncertainty MC Dropout is just one so
+
+589
+00:21:50,280 --> 00:21:54,000
+you can use like any other method as
+
+590
+00:21:51,960 --> 00:21:55,799
+well and we have shown that even if you
+
+591
+00:21:54,000 --> 00:21:58,860
+change like the method it actually works
+
+592
+00:21:55,799 --> 00:22:01,380
+pretty well so the idea is you compute
+
+593
+00:21:58,860 --> 00:22:03,120
+uncertainty at pixel level and then you
+
+594
+00:22:01,380 --> 00:22:05,520
+can use that uncertainty to actually
+
+595
+00:22:03,120 --> 00:22:08,159
+compute uncertainty at frame level
+
+596
+00:22:05,520 --> 00:22:10,740
+and that uncertainty can be used to
+
+597
+00:22:08,159 --> 00:22:13,380
+estimate how important or how
+
+598
+00:22:10,740 --> 00:22:15,860
+informativeness uh that that particular
+
+599
+00:22:13,380 --> 00:22:15,860
+frame is
+
+600
+00:22:16,080 --> 00:22:19,260
+okay
+
+601
+00:22:17,220 --> 00:22:22,080
+now the other interesting idea here was
+
+602
+00:22:19,260 --> 00:22:23,400
+uh so uncertainty is one thing but if
+
+603
+00:22:22,080 --> 00:22:26,100
+you think about let's say if we have a
+
+604
+00:22:23,400 --> 00:22:29,100
+frame which is annotated so in videos as
+
+605
+00:22:26,100 --> 00:22:30,600
+we actually as we as we uh saw earlier
+
+606
+00:22:29,100 --> 00:22:33,840
+like there is some temporal continuity
+
+607
+00:22:30,600 --> 00:22:36,840
+right so what we can do is
+
+608
+00:22:33,840 --> 00:22:39,299
+we can assume that the nearby frames
+
+609
+00:22:36,840 --> 00:22:41,880
+will have like similar informativeness
+
+610
+00:22:39,299 --> 00:22:45,000
+right the utility is not going to change
+
+611
+00:22:41,880 --> 00:22:47,159
+a lot so one interesting idea here was
+
+612
+00:22:45,000 --> 00:22:48,960
+to select frames which are actually
+
+613
+00:22:47,159 --> 00:22:50,760
+further away from the already selected
+
+614
+00:22:48,960 --> 00:22:52,980
+frames that can reduce a lot of
+
+615
+00:22:50,760 --> 00:22:54,659
+annotation costs okay so what we do we
+
+616
+00:22:52,980 --> 00:22:57,240
+combine we try to combine both of these
+
+617
+00:22:54,659 --> 00:22:58,799
+aspects together like how far your your
+
+618
+00:22:57,240 --> 00:23:00,960
+frame is from the already annotated
+
+619
+00:22:58,799 --> 00:23:03,419
+frames and what's the uncertainty of
+
+620
+00:23:00,960 --> 00:23:05,580
+this particular frame so we use both
+
+621
+00:23:03,419 --> 00:23:07,980
+these together to compute a overall
+
+622
+00:23:05,580 --> 00:23:09,240
+score for each frame to represent its
+
+623
+00:23:07,980 --> 00:23:12,299
+security and that's the equation shown
+
+624
+00:23:09,240 --> 00:23:14,220
+on the right bottom here
+
+625
+00:23:12,299 --> 00:23:16,140
+okay so the idea is like also depicted
+
+626
+00:23:14,220 --> 00:23:19,080
+here in this plot
+
+627
+00:23:16,140 --> 00:23:21,000
+and what will happen is if you have a
+
+628
+00:23:19,080 --> 00:23:23,760
+frame which is which is very uncertain
+
+629
+00:23:21,000 --> 00:23:25,260
+right so it's very very highly likely
+
+630
+00:23:23,760 --> 00:23:26,940
+that the neighboring frames will also be
+
+631
+00:23:25,260 --> 00:23:28,799
+very very unsetting
+
+632
+00:23:26,940 --> 00:23:30,840
+therefore if you don't use this distance
+
+633
+00:23:28,799 --> 00:23:33,059
+laser which is which we call like the
+
+634
+00:23:30,840 --> 00:23:35,580
+Adaptive selection then what will happen
+
+635
+00:23:33,059 --> 00:23:37,500
+the neighboring frames will be selected
+
+636
+00:23:35,580 --> 00:23:40,080
+therefore what you want is we want to
+
+637
+00:23:37,500 --> 00:23:42,000
+take this uh this distance measure into
+
+638
+00:23:40,080 --> 00:23:44,220
+account so that like the device set of
+
+639
+00:23:42,000 --> 00:23:46,380
+frames are being selected
+
+640
+00:23:44,220 --> 00:23:48,419
+okay so once you have these uh frame
+
+641
+00:23:46,380 --> 00:23:50,100
+selected then the question will be how
+
+642
+00:23:48,419 --> 00:23:52,080
+to train your model because now not all
+
+643
+00:23:50,100 --> 00:23:54,360
+frames are annotated and what we can do
+
+644
+00:23:52,080 --> 00:23:56,520
+is we can actually use these frame level
+
+645
+00:23:54,360 --> 00:23:57,780
+annotations to generate pseudo levels
+
+646
+00:23:56,520 --> 00:23:59,880
+for the whole video
+
+647
+00:23:57,780 --> 00:24:01,980
+and there can be different ways we can
+
+648
+00:23:59,880 --> 00:24:04,140
+either mask like the non-enutated frames
+
+649
+00:24:01,980 --> 00:24:06,960
+we can have simple interpolation of the
+
+650
+00:24:04,140 --> 00:24:08,539
+existing frames and what we have here is
+
+651
+00:24:06,960 --> 00:24:11,760
+like we interpolate those annotations
+
+652
+00:24:08,539 --> 00:24:13,260
+but in addition to that we also assign
+
+653
+00:24:11,760 --> 00:24:15,059
+some kind of importance to each
+
+654
+00:24:13,260 --> 00:24:17,340
+annotation so which tells you how
+
+655
+00:24:15,059 --> 00:24:19,020
+important the city level is
+
+656
+00:24:17,340 --> 00:24:21,120
+and the idea here is if the frame is
+
+657
+00:24:19,020 --> 00:24:23,340
+annotated it's given like very high
+
+658
+00:24:21,120 --> 00:24:25,980
+importance and as we move away from that
+
+659
+00:24:23,340 --> 00:24:27,659
+annotated frame we reduce the uh we
+
+660
+00:24:25,980 --> 00:24:29,760
+reduce the importance of that serial
+
+661
+00:24:27,659 --> 00:24:33,720
+level okay so combining these two simple
+
+662
+00:24:29,760 --> 00:24:35,340
+ideas uh we can actually train uh
+
+663
+00:24:33,720 --> 00:24:37,799
+uh three Now video action detection
+
+664
+00:24:35,340 --> 00:24:39,419
+model in an active learning framework so
+
+665
+00:24:37,799 --> 00:24:41,900
+on the left we have like you will have
+
+666
+00:24:39,419 --> 00:24:44,520
+uh label videos you can train your model
+
+667
+00:24:41,900 --> 00:24:47,400
+then what you can do is
+
+668
+00:24:44,520 --> 00:24:50,760
+you can use like this uh sparse label
+
+669
+00:24:47,400 --> 00:24:52,320
+learning cost loss formulation and on
+
+670
+00:24:50,760 --> 00:24:54,059
+the right once you have that trained
+
+671
+00:24:52,320 --> 00:24:56,280
+model you can compute like importance of
+
+672
+00:24:54,059 --> 00:24:58,559
+each frames and you can use the Apu
+
+673
+00:24:56,280 --> 00:25:00,179
+scoring which I explained earlier to
+
+674
+00:24:58,559 --> 00:25:02,880
+to select like these are informative
+
+675
+00:25:00,179 --> 00:25:04,500
+frames and then you can annotate add
+
+676
+00:25:02,880 --> 00:25:05,700
+those to the label set and repeat this
+
+677
+00:25:04,500 --> 00:25:08,039
+process
+
+678
+00:25:05,700 --> 00:25:09,780
+and then what's going to happen is you
+
+679
+00:25:08,039 --> 00:25:10,919
+will have like a very sparse annotation
+
+680
+00:25:09,780 --> 00:25:12,600
+in your videos where instead of
+
+681
+00:25:10,919 --> 00:25:16,039
+annotating all the frames we are going
+
+682
+00:25:12,600 --> 00:25:16,039
+to annotate only few frames
+
+683
+00:25:16,380 --> 00:25:20,159
+okay so let's see like how this kind of
+
+684
+00:25:18,299 --> 00:25:22,080
+approach Works uh we can actually
+
+685
+00:25:20,159 --> 00:25:23,640
+compare this to standard Active Learning
+
+686
+00:25:22,080 --> 00:25:26,159
+approaches uh which are shown here like
+
+687
+00:25:23,640 --> 00:25:28,080
+the second last and third last row and
+
+688
+00:25:26,159 --> 00:25:29,940
+on the top we have random selection and
+
+689
+00:25:28,080 --> 00:25:30,900
+what if we select like equidistant
+
+690
+00:25:29,940 --> 00:25:33,419
+frames
+
+691
+00:25:30,900 --> 00:25:35,279
+okay and on the bottom we see like using
+
+692
+00:25:33,419 --> 00:25:38,100
+the proposed approach how the
+
+693
+00:25:35,279 --> 00:25:39,600
+performance can be uh better and this is
+
+694
+00:25:38,100 --> 00:25:41,760
+just using you can see on the left uh
+
+695
+00:25:39,600 --> 00:25:43,500
+one percent of annotations then the
+
+696
+00:25:41,760 --> 00:25:45,539
+second column is five percent it is
+
+697
+00:25:43,500 --> 00:25:48,419
+third column is 10 percent
+
+698
+00:25:45,539 --> 00:25:50,940
+so one thing you can note here is like
+
+699
+00:25:48,419 --> 00:25:52,620
+uh compared with equidistant and random
+
+700
+00:25:50,940 --> 00:25:55,440
+and they propose if you increase the
+
+701
+00:25:52,620 --> 00:25:56,880
+level of annotations then all of them
+
+702
+00:25:55,440 --> 00:25:57,900
+will actually converge to the same point
+
+703
+00:25:56,880 --> 00:26:00,360
+because
+
+704
+00:25:57,900 --> 00:26:02,279
+then you are kind of like annotating a
+
+705
+00:26:00,360 --> 00:26:04,200
+lot a lot of frames in a video right but
+
+706
+00:26:02,279 --> 00:26:05,640
+the major difference can be observed
+
+707
+00:26:04,200 --> 00:26:08,059
+when you have like very few frames
+
+708
+00:26:05,640 --> 00:26:08,059
+annotated
+
+709
+00:26:08,700 --> 00:26:12,779
+now comparing this to like uh what we
+
+710
+00:26:10,860 --> 00:26:14,880
+have for weekly uh weekly supervised and
+
+711
+00:26:12,779 --> 00:26:16,080
+fully supervised uh you can see like the
+
+712
+00:26:14,880 --> 00:26:18,360
+last row is
+
+713
+00:26:16,080 --> 00:26:21,600
+what we can do using this Active
+
+714
+00:26:18,360 --> 00:26:24,000
+Learning uh criteria and that if you
+
+715
+00:26:21,600 --> 00:26:26,940
+compare with like a hundred percent
+
+716
+00:26:24,000 --> 00:26:28,500
+okay so 100 is the last row and the
+
+717
+00:26:26,940 --> 00:26:30,059
+second last row is the active learning
+
+718
+00:26:28,500 --> 00:26:31,799
+uh which we just discussed and you can
+
+719
+00:26:30,059 --> 00:26:33,960
+see like just using 10 percent of
+
+720
+00:26:31,799 --> 00:26:35,940
+annotations you can actually match the
+
+721
+00:26:33,960 --> 00:26:38,299
+performance of your uh fully supervised
+
+722
+00:26:35,940 --> 00:26:38,299
+model
+
+723
+00:26:38,940 --> 00:26:43,799
+okay so again frame selection uh what we
+
+724
+00:26:42,360 --> 00:26:45,179
+discussed today you can compare that
+
+725
+00:26:43,799 --> 00:26:47,159
+with like you can do random frame
+
+726
+00:26:45,179 --> 00:26:49,020
+selection or you can like select frame
+
+727
+00:26:47,159 --> 00:26:50,820
+which are equidistant to each other you
+
+728
+00:26:49,020 --> 00:26:52,799
+can use other active learning strategies
+
+729
+00:26:50,820 --> 00:26:54,299
+which are entropy and uncertainty and
+
+730
+00:26:52,799 --> 00:26:56,279
+instead it's actually uh doing much
+
+731
+00:26:54,299 --> 00:26:58,080
+better and at the end all are converting
+
+732
+00:26:56,279 --> 00:26:59,159
+to the same point because as more of
+
+733
+00:26:58,080 --> 00:27:01,620
+more and more streams are getting
+
+734
+00:26:59,159 --> 00:27:03,179
+annotated all will like converge to the
+
+735
+00:27:01,620 --> 00:27:06,179
+same point
+
+736
+00:27:03,179 --> 00:27:08,220
+now this is one interesting uh figure I
+
+737
+00:27:06,179 --> 00:27:10,260
+will say how like the proposed approach
+
+738
+00:27:08,220 --> 00:27:11,760
+differs from the other active learning
+
+739
+00:27:10,260 --> 00:27:14,039
+strategies and random and equidistance
+
+740
+00:27:11,760 --> 00:27:15,960
+frame selection so you can see that
+
+741
+00:27:14,039 --> 00:27:17,700
+because this is trying to utilize like
+
+742
+00:27:15,960 --> 00:27:19,260
+the importance of frames and also the
+
+743
+00:27:17,700 --> 00:27:21,539
+diversity of frames
+
+744
+00:27:19,260 --> 00:27:23,640
+and you can see that like uh on the uh
+
+745
+00:27:21,539 --> 00:27:25,500
+the video on the left like only a few
+
+746
+00:27:23,640 --> 00:27:26,580
+initial frames are actually getting
+
+747
+00:27:25,500 --> 00:27:28,260
+selected
+
+748
+00:27:26,580 --> 00:27:29,460
+and the idea is those frames are
+
+749
+00:27:28,260 --> 00:27:31,020
+actually important for this particular
+
+750
+00:27:29,460 --> 00:27:32,700
+action
+
+751
+00:27:31,020 --> 00:27:34,740
+and similarly on the right you can see
+
+752
+00:27:32,700 --> 00:27:35,880
+like the frames which are towards the
+
+753
+00:27:34,740 --> 00:27:37,440
+end of the video are getting selected
+
+754
+00:27:35,880 --> 00:27:39,659
+because those are the videos actually
+
+755
+00:27:37,440 --> 00:27:41,340
+this is high jump video and that's the
+
+756
+00:27:39,659 --> 00:27:44,059
+location in the video where most of the
+
+757
+00:27:41,340 --> 00:27:44,059
+action is happening
+
+758
+00:27:45,960 --> 00:27:50,100
+right so as I said like uh you need like
+
+759
+00:27:48,600 --> 00:27:52,320
+a loss function to train using these
+
+760
+00:27:50,100 --> 00:27:54,840
+pass labels and uh you can do
+
+761
+00:27:52,320 --> 00:27:56,400
+interpolation and you can do masking but
+
+762
+00:27:54,840 --> 00:27:59,340
+still like if you
+
+763
+00:27:56,400 --> 00:28:01,260
+if you use like uh this uh method which
+
+764
+00:27:59,340 --> 00:28:04,520
+you discussed it's better than both uh
+
+765
+00:28:01,260 --> 00:28:04,520
+both of these baselines
+
+766
+00:28:06,840 --> 00:28:10,799
+now again this is a very generalized
+
+767
+00:28:08,940 --> 00:28:13,080
+solution and not just video action
+
+768
+00:28:10,799 --> 00:28:15,000
+detection this can be used for other
+
+769
+00:28:13,080 --> 00:28:17,460
+spatial temporal tasks such as a video
+
+770
+00:28:15,000 --> 00:28:18,659
+object segmentation and you can here you
+
+771
+00:28:17,460 --> 00:28:21,299
+can see that like
+
+772
+00:28:18,659 --> 00:28:22,679
+on the last row we had the performance
+
+773
+00:28:21,299 --> 00:28:24,840
+using this active learning strategy
+
+774
+00:28:22,679 --> 00:28:27,799
+compared with other strategies and it's
+
+775
+00:28:24,840 --> 00:28:27,799
+string much better
+
+776
+00:28:28,380 --> 00:28:32,279
+okay so the key finding was uh we really
+
+777
+00:28:30,720 --> 00:28:34,799
+don't need to annotate each and every
+
+778
+00:28:32,279 --> 00:28:36,179
+frame in the video for spatio uh Tempo
+
+779
+00:28:34,799 --> 00:28:39,059
+detection task
+
+780
+00:28:36,179 --> 00:28:41,279
+and a few interesting uh findings we had
+
+781
+00:28:39,059 --> 00:28:43,320
+we can actually take very very small
+
+782
+00:28:41,279 --> 00:28:45,659
+steps when we try to select more frames
+
+783
+00:28:43,320 --> 00:28:47,820
+which actually does better but then we
+
+784
+00:28:45,659 --> 00:28:49,320
+go the the issue is it will require a
+
+785
+00:28:47,820 --> 00:28:50,940
+lot of time so there is some kind of
+
+786
+00:28:49,320 --> 00:28:52,380
+trade-off between those two either you
+
+787
+00:28:50,940 --> 00:28:54,120
+want to take bigger budget steps or
+
+788
+00:28:52,380 --> 00:28:56,340
+smaller budget steps
+
+789
+00:28:54,120 --> 00:28:58,260
+the other interesting aspect here we saw
+
+790
+00:28:56,340 --> 00:28:59,820
+is you can perform either Global frame
+
+791
+00:28:58,260 --> 00:29:02,700
+selection or local frame selection so
+
+792
+00:28:59,820 --> 00:29:04,020
+local frame selection is when you try to
+
+793
+00:29:02,700 --> 00:29:05,760
+select like certain number of frames
+
+794
+00:29:04,020 --> 00:29:08,700
+from each video globalists you don't
+
+795
+00:29:05,760 --> 00:29:10,559
+care about each video independently and
+
+796
+00:29:08,700 --> 00:29:12,779
+what will happen here is that if some
+
+797
+00:29:10,559 --> 00:29:16,220
+video is not important then you will not
+
+798
+00:29:12,779 --> 00:29:16,220
+select frames from that particular video
+
+799
+00:29:16,320 --> 00:29:20,940
+okay so uh that's all I have uh thank
+
+800
+00:29:19,740 --> 00:29:22,260
+you thank you for listening thank you
+
+801
+00:29:20,940 --> 00:29:26,120
+for your time if you have any questions
+
+802
+00:29:22,260 --> 00:29:26,120
+uh I would be happy to answer
+

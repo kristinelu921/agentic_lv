@@ -1,0 +1,435 @@
+=== SUBTITLE TRANSCRIPT ===
+
+[0s-7s]: hi good afternoon everyone my name is
+[3s-26s]: Shivani and today I will introduce this
+[7s-30s]: paper protectors first of all I will
+[26s-34s]: introduce a problem of video generation
+[30s-38s]: and that are it is motivation of this
+[34s-43s]: paper which depends on several previous
+[38s-47s]: methods and I will give you an overview
+[43s-50s]: of the framework of this paper and then
+[47s-53s]: I will go into details of the proper
+[50s-58s]: methods and also I will include the data
+[53s-63s]: size and revolutions at last I will
+[58s-63s]: conclude some insights of the this paper
+[63s-70s]: literally we can assume that video
+[66s-74s]: generation is an extension of image
+[70s-77s]: generation in the previous paper we
+[74s-81s]: discussed before like single and
+[77s-86s]: perspective night extreme extreme view
+[81s-91s]: synthesis we can generate mobile view or
+[86s-96s]: image conditionally or unconditionally
+[91s-99s]: like a single it is the same way with
+[96s-104s]: video generation here is the example of
+[99s-109s]: the unconditional video generation which
+[104s-113s]: is DVD time it uses a standard standard
+[109s-116s]: Gaussian noise at the input to generate
+[113s-120s]: longer and high resolution videos on a
+[116s-125s]: very complex data plate which is
+[120s-128s]: kinetise 600 and also here is another
+[125s-131s]: example of the unconditional generation
+[128s-134s]: it is a mocha game
+[131s-138s]: it provided video
+[134s-142s]: Eclipse into content and motion content
+[138s-146s]: completes the object of the video the
+[142s-150s]: motion contains the dynamics it also
+[146s-153s]: used the random vectors of input each
+[150s-157s]: contains a motion back part and
+[153s-162s]: contained a part and the content part is
+[157s-167s]: fixed the motion part can be viewed as a
+[162s-171s]: stochastic process that is the
+[167s-177s]: conditional video generation which will
+[171s-181s]: take the video images labels or even
+[177s-185s]: post as the condition to generate a new
+[181s-189s]: video here is the very famous framework
+[185s-194s]: video to videos to disease the video is
+[189s-198s]: an example that used segmentation and
+[194s-203s]: thematic labels to generate the stream
+[198s-207s]: view another conditional video
+[203s-210s]: generation in this paper everybody down
+[207s-214s]: death now actually it can be viewed as a
+[210s-217s]: sub task in the previous slide we do two
+[214s-221s]: videos interface because these are
+[217s-224s]: people they also include the post as one
+[221s-228s]: condition but they focus on the post
+[224s-232s]: information and the design of their
+[228s-237s]: framework especially for again it
+[232s-243s]: different the input in this case is free
+[237s-246s]: and the corresponding human pose so we
+[243s-248s]: can do two categories one is
+[246s-252s]: unconditional video generation which
+[248s-255s]: will take the noise as input and
+[252s-259s]: generate a new video and the second is
+[255s-263s]: conditional ones and today our task as
+[259s-266s]: we discussed as a talk about the title
+[263s-272s]: is video prediction if
+[266s-275s]: belongs to the conditional generation
+[272s-279s]: which can use Bream's
+[275s-282s]: to generate the future frames and also
+[279s-287s]: you can use additional additional
+[282s-293s]: conditions to assist this precise
+[287s-297s]: precise run the mean child and challenge
+[293s-302s]: of the video prediction all generation
+[297s-305s]: is the temporal coherency it requires
+[302s-306s]: continuous frames should be associated
+[305s-313s]: with each other
+[306s-316s]: Oh what is mean because for example you
+[313s-321s]: can in the demo if you can see a man is
+[316s-325s]: working all the cloud in is changing in
+[321s-329s]: the sky actually you do not know which
+[325s-334s]: direction or what shape will it will it
+[329s-337s]: change in next three until you see the
+[334s-341s]: next break so it is very hard to model
+[337s-348s]: the temporal information and also eta is
+[341s-351s]: harder to predict on and so next I will
+[348s-354s]: go into the motivation of this paper
+[351s-358s]: this papers motivation and methods are
+[354s-362s]: mainly depends on several measures
+[358s-365s]: followed in the author's idea I put them
+[362s-367s]: into three categories and which are the
+[365s-370s]: three conditions
+[367s-374s]: the first one is only using the previous
+[370s-378s]: frames either condition to predict the
+[374s-380s]: future video you have two ways to deal
+[378s-386s]: with that one is the predate
+[380s-389s]: information' instead of predicting the
+[386s-393s]: pixel and a second is decompositions of
+[389s-397s]: the constant and dynamics of the video
+[393s-400s]: like separated the background and
+[397s-405s]: foreground and also divided the
+[400s-408s]: a video in the content or motion and the
+[405s-412s]: second one is using pose especially for
+[408s-417s]: the human post information class your
+[412s-421s]: previous and frames for generation using
+[417s-426s]: the K points sequences or labels of the
+[421s-432s]: human pause can tie the generation
+[426s-438s]: process and also can make the new
+[432s-441s]: generated video related to the action so
+[438s-448s]: here is an example of the first category
+[441s-452s]: which use only frames as condition the
+[448s-454s]: inclusion of that is to also believe the
+[452s-459s]: future frame can be transformed by the
+[454s-462s]: formal ones so it could provides three
+[459s-466s]: transformation predictions which are
+[462s-470s]: dynamics edification and the second is
+[466s-475s]: the convolution and the last is a final
+[470s-478s]: transformation using the three cans of
+[475s-481s]: transformation pixel-by-pixel you will
+[478s-482s]: gather the future free from the previous
+[481s-486s]: ones
+[482s-490s]: here are the examples of the condition
+[486s-494s]: to which you human posts first of all
+[490s-498s]: they both use the posting a summation to
+[494s-503s]: generate human posts and then translate
+[498s-507s]: the posts into the images as you can see
+[503s-511s]: the upper ones is a little bit different
+[507s-515s]: from the second it has a model to
+[511s-519s]: predict the future posts for generated
+[515s-523s]: the future frames of a video the second
+[519s-528s]: one is using the same post information
+[523s-531s]: to transform e to another video so
+[528s-533s]: another new video to generated the new
+[531s-537s]: video
+[533s-541s]: and so from the previous matters you
+[537s-546s]: that predict the transformation will be
+[541s-549s]: better than predict the pixels and the
+[546s-553s]: second if we can keep composed the
+[549s-558s]: compliments like background foreground
+[553s-562s]: motion and the constant will have will
+[558s-566s]: be helpful for the generating and second
+[562s-569s]: using the key points specifically for
+[566s-576s]: using the human pose will be very
+[569s-580s]: helpful so the authors use the capo key
+[576s-582s]: point guidance to generate to transform
+[580s-584s]: the original three
+[582s-585s]: and the second they use they separated
+[584s-591s]: the background and the foreground
+[585s-595s]: objects too and to generate a translated
+[591s-597s]: image and at last they generated the
+[595s-603s]: class conditional key points in a
+[597s-606s]: supervisor supervisor so here is the
+[603s-609s]: condition 3 which is our paper it
+[606s-613s]: belongs to this category they use post
+[609s-617s]: information and they use previous frame
+[613s-619s]: and also they use action labels but they
+[617s-626s]: do this post information opposed
+[619s-631s]: generated in in an unsupervised way so
+[626s-636s]: here um finally we will get into the
+[631s-642s]: overview of our framework this measured
+[636s-646s]: our status stack expected with many
+[642s-650s]: advanced advanced master English views
+[646s-653s]: their method contains two stage two
+[650s-662s]: stages the first one is to detect the
+[653s-665s]: key points of moving object and and the
+[662s-665s]: Preedy - the
+[665s-672s]: and a predict the future motion as the
+[668s-676s]: sequence of key points then the included
+[672s-679s]: free and can be translate through the
+[676s-683s]: future cream by these key points so it
+[679s-686s]: will contain story neural network in the
+[683s-689s]: offering work the first one is a key
+[686s-692s]: point detector and the second one is a
+[689s-695s]: motion generator and the last is image
+[692s-699s]: translator as you can see from this
+[695s-703s]: figure the framework is highly depended
+[699s-706s]: on the key point detector because the
+[703s-710s]: following two neural network will
+[706s-716s]: directly take the output of the key
+[710s-720s]: point detector as well input so and also
+[716s-723s]: so the main novelty of this paper is to
+[720s-726s]: change the K point detector it in an
+[723s-730s]: unsupervised manner and the other two
+[726s-735s]: modules are is similar with the previous
+[730s-740s]: method so first of all let's go into
+[735s-744s]: details about how they detect the key
+[740s-746s]: point in an unsupervised manners first
+[744s-749s]: of all this matters and learning the key
+[746s-756s]: point detector with the image translator
+[749s-759s]: and it will generate a image and
+[756s-764s]: background mask instead of the
+[759s-767s]: translated image directly then it will
+[764s-770s]: use will use the reference image
+[767s-774s]: synthesis and the synthesis image and
+[770s-778s]: the background mark so mostly to smooth
+[774s-784s]: using the list function and we will
+[778s-787s]: smoothly blending the blending the mask
+[784s-794s]: the background in the image and the
+[787s-797s]: translated to the new synthesis image
+[794s-803s]: and also the smooth blending idea is not
+[797s-803s]: new but the effort effect is very good
+[803s-812s]: so as you can see there are three
+[807s-816s]: equations under the key point detector I
+[812s-820s]: will we are going to details later but
+[816s-825s]: first of all I want to know why do we
+[820s-827s]: need generator the key point the there
+[825s-831s]: are two reasons the first of all
+[827s-834s]: following the idea in the everybody
+[831s-838s]: dance now the post information is very
+[834s-843s]: important to generate the nature within
+[838s-849s]: the reasonable and action related video
+[843s-854s]: and secondly doing it in an unsupervised
+[849s-858s]: way which which can make us extend our
+[854s-861s]: scope not only focus on the human action
+[858s-866s]: but also other objects key points is
+[861s-869s]: more general and also to generate the
+[866s-876s]: post post labels for each video
+[869s-880s]: each frames it cost aloud so so the
+[876s-885s]: novelty of the unsupervised key point
+[880s-888s]: and detector is very important so in a
+[885s-892s]: high level idea the master takes two
+[888s-897s]: frames from same single video as
+[892s-902s]: improved and it output either the output
+[897s-906s]: is a trans translated image so during
+[902s-911s]: this precise first we translate the
+[906s-916s]: right reference image to the blue one if
+[911s-919s]: our synthetic image is more close to the
+[916s-924s]: target that means all the natural
+[919s-928s]: captures the dynamics changes between
+[924s-930s]: these two images and also
+[928s-937s]: we can generate the key points
+[930s-941s]: automatically during this precise so to
+[937s-946s]: make the translated image more realistic
+[941s-949s]: more close closer to the target the
+[946s-952s]: author using the adversary laws and
+[949s-956s]: perceptual laws to construing the
+[952s-963s]: network and to lend the dynamics of the
+[956s-965s]: two images because we know that the
+[963s-968s]: detecting the key point is actually
+[965s-972s]: finding the code Ian's code unit
+[968s-976s]: coordinates of the activity points in
+[972s-979s]: the future map now we do not have the
+[976s-983s]: ground truth coordinates for training
+[979s-986s]: how do we generate the coordinating and
+[983s-991s]: unsupervised way and how do we calculate
+[986s-994s]: the coordinates X Y of the key points
+[991s-998s]: during this method and also maintaining
+[994s-1002s]: the definition very different from the
+[998s-1005s]: post estimation method which just pick
+[1002s-1009s]: up the most activity activity point
+[1005s-1013s]: which means using like a max pooling or
+[1009s-1017s]: an MS in each channel to pick up one
+[1013s-1022s]: point to represent the the coordinates
+[1017s-1025s]: of this key point here is the user trick
+[1022s-1029s]: which use the idea which based on the
+[1025s-1034s]: idea of the attention let's make an
+[1029s-1037s]: example to make this site calculating
+[1034s-1041s]: the coordinates more clear assume that
+[1037s-1044s]: we want to calculate the x coordinate of
+[1041s-1048s]: this key point suppose our feature map
+[1044s-1052s]: have a size of 10 by 10 first of all we
+[1048s-1056s]: do the reduce mean along the y axis so
+[1052s-1059s]: we can get a sebacean vector after
+[1056s-1061s]: softmax we may get a vector that
+[1059s-1064s]: contains neither rules
+[1061s-1068s]: and only one activated point with your
+[1064s-1074s]: value one let's assume that it added the
+[1068s-1078s]: position 10 so then we do the matrix
+[1074s-1081s]: multiplication of the coordinate and the
+[1078s-1085s]: and the end of the Tibetan vectors and
+[1081s-1089s]: the coordinates is ranging from minus
+[1085s-1094s]: one to one because there are nine zeros
+[1089s-1094s]: and only one in the sea between vectors
+[1094s-1101s]: so after we map multiplication these two
+[1097s-1104s]: vectors we will get a zeros in the
+[1101s-1110s]: coordinating vector and only one in the
+[1104s-1115s]: in in this evaporator right so our
+[1110s-1117s]: coordinate of X will be 1 so what if
+[1115s-1120s]: after the soft maps are acting with
+[1117s-1125s]: activate points appear out of the
+[1120s-1130s]: position 0 then what the coordinates we
+[1125s-1135s]: will obtain so we will gather the manage
+[1130s-1140s]: 1 right so we will get so after
+[1135s-1143s]: calculating the X we do the same same
+[1140s-1145s]: thing with Y actives and then
+[1143s-1153s]: concatenative we will gather these key
+[1145s-1159s]: points and the previous matters are many
+[1153s-1163s]: directly regress the XY coordinates
+[1159s-1167s]: it does not contains a Gaussian function
+[1163s-1172s]: this Gaussian function is a step 3 in
+[1167s-1180s]: the key point detector because just
+[1172s-1183s]: regress XY coordinates does not perform
+[1180s-1188s]: as well as generating a Gaussian hit met
+[1183s-1191s]: and why because it is extremely non
+[1188s-1195s]: million precise to make the network
+[1191s-1198s]: networks output two dimensionally
+[1195s-1201s]: coordinates to autumn eyes the name
+[1198s-1205s]: precise directory and the lost function
+[1201s-1208s]: has a week constraint on the weight and
+[1205s-1212s]: the using the Gaussian function to
+[1208s-1216s]: generate a human map we makes Network
+[1212s-1220s]: fully convolutional and second the
+[1216s-1223s]: corresponding heat map of an image has a
+[1220s-1226s]: correlation between key points which can
+[1223s-1230s]: be used to gather the network for Lily
+[1226s-1232s]: and a third one we can kept we can
+[1230s-1235s]: capture the contrast between the
+[1232s-1237s]: foreground and background and it can
+[1235s-1242s]: also be used to gather the nanoworld
+[1237s-1245s]: tool in that it will trigger motion
+[1242s-1249s]: generator for generating the future
+[1245s-1254s]: frames key points the input will be in
+[1249s-1257s]: initial K point and actual action label
+[1254s-1260s]: the ground shoes of the future frames
+[1257s-1263s]: key point is generated by the previous
+[1260s-1268s]: key point detector and is it built and
+[1263s-1272s]: conditional a big variation auto encoder
+[1268s-1279s]: framework and also apply anniversary
+[1272s-1283s]: chaining step and here is the data side
+[1279s-1286s]: that is using in this paper the first of
+[1283s-1289s]: all is a ping action which is a human
+[1286s-1291s]: sports action the total number of the
+[1289s-1294s]: videos in two thousand and three hundred
+[1291s-1300s]: twenty six and number of classes is
+[1294s-1303s]: fifteen and secondly using only UVA Nemo
+[1300s-1305s]: data site it contains one thousand and
+[1303s-1309s]: two hundred thirty-three thirty-four
+[1305s-1312s]: videos of the smiling faces which is
+[1309s-1316s]: Billa splitted into one thousand and one
+[1312s-1320s]: hundred King reduce for training and 124
+[1316s-1324s]: evaluation as I mentioned before this
+[1320s-1327s]: method can not only be limited on human
+[1324s-1328s]: action because of the unsupervised
+[1327s-1331s]: manner
+[1328s-1335s]: of the key point detector it can detect
+[1331s-1343s]: not only the humans key points but also
+[1335s-1348s]: the other objects motions so they use
+[1343s-1352s]: the MGF to evaluate their ideas and they
+[1348s-1355s]: contains the video of the cartoon animal
+[1352s-1359s]: characters simply working or running on
+[1355s-1363s]: that colored background for this data
+[1359s-1366s]: size now 900 videos are used for
+[1363s-1373s]: training and 100 videos are useful
+[1366s-1376s]: evaluation and as previous paper we talk
+[1373s-1380s]: about the image about the image to this
+[1376s-1385s]: we have already seen the PSLRA and
+[1380s-1389s]: iodine which are both the measurement of
+[1385s-1392s]: the quality quality of the image and
+[1389s-1396s]: today I will introduce two measurements
+[1392s-1401s]: one is the inception score and the other
+[1396s-1405s]: is frustrated inception distance the
+[1401s-1408s]: inception score is using an image night
+[1405s-1413s]: printing inception with three network to
+[1408s-1417s]: classify the generated image if it is if
+[1413s-1421s]: it is more realistic the distribution of
+[1417s-1424s]: the output probability after the last
+[1421s-1428s]: layer will be more sharp
+[1424s-1432s]: however this matter highly depends on
+[1428s-1436s]: the image night and it does not consider
+[1432s-1440s]: the real training site you will use so
+[1436s-1446s]: they propose another researchers propose
+[1440s-1451s]: a very inception distance to tackle this
+[1446s-1454s]: problem it will calculate the distance
+[1451s-1458s]: between the real and fake images in a
+[1454s-1461s]: future level instead of the classifying
+[1458s-1466s]: level so it is comparing
+[1461s-1472s]: the training image with our generated
+[1466s-1474s]: image which make more sense it is paper
+[1472s-1478s]: the using the frustrated video distance
+[1474s-1481s]: which is that the expansion of the I Phi
+[1478s-1484s]: D the lower scores means the generates
+[1481s-1488s]: video is closer to the real training
+[1484s-1493s]: video as you can see there matters
+[1488s-1497s]: achieve the street of art comparing with
+[1493s-1500s]: the three baseline and also the also
+[1497s-1503s]: provides the action accuracy results
+[1500s-1507s]: using their motion to nature and also
+[1503s-1512s]: the data user survey to choose they'll
+[1507s-1515s]: generally the video is more realistic so
+[1512s-1520s]: now let's take a look at each quality
+[1515s-1525s]: result among the serrated effect as you
+[1520s-1528s]: can see the result is closer to the real
+[1525s-1532s]: video sequences with creation sequences
+[1528s-1535s]: and as a post they generated actually
+[1532s-1539s]: capture the motion generation as well as
+[1535s-1545s]: you can see in the pitch lab measured
+[1539s-1550s]: their post is not clear or it's just a
+[1545s-1554s]: blur and here is the result they
+[1550s-1557s]: obtained upon another data site as you
+[1554s-1562s]: can see the smell is smilingly generated
+[1557s-1566s]: is dynamic instead of constant or
+[1562s-1570s]: blurring like the basement did and on
+[1566s-1573s]: the MGF data site their results have a
+[1570s-1578s]: very good resolution compared with other
+[1573s-1581s]: series so here I want to further compare
+[1578s-1585s]: with some images synthesis methods like
+[1581s-1589s]: machine gun or big again as you can see
+[1585s-1592s]: in image synthesis and nowadays state of
+[1589s-1595s]: art methods no matter it is
+[1592s-1598s]: conditionally or not Oh
+[1595s-1602s]: no matter it can get a very impressive
+[1598s-1605s]: result including the resolution and
+[1602s-1610s]: college as you can see we talked about
+[1605s-1615s]: before English again they use only one
+[1610s-1621s]: single natural image so and generate the
+[1615s-1625s]: same distribution but totally different
+[1621s-1630s]: images you know very high level quality
+[1625s-1634s]: and also under class conditions image
+[1630s-1638s]: synthesis the began to generate a very
+[1634s-1642s]: high-resolution image and is and it is
+[1638s-1645s]: very realistic but however in the video
+[1642s-1648s]: generation you can see these two demos
+[1645s-1652s]: the height of the player is constant and
+[1648s-1656s]: the movement is viewed and not realistic
+[1652s-1660s]: and there's a resolution credit quality
+[1656s-1663s]: is pretty slow a quite pretty low the
+[1660s-1665s]: main challenges in distance is as I
+[1663s-1669s]: talked about before is the temporal
+[1665s-1673s]: coherence as I mentioned we still have
+[1669s-1676s]: not announced the impressive temporal
+[1673s-1679s]: information with represent method so it
+[1676s-1683s]: is still a long way to go in the video
+[1679s-1686s]: generation so as a last in this paper we
+[1683s-1690s]: propose an action conditional video
+[1686s-1694s]: prediction approach based on an
+[1690s-1696s]: unsupervised keypoints detections first
+[1694s-1700s]: of all let's attack the key points from
+[1696s-1703s]: an input image and secondly they will
+[1700s-1706s]: generate a sequence of future key points
+[1703s-1709s]: of the given action category
+[1706s-1714s]: at last they will translate each key
+[1709s-1718s]: point and frame into a target RGB image
+[1714s-1722s]: the main contribution is we provide an
+[1718s-1724s]: unsupervised keepo indicator which can
+[1722s-1726s]: be general and have no constraints of
+[1724s-1729s]: the data fact so
+[1726s-1729s]: thank you everyone

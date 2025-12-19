@@ -1,0 +1,22 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Young Man in Striped Shirt): Description: Young man wearing a white and purple/blue horizontal striped t-shirt and khaki shorts, seen standing and interacting with items on a small round red/dark-red wooden table in a bedroom.
+
+SCENES:
+Scene 1 (Bedroom with Red Round Table): Description: Small bedroom with a white door, a bed covered by a pink and white floral-patterned blanket, and a round red/dark-red wooden table holding various items (notebook/photo book, plastic bottle, orange, tennis ball, green apple). [~frame_0003–frame_0018]
+
+EVENTS:
+Event 1 (Holding Tennis Ball by Table): Description: Person 1 stands near the round red table, holding a green tennis ball in their left hand while facing the table with various items on it. [~frame_0003–frame_0007]
+
+Event 2 (Standing Beside Table with Objects Visible): Description: Person 1 stands beside the round red table in the bedroom; an open notebook/photo book, a plastic bottle, and an orange are visible on the table. [~frame_0006–frame_0007]
+
+Event 3 (Picking Up Green Apple): Description: Person 1, standing next to the round red table in the bedroom, reaches toward and picks up a green apple from the table, which also holds other objects. [~frame_0014]
+
+Event 4 (Table Display with Multiple Objects): Description: Person 1 stands near the round wooden/red table displaying multiple objects including an orange, a tennis ball, a bottle, and a photo book in the bedroom. [~frame_0018]
+
+================================================================================
+Generated at: 2025-12-05 13:15:50
+================================================================================

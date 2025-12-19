@@ -1,0 +1,23 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+None: No people are visible in the frames.
+
+SCENES:
+Scene 1 (Tomb Interior 1): Description: A stone tomb with intricate carvings and inscriptions, containing a darker, rectangular stone slab. [8-10]
+Scene 2 (Tomb Interior 2): Description: A dimly lit room with a gray stone floor and weathered stone walls, containing ancient ceramic vases and pots. [11-14]
+Scene 3 (Tomb Interior 3): Description: A well-preserved tomb from the Ming Dynasty featuring murals of birds, flowers, and fish. [21-30]
+Scene 4 (Tomb Interior 4): Description: A well-preserved tomb from the Ming Dynasty containing deteriorated coffins, wooden objects, and coins. [31-34]
+Scene 5 (Tomb Interior 5): Description: An intricately designed tomb interior with gold and brown decorations, featuring ornate coffins. [42-45]
+Scene 6 (Tomb Interior 6): Description: A brick-lined tomb containing two large, intricately decorated coffins. [52-55, 59-61]
+Scene 7 (Tomb Entrance): Description: A well-preserved stone tomb door with an ornate frame and intricate carvings set into a rough, beige-colored mud wall. [62-65]
+
+EVENTS:
+Event 1 (Tomb Discovery): Description: The discovery of a tomb in the Zhoujiazhuang site in North China's Hebei Province. [8-10]
+Event 2 (Tomb Exploration): Description: Exploration of a well-preserved tomb from the Ming Dynasty in Xinzhou city, Shanxi province, revealing various artifacts and murals. [11-65]
+
+================================================================================
+Generated at: 2025-11-14 07:12:37
+================================================================================

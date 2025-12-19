@@ -1,0 +1,17 @@
+<subtitle> Mrs. Raphael!
+<subtitle> What have you done to him?
+<subtitle> Mrs. Raphael!
+<subtitle> He fell.
+<subtitle> Can Edgar stay for tea?
+<subtitle> I'm afraid he can't.
+<subtitle> He... I've got to get back to work, Charlie.
+<subtitle> Thanks.
+<subtitle> How is he?
+<subtitle> He's fine, thank you.
+<subtitle> I don't think he'll be climbing any trees just yet.
+<subtitle> Oh, I don't know.
+<subtitle> Not my position, but I reckon he's an adventurer.
+<subtitle> You might be right.
+<subtitle> I suppose he gets that from you.
+<subtitle> I doubt it.
+<subtitle> Must be your husband, then.

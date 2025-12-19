@@ -1,0 +1,48 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Woman in "NAPS" sweatshirt): Description: Dark-haired woman wearing a gray sweatshirt with black text "NAPS" / "NAPS NECESSARY ADULT PEACE SESSION(S)" and a gold necklace, seen sitting and standing at a wooden kitchen table preparing tea, eating fruit, and making small crafts.
+
+SCENES:
+Scene 1 (Cozy Modern Kitchen with Wooden Table): Description: Bright kitchen with white countertops, gray/white patterned tile backsplash, white blinds on the window, and a wooden table holding a white mug, kettle, plate with yellow apple/potato, yellow box of "DEREN FINCAN POSET" tea, spoon, creamer carton, and decorative wooden letters (EM/EMO/HOME). [frames 0002–0035]
+
+EVENTS:
+Event 1 (Reaching for Tea Box): Description: Person 1 stands at the wooden table and reaches for the yellow box of "DEREN FINCAN POSET" tea bags near a white mug, plate with a yellow apple, and spoon. [frame 0002]
+Event 2 (Sitting at Table with Breakfast and Tea Box): Description: Person 1 sits at the wooden table in the kitchen with a white mug, plate of food, and the yellow "Deren Fincan Poset" tea box. [frame 0003]
+Event 3 (Eating Banana at Table): Description: Person 1, in "NAPS" sweatshirt, eats a banana at the wooden table with a white mug, yellow apple on a plate, tea box, and wooden letters spelling “EMO.” [frame 0004]
+Event 4 (Holding Spoon at Table): Description: Person 1 sits at the table, holding a white spoon in her right hand as if about to stir or eat. [frame 0005]
+Event 5 (Pouring Creamer into Mug): Description: Person 1 stands in the kitchen, holding a container of creamer and pouring it into a white mug with a black design on the wooden table. [frame 0006]
+Event 6 (Putting Tea Packet into Mug): Description: Person 1 sits at the table and makes tea by placing a yellow packet into a white mug. [frame 0007]
+Event 7 (Opening Yellow Tea Box): Description: Person 1, seated, uses both hands to open the yellow box of tea bags at the wooden table. [frame 0008]
+Event 8 (Handling Tea Bag and Spoon): Description: Person 1 holds a white tea bag and a white spoon near the yellow "DEREN Fincan Poset" tea box, white mug, and kettle on the table. [frame 0009]
+Event 9 (Decorating Wooden Letter “E”): Description: Person 1 decorates a wooden letter “E” with a small green figure at the wooden table. [frame 0010]
+Event 10 (Sticking Tea Bags to Paper Craft): Description: Person 1 sits at the table carefully attaching white tea bags to a small white paper object amid kitchen items (kettle, apple, mug, spoon, tea box). [frame 0011]
+Event 11 (Holding Potato on Plate): Description: Person 1 holds a potato on a white plate with her left hand while her right hand rests near a cup, spoon, and creamer carton on the table. [frame 0012]
+Event 12 (Craft with Wooden Sticks and Figurine): Description: Person 1 makes a craft at the table using wooden sticks and a small figurine. [frame 0014]
+Event 13 (Arranging Wooden Letters): Description: Person 1 arranges wooden letters (part of “HOME”/“EMO” etc.) on the wooden table near a kettle, mug, and tea box. [frame 0015]
+Event 14 (Arranging Puzzle Pieces): Description: Person 1 arranges puzzle pieces on the wooden table in the kitchen. [frame 0016]
+Event 15 (Opening Tea Box Again): Description: Person 1, seated, opens a yellow box of Fincan Poşet tea bags at the table. [frame 0017]
+Event 16 (Putting Sugar into Mug): Description: Person 1 adds sugar to a white mug with a smiling face design while sitting at the table. [frame 0018]
+Event 17 (Pouring Water from Kettle – Standing): Description: Person 1 stands by the wooden table and pours water from a glass or stainless kettle. [frame 0019]
+Event 18 (Pouring Water into Mug with Yin Yang): Description: Person 1 pours water from a kettle into a white mug with a black yin-yang symbol on the wooden table. [frame 0020]
+Event 19 (Pouring Hot Water into White Mug): Description: Person 1 pours hot water from a kettle into a plain white mug on the wooden table. [frame 0021]
+Event 20 (Pouring Water from Black-handled Kettle): Description: Person 1 stands behind the table pouring water from a black-handled kettle into a white mug. [frame 0022]
+Event 21 (Pouring into Smiley-face Mug): Description: Person 1 pours water from a kettle into a white mug with a black smiley face, next to plate of food, spoon, tea box, and wooden letters “EM.” [frame 0023]
+Event 22 (Pouring into Mug beside Decorative Letters): Description: Person 1 pours hot water from a silver and black kettle into a white mug on the table with decorative letters, plate of food, and tea box. [frame 0024]
+Event 23 (Pouring Beverage from Electric Kettle): Description: Person 1 pours a hot beverage from a stainless electric kettle into a white coffee mug with simple black design at the wooden table. [frame 0025]
+Event 24 (Sitting with Prepared Items): Description: Person 1 sits at the table with a white mug, silver kettle, plate with yellow fruit, and yellow tea box in front of a window. [frame 0026]
+Event 25 (Stirring Mug While Seated): Description: Person 1 stirs a white mug with a spoon taken from a silver spoon rest at the wooden table with kettle, yellow apple, and tea box. [frame 0027]
+Event 26 (Preparing Tea – Stirring Mug): Description: Person 1 prepares tea by stirring the contents of a white mug with a spoon, surrounded by kettle, apple, tea box, and decorative letters “EMF.” [frame 0028]
+Event 27 (Stirring Mug, Left Hand Resting): Description: Person 1 stirs a white mug with her right hand while her left hand rests on the table. [frame 0029]
+Event 28 (Stirring Mug Near “HOME” Sign): Description: Person 1, in “NAPS NECESSARY ADULT PEACE SESSION” sweatshirt, stirs a white coffee mug with a spoon while standing at the wooden table with kettle, apple, tea box, and “HOME” sign. [frame 0030]
+Event 29 (Stirring Coffee Mug at Kitchen Table): Description: Person 1 stirs a white coffee mug with a spoon at the wooden kitchen table. [frame 0031]
+Event 30 (Standing and Stirring Mug): Description: Person 1 stands at the table in the kitchen, stirring a white mug with a spoon next to kettle, apple, and yellow tea box. [frame 0032]
+Event 31 (Pouring White Packet into Mug): Description: Person 1 sits at the table and pours the contents of a white packet (likely sugar/creamer) into a white mug with a black design. [frame 0033]
+Event 32 (Standing, Stirring White Mug): Description: Person 1 stands in the kitchen stirring a white mug. [frame 0034]
+Event 33 (Continuing to Stir Mug): Description: Person 1, in gray “NAPS” sweatshirt, stands and stirs a white mug with a spoon in the kitchen. [frame 0035]
+
+================================================================================
+Generated at: 2025-12-05 12:27:38
+================================================================================

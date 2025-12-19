@@ -1,0 +1,28 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Young person in white t‑shirt): Description: Young, fair‑skinned person wearing a white t‑shirt with a gray graphic/logo on the front (variations reading “Atlantis/Vitanta Boston”), often standing behind a round table with a red tablecloth, manipulating various objects (fruits, box, cutting board, papers).
+
+SCENES:
+Scene 1 (Indoor room with red round table): Description: Indoor setting with a round table covered by a red tablecloth. Various small objects on the table (white/purple “EXTREME POWER/XTREME” 460W box, fruits like apple/pear/potato/lemon, golden figurine, scissors, spray/hair products, notebook, brown cutting board). Background includes white wall, sometimes a brown door on the left and occasionally a pink/purple floral blanket. [Frames 0001–0012]
+
+EVENTS:
+Event 1 (Objects laid out on red table): Description: Assorted items (460W power supply box, book, balls/fruit, spray bottle, scissors, golden figurine) are arranged on a red‑covered round table while the young person stands behind it. [Frames 0001–0003]
+
+Event 2 (Displaying/holding stone or metal board): Description: The young person holds a gray granite or metal slab/board above or near the objects on the red table, apparently presenting or positioning it. [Frames 0002–0003]
+
+Event 3 (Peeling green apple): Description: The person uses their left hand to peel a green apple on a wooden chopping board placed on the red round table with other items nearby (460W box, yellow fruit, golden figurine, scissors, bottle). [Frame 0004]
+
+Event 4 (Placing 460W box on table): Description: The person is seen putting or adjusting the white and purple “EXTREME POWER PLUS 460W” box on the red table among other objects (lemon, golden figurine, scissors, hair product bottle, notebook, cutting board). [Frame 0006]
+
+Event 5 (Holding green apple over book): Description: The person stands behind the red table, holding a green apple over a brown book while various items (460W box with variant labeling, yellow apple, golden figurine, scissors, spray bottle) lie on the table. [Frame 0007]
+
+Event 6 (Preparing/working with pear on cutting board): Description: A pear is placed on a wooden cutting board on the red table while the person stands behind, with the 460W box, golden figurine, scissors, spray bottle, notebook, and other items visible, suggesting food preparation or demonstration. [Frame 0010]
+
+Event 7 (Holding/displaying white sheet of paper): Description: The person holds a white sheet of paper above or over the items on the red table (box, onion, golden figurine, scissors, spray bottle, cutting board, books), possibly to show instructions or label something. [Frame 0011]
+
+================================================================================
+Generated at: 2025-12-05 09:53:49
+================================================================================

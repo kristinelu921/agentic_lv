@@ -1,0 +1,17 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+It looks like the frame-by-frame captions data itself is missing—the brackets `[]` are empty, so there’s nothing for me to read or summarize.
+
+Please paste or attach the actual caption text (even if it’s very long), or provide a portion of it if there are size limits. Once I can see the captions, I’ll generate a global summary covering:
+
+- Main characters  
+- Setting (time/place)  
+- Plot or main throughline  
+- Overall vibe/tone  
+- Notable recurring details or themes
+
+================================================================================
+Generated at: 2025-12-05 13:50:15
+================================================================================

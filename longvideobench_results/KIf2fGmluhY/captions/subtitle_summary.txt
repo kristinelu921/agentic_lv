@@ -1,0 +1,804 @@
+=== SUBTITLE TRANSCRIPT ===
+
+[0s-6s]: hello everyone my name is yogesh rawat
+[3s-8s]: and I'm an assistant professor in Center
+[6s-10s]: for research and computer vision at
+[8s-12s]: University of Central Florida today I
+[10s-16s]: will talk about spatial temporal
+[12s-16s]: learning in videos with limited labels
+[16s-19s]: this is going to be the outline for my
+[18s-22s]: talk
+[19s-25s]: first uh we'll briefly talk about what
+[22s-27s]: spatial temporal learning is in videos
+[25s-30s]: then I will give some motivation of why
+[27s-32s]: we need a limited level learning
+[30s-34s]: then I will talk about two different
+[32s-37s]: aspects of how we can learn from limited
+[34s-39s]: labels the first one will cover semi
+[37s-42s]: supervised learning and the second part
+[39s-44s]: is going to cover sparse Active Learning
+[42s-47s]: so let's first try to understand uh what
+[44s-49s]: spatial temporal learning in video means
+[47s-52s]: so given a video
+[49s-54s]: let's say we have a task where we want
+[52s-56s]: to specio Temporary localize uh
+[54s-59s]: something in that video so that will
+[56s-61s]: require localization at frame level and
+[59s-64s]: this could include either burning boxes
+[61s-66s]: or pixel wise segmentation and here I'm
+[64s-69s]: showing two different videos on the left
+[66s-72s]: you can see uh we are interested in
+[69s-75s]: detecting this kid playing with a ball
+[72s-77s]: and we The annotation we need is the
+[75s-79s]: bonding box surrounding the ball or the
+[77s-81s]: baby so that will be like bounding box
+[79s-83s]: every frame and on the right we have a
+[81s-85s]: pixel wise annotation which is also you
+[83s-89s]: can say a kind of segmentation where we
+[85s-92s]: need like every pixel to be annotated
+[89s-94s]: now apart from that uh annotation we
+[92s-96s]: also need instance level prediction
+[94s-98s]: which means that if you are trying to
+[96s-101s]: localize some instance in this long
+[98s-103s]: video then for each instance you should
+[101s-105s]: know like what is happening at that
+[103s-106s]: particular location for example the
+[105s-108s]: video I'm showing right here you can see
+[106s-110s]: like a card is entering so let's say if
+[108s-114s]: you're interested in those activities
+[110s-116s]: then we will localize uh that card and
+[114s-117s]: then you can see that that activity is
+[116s-120s]: actually splitting into two a person
+[117s-121s]: like is getting out of the car so then
+[120s-124s]: we will so those two will be like two
+[121s-125s]: independent instances so we'll have to
+[124s-127s]: make predictions about those two
+[125s-129s]: instances separately
+[127s-131s]: now let's try to understand what are the
+[129s-133s]: different tasks which actually come
+[131s-136s]: under this umbrella the first one is
+[133s-139s]: video action detection and the idea here
+[136s-140s]: is given a long untrimmed video or a
+[139s-143s]: trend video
+[140s-145s]: you want to detect what activity is
+[143s-145s]: being performed by a reactor in the
+[145s-147s]: video
+[145s-150s]: and there could be multiple activities
+[147s-152s]: happening at the same time and here what
+[150s-155s]: we want is we want to space you
+[152s-157s]: temporarily localize that actor and also
+[155s-160s]: identify which action is being performed
+[157s-162s]: by that actor in the video
+[160s-165s]: then a closely related task is active
+[162s-167s]: action detection where instead of just
+[165s-169s]: having humans as actors we can have like
+[167s-172s]: any other objects as well performing
+[169s-174s]: some kind of activities okay
+[172s-176s]: and then another interesting task in
+[174s-178s]: this category is video segmentation
+[176s-180s]: where we are interested in like
+[178s-181s]: segmenting different objects present in
+[180s-183s]: the video
+[181s-184s]: so in this one mean we might not be
+[183s-186s]: interested in what kind of activities
+[184s-190s]: are being performed but we only want to
+[186s-190s]: segment those uh actors or those objects
+[191s-196s]: now let's try to understand if we have
+[194s-197s]: to solve such a task what kind of
+[196s-200s]: annotations will be required as you have
+[197s-202s]: seen so far like this require like dense
+[200s-204s]: annotations which will be on every frame
+[202s-206s]: and if it's pixel wise it will be very
+[204s-208s]: costly even if it's bonding box that's
+[206s-211s]: going to be very costly because it's on
+[208s-213s]: every frame and if if it's a long video
+[211s-215s]: then again if you if you count that like
+[213s-218s]: if you try to count that annotation cost
+[215s-220s]: it's going to be a lot okay so this uh
+[218s-223s]: you can also say is a dense labeling for
+[220s-226s]: example this video we uh which we uh saw
+[223s-227s]: earlier you can see uh each pixel is
+[226s-230s]: being segmented so this is actually
+[227s-232s]: output of a trained model but to be
+[230s-234s]: successfully able to train that model we
+[232s-236s]: need this kind of annotation even before
+[234s-240s]: starting
+[236s-242s]: okay so the the whole idea is this these
+[240s-243s]: uh dense prediction tasks require a lot
+[242s-245s]: of annotations
+[243s-247s]: [Music]
+[245s-249s]: that's the motivation of my talk today
+[247s-251s]: and how we can actually save the
+[249s-254s]: sanitation cost
+[251s-256s]: now the first point is do we really need
+[254s-258s]: like these annotations to be dense Okay
+[256s-260s]: so
+[258s-261s]: can we actually
+[260s-264s]: save in terms of when we are actually
+[261s-266s]: annotating these uh these these videos
+[264s-269s]: so basically we will cover two different
+[266s-272s]: aspects the first one is we'll look into
+[269s-274s]: do we annotate every video so for
+[272s-276s]: example we have 100 000 videos then it
+[274s-279s]: could be like not all videos are very
+[276s-281s]: important uh to train the model and in
+[279s-282s]: this aspect we are going to uh we are
+[281s-284s]: going to look into how we can actually
+[282s-286s]: perform semi-supervised learning for
+[284s-288s]: these dense spatial temporal tasks and
+[286s-290s]: the idea will be we'll try to utilize
+[288s-291s]: the unlabeled videos as well when we
+[290s-294s]: learn
+[291s-297s]: the second aspect is
+[294s-298s]: okay all videos might be important but
+[297s-300s]: the question is like do we really need
+[298s-301s]: to annotate each and every frame in the
+[300s-303s]: video
+[301s-305s]: so in this aspect we'll look into how we
+[303s-307s]: can actually use active learning to
+[305s-309s]: select which frames to annotate and the
+[307s-311s]: the main idea is how we can utilize the
+[309s-313s]: temporal continuity which is present in
+[311s-316s]: videos
+[313s-318s]: okay so then we have these two uh
+[316s-320s]: these two on the agenda today let's
+[318s-323s]: start with 7 supervised learning this is
+[320s-327s]: based on one of our recent work my PhD
+[323s-329s]: student Akash did for cdpr 2022
+[327s-330s]: uh so basically we'll start with video
+[329s-332s]: action detection but it's like a very
+[330s-334s]: generalized approach and later I will
+[332s-337s]: show you that this can also be used for
+[334s-339s]: video object segmentation
+[337s-342s]: now let's try to understand this video
+[339s-345s]: action detection task in more detail
+[342s-346s]: so the first thing is we need
+[345s-348s]: action classification which is like
+[346s-350s]: given a video we need to know what
+[348s-352s]: different activities are happening so
+[350s-353s]: that's the first part the second part is
+[352s-355s]: the spatial temporal localization which
+[353s-357s]: we have been discussing
+[355s-359s]: and here are some sample videos where
+[357s-361s]: you can see that uh this is basically
+[359s-363s]: not pixel level this is a bounding box
+[361s-366s]: detections so for each frame you have
+[363s-370s]: these mounting boxes available
+[366s-372s]: and so Under The semi-score Voice setter
+[370s-374s]: we'll see how we can utilize like some
+[372s-377s]: of the unlabeled videos
+[374s-379s]: or for learning a good uh good spatial
+[377s-382s]: temporal detection model
+[379s-384s]: okay so most of the existing approaches
+[382s-386s]: uh it's it's kind of supervised learning
+[384s-389s]: we assume that annotations are available
+[386s-392s]: for all the videos which will include
+[389s-394s]: the video level uh video level labels
+[392s-397s]: and then the spatial temporary bonding
+[394s-399s]: boxes or pixel wise annotations
+[397s-400s]: there are some Works which are actually
+[399s-404s]: looking into weak supervision and the
+[400s-405s]: idea here is we only have annotation at
+[404s-406s]: a video level
+[405s-408s]: so which which means to say is that we
+[406s-411s]: don't have detections and the idea is
+[408s-413s]: can we utilize some image based person
+[411s-415s]: detections or object detection for the
+[413s-418s]: for the tense detection but video level
+[415s-420s]: annotation for uh the the week
+[418s-421s]: supervision
+[420s-424s]: this is an interesting idea but the
+[421s-426s]: issue is when we when we try to
+[424s-428s]: when we try to compare the performance
+[426s-431s]: of such a method against supervised they
+[428s-433s]: actually are uh they perform very very
+[431s-433s]: badly
+[435s-440s]: okay so then um the idea is semi
+[439s-443s]: supervised learning as I said so we'll
+[440s-445s]: have a small set of labeled or videos
+[443s-449s]: where we'll have both class level labels
+[445s-451s]: as well as frame level annotations
+[449s-452s]: okay which means that you will have some
+[451s-454s]: videos where you will know which
+[452s-456s]: activity is happening and then you will
+[454s-458s]: also have frame wise annotations for
+[456s-459s]: these and apart from these we'll have
+[458s-461s]: lot of unlabeled videos and we'll
+[459s-464s]: utilize both labeled and unlabeled
+[461s-467s]: videos at the same time
+[464s-467s]: foreign
+[470s-475s]: there is a lot of research uh in in case
+[473s-476s]: of image classification and even
+[475s-478s]: recently like we have seen a lot of work
+[476s-480s]: in object detection
+[478s-481s]: now basically there are two different
+[480s-484s]: approaches the first one is pseudo
+[481s-486s]: labeling where uh we train a model using
+[484s-489s]: whatever annotations we have available
+[486s-490s]: and then we try to create Studio labels
+[489s-492s]: on the unlabeled set and then we keep
+[490s-495s]: repeating that process in an iterating
+[492s-497s]: iterative approach now the issue with
+[495s-499s]: such an approach is in case of videos
+[497s-502s]: training models actually require a lot
+[499s-504s]: of time so having that iterative
+[502s-505s]: approach is not a favorable uh way to
+[504s-507s]: move forward
+[505s-510s]: so the other variation is consistency
+[507s-512s]: regulation which is actually a single
+[510s-515s]: step process and we try to utilize the
+[512s-517s]: unlabeled uh samples not using pseudo
+[515s-519s]: levels but based on like some kind of
+[517s-523s]: consistency between two different views
+[519s-525s]: of those samples okay so we will try to
+[523s-526s]: utilize this consistency regulation uh
+[525s-529s]: when we talk about some supervised
+[526s-532s]: learning for spatial temporal detection
+[529s-532s]: foreign
+[536s-540s]: supervised learning
+[537s-542s]: for image level uh classification we
+[540s-544s]: know that we can actually use the
+[542s-547s]: prediction and compute consistency
+[544s-549s]: between two different views of images
+[547s-550s]: and at classification level it's
+[549s-553s]: actually uh
+[550s-556s]: easy to do and same can be extended to
+[553s-558s]: object detection in images
+[556s-560s]: the the challenge is how this can be
+[558s-562s]: extended to videos where we have not
+[560s-564s]: just like video level predictions we
+[562s-566s]: also have spatial temporal or you can
+[564s-568s]: say like dense predictions okay of
+[566s-570s]: course we can make use of classification
+[568s-571s]: consistency consistency so that part is
+[570s-574s]: going to be there
+[571s-576s]: the second part is the spatial temporal
+[574s-577s]: consistency now the issue is if you just
+[576s-580s]: try to extend these approaches uh what
+[577s-582s]: we have for images
+[580s-584s]: either for classification or object
+[582s-587s]: detection they it doesn't cover like the
+[584s-589s]: temporal aspect of video okay so
+[587s-592s]: specifically focusing on that uh we look
+[589s-593s]: into like two type of constraints we
+[592s-595s]: have
+[593s-597s]: which we can be utilized for spatial
+[595s-598s]: temporal consistency and they are
+[597s-600s]: exploiting the temporal contradicting
+[598s-602s]: videos the first one is temporal
+[600s-603s]: coherence and the second is temporal
+[602s-606s]: gradient and both these ideas actually
+[603s-608s]: try to utilize that you will have some
+[606s-610s]: kind of continuity in in videos your
+[608s-613s]: actors or your objects are not going to
+[610s-614s]: move like suddenly across frames as you
+[613s-617s]: move a long time
+[614s-619s]: and we try to exploit that continuity
+[617s-622s]: now let's talk about the first aspect
+[619s-624s]: which is temporal coherence
+[622s-627s]: so in in this uh
+[624s-630s]: in this aspect what we try to do is we
+[627s-632s]: try to estimate how much the how much
+[630s-636s]: the object is actually moving
+[632s-637s]: as we move along a long time so we're
+[636s-640s]: looking into the short term fine rate
+[637s-643s]: changes in the pixel values
+[640s-645s]: and what we do is if we have let's say
+[643s-646s]: detect it at each pixel whether we have
+[645s-649s]: an object present on some activity
+[646s-651s]: happening or not we try to look into the
+[649s-653s]: neighborhood the for the the future the
+[651s-656s]: future frames and the previous frames
+[653s-658s]: and then we try to compute the variance
+[656s-661s]: map how much of a change like we are
+[658s-664s]: observing okay so this change should be
+[661s-666s]: should have some kind of continuity as
+[664s-667s]: we move along time and we try to use
+[666s-670s]: that as a constraint when we train the
+[667s-672s]: model on unlabeled samples
+[670s-674s]: okay this is like one sample which shows
+[672s-675s]: that let's say this activity uh
+[674s-676s]: happening on the on the video shown on
+[675s-679s]: the left
+[676s-680s]: and if the detection of this activity if
+[679s-684s]: you try to compute the the variance
+[680s-686s]: across time then the heat map for that
+[684s-688s]: is actually shown on the on the right so
+[686s-690s]: this is in a way is
+[688s-693s]: is telling you where the motion is
+[690s-693s]: actually happening in the video
+[694s-699s]: okay so moving on to the second aspect
+[696s-701s]: we have temporal gradient
+[699s-703s]: the idea here is it's somewhat like
+[701s-705s]: relevant to what we uh when we're trying
+[703s-707s]: to compute the variance but in this case
+[705s-710s]: we're trying to look into derivatives
+[707s-713s]: so if we compute first order derivative
+[710s-714s]: across frames for like detection from
+[713s-716s]: the network which is saying whether some
+[714s-718s]: activity is happening or not then the
+[716s-721s]: first order derivative is going to give
+[718s-723s]: you like some kind of flow map how the
+[721s-725s]: pixels are actually moving or what kind
+[723s-726s]: of motion do you have okay so that is
+[725s-728s]: the first order the second order
+[726s-730s]: derivative if you compute that it's
+[728s-732s]: going to give you change in first order
+[730s-734s]: right so that's kind of how fast that
+[732s-736s]: action was actually happening or the
+[734s-737s]: rate of change of action
+[736s-739s]: okay so we look into the second order
+[737s-741s]: derivative here and again similar to
+[739s-743s]: variance map we try to compute gradient
+[741s-745s]: map for each pixel across the videos
+[743s-749s]: which will tell you like the long term
+[745s-749s]: smoothness in any of videos
+[749s-753s]: and this is another example we have a
+[751s-755s]: video on the left where some activities
+[753s-758s]: happening and on the right uh it's
+[755s-761s]: showing you the gradient map of this
+[758s-763s]: this activity okay again you can look at
+[761s-765s]: that like this is a kind of
+[763s-766s]: trying to focus on those regions where
+[765s-770s]: some activities happening and the rate
+[766s-770s]: of change is actually very very high
+[771s-775s]: now putting all those two constraints
+[773s-777s]: together let me quickly go over how we
+[775s-780s]: can utilize those constraints to train
+[777s-783s]: any spatial temporal detection model
+[780s-785s]: and uh this is like the overall approach
+[783s-787s]: but let me walk uh work it through each
+[785s-789s]: step of this
+[787s-791s]: now since you know we have both
+[789s-793s]: unlabeled and labeled videos so what we
+[791s-795s]: do is irrespective of whether it's a
+[793s-797s]: label video or unlabeled video we take
+[795s-799s]: that we create two different views of
+[797s-801s]: that video so first is the original view
+[799s-804s]: second is the augmented View
+[801s-805s]: and we take like a base model so this
+[804s-807s]: could be any model which can actually
+[805s-809s]: given a video perform video action
+[807s-813s]: detection or any other task
+[809s-815s]: okay so we we take that a video pass it
+[813s-817s]: to the model and the model will tell you
+[815s-818s]: which activity is happening and it will
+[817s-821s]: also tell you this patient Emperor
+[818s-823s]: localization so using that spatial
+[821s-825s]: temporal localization we try to compute
+[823s-827s]: the variance maps and the gradient Maps
+[825s-830s]: as we discussed in the previous slides
+[827s-833s]: now once we have these Maps
+[830s-836s]: let's see how we utilize these when we
+[833s-838s]: compute loss for this model training so
+[836s-839s]: first we'll have the supervised loss
+[838s-841s]: which is uh like straightforward you
+[839s-843s]: have the class labels for the supervised
+[841s-844s]: samples right and then you have this
+[843s-847s]: page number localization as well so you
+[844s-849s]: can compute those standard losses
+[847s-852s]: now in addition to that we can have
+[849s-854s]: consistency loss which can be computed
+[852s-856s]: for unlabeled samples so we don't have
+[854s-859s]: any kind of annotation
+[856s-862s]: and while we do so what we do is we
+[859s-865s]: utilize these variance and gradient Maps
+[862s-867s]: to to allow the network to focus on
+[865s-869s]: these spatial regions where actually the
+[867s-870s]: activity is happening
+[869s-872s]: okay so let me walk you through like the
+[870s-874s]: training objectives we have this is the
+[872s-876s]: supervised laws the classification and
+[874s-878s]: localization and in terms of
+[876s-880s]: unsupervised losses first of all we can
+[878s-882s]: have the consistency loss which is again
+[880s-883s]: classification consistency so that's
+[882s-885s]: same as like what you use for image
+[883s-887s]: classification now the additional term
+[885s-889s]: here on the left uh for which we have
+[887s-890s]: weight Lambda 2 you can see like we have
+[889s-892s]: two different terms the first one is
+[890s-894s]: coming from uh the variance credit
+[892s-896s]: variance Maps the second term is coming
+[894s-900s]: from gradient map so it will slash it
+[896s-901s]: kind of so it kind of shows you that you
+[900s-903s]: can utilize utilize like either of these
+[901s-906s]: two okay
+[903s-910s]: so what we do is
+[906s-913s]: we we try to compute the L2 loss of the
+[910s-917s]: spatial temporal detection and use these
+[913s-919s]: variance or gradient Maps as mask so
+[917s-921s]: which tells you like where to focus on
+[919s-923s]: and we do the same for the gradient Maps
+[921s-925s]: as well and then we combine these two
+[923s-927s]: supervised and unsupervised losses
+[925s-928s]: together the full model can be trained
+[927s-931s]: ended
+[928s-933s]: okay now let's try to see how this kind
+[931s-934s]: of approach can work for video action
+[933s-936s]: detection and later we'll see how we can
+[934s-939s]: generalize this to a video object
+[936s-941s]: segmentation as well
+[939s-944s]: so we have like a couple of data sets
+[941s-946s]: here ucf101 and jhndb we are Computing
+[944s-950s]: our fmap scores at different thresholds
+[946s-952s]: now if you look at like uh so the this
+[950s-955s]: semi-supervised approaches at the bottom
+[952s-956s]: which is a proposed approach and you can
+[955s-958s]: see
+[956s-961s]: if you have like a fully supervised
+[958s-963s]: model which is the second last row
+[961s-964s]: and if you look at the last row which is
+[963s-967s]: using Samsung voice learning only using
+[964s-969s]: 20 of labels and 80 of unlabeled videos
+[967s-972s]: the performances almost almost similar
+[969s-974s]: which means that just utilizing 20 of
+[972s-976s]: label videos we can actually match the
+[974s-979s]: performance of a supervisor approach and
+[976s-982s]: same is true for jhmdb jhmdb this goes
+[979s-984s]: up a little low the reason is in ucf101
+[982s-987s]: we have our pawning boxes annotations
+[984s-988s]: and on jhmdb we have a pixel wise
+[987s-991s]: annotations which makes it a little more
+[988s-994s]: challenging
+[991s-996s]: now comparing this to weekly supervised
+[994s-998s]: approaches uh we can see that like
+[996s-999s]: weekly service approaches didn't perform
+[998s-1002s]: that well
+[999s-1005s]: so the performance is like uh quite High
+[1002s-1007s]: uh when we compare to these
+[1005s-1009s]: now we can also try to extend
+[1007s-1011s]: semi-supervised approaches for object
+[1009s-1012s]: detection or classification for this
+[1011s-1014s]: task
+[1012s-1015s]: and here we can see like if we compare
+[1014s-1017s]: like there's a huge
+[1015s-1020s]: there's huge gap in in terms of
+[1017s-1020s]: performance
+[1020s-1024s]: now the question is because we have a
+[1023s-1026s]: lot of losses there we have
+[1024s-1029s]: classification consistency localization
+[1026s-1030s]: consistency and uh we we look into like
+[1029s-1032s]: two different constraints which are like
+[1030s-1035s]: gradient maps and variance map
+[1032s-1036s]: so one thing we observed is for spatial
+[1035s-1039s]: temporal detection classification
+[1036s-1041s]: consistency although it work it's it's
+[1039s-1044s]: not as good as localization consistency
+[1041s-1045s]: alone which is shown in the uh the top
+[1044s-1047s]: table here so you can see like the
+[1045s-1049s]: center row is when we are only using
+[1047s-1050s]: localization consistency the performance
+[1049s-1053s]: performance is actually much better than
+[1050s-1054s]: just the classification consistency and
+[1053s-1056s]: also when we are using both
+[1054s-1058s]: classification and localization
+[1056s-1060s]: now the table on the bottom on the left
+[1058s-1062s]: uh there we have like different
+[1060s-1063s]: applications where we can see when we
+[1062s-1065s]: are using
+[1063s-1068s]: the the variance map for the gradient
+[1065s-1070s]: maps and what we saw is like uh just
+[1068s-1073s]: combining the L2 losses with variance uh
+[1070s-1076s]: Maps is actually better than all other
+[1073s-1076s]: consistency constraints
+[1079s-1084s]: now since we can use like uh this kind
+[1082s-1086s]: of approach for different level of
+[1084s-1089s]: annotations uh these plots are showing
+[1086s-1091s]: how the performance actually improves
+[1089s-1094s]: when we include more and more annotation
+[1091s-1096s]: uh in in the data okay so starting from
+[1094s-1097s]: the left it's five percent um videos are
+[1096s-1099s]: annotated
+[1097s-1101s]: and on the right extreme like 20 of
+[1099s-1103s]: videos are annotated and it's kind of
+[1101s-1106s]: matching the hundred percent performance
+[1103s-1109s]: which is like the which is like the the
+[1106s-1111s]: pink line on the top
+[1109s-1113s]: now another interesting aspect is we can
+[1111s-1114s]: also throw in like a lot of lot of
+[1113s-1117s]: unlabeled videos right so this plot
+[1114s-1118s]: shows here if we have more unlabeled
+[1117s-1121s]: videos how the performance actually uh
+[1118s-1123s]: improves and we can see that uh it's
+[1121s-1126s]: improving but uh as we go further like
+[1123s-1129s]: it's kind of saturating
+[1126s-1131s]: which is uh which is reasonable now
+[1129s-1133s]: another interesting thing we observed is
+[1131s-1135s]: what if we have unlabeled videos from a
+[1133s-1137s]: different kind of data set so this is
+[1135s-1139s]: like we have ucf101 then what if we
+[1137s-1141s]: throw in like some unlabeled videos from
+[1139s-1143s]: Kinetics data set and here we can see
+[1141s-1145s]: that like even like uh having videos
+[1143s-1146s]: from a different data set we have some
+[1145s-1149s]: kind of improvement
+[1146s-1150s]: so on the the I think the red and the
+[1149s-1152s]: yellow one is like having videos from
+[1150s-1154s]: Kinetics when we are training on ucf11
+[1152s-1157s]: so we still see some improvement from
+[1154s-1160s]: those unlabeled videos
+[1157s-1162s]: now since this approaches uh generalized
+[1160s-1164s]: so it's not like very specific to video
+[1162s-1166s]: action detection we can use it for like
+[1164s-1168s]: any spatial temporal learning task
+[1166s-1171s]: and we show uh show here that if we use
+[1168s-1172s]: it for video object segmentation
+[1171s-1174s]: um we have like a huge Improvement if we
+[1172s-1177s]: compare with the Baseline supervised
+[1174s-1177s]: approaches
+[1177s-1182s]: so in conclusion like we we saw that how
+[1180s-1184s]: we can utilize the temporal continuity
+[1182s-1185s]: in videos uh to make use of unlabeled
+[1184s-1188s]: videos
+[1185s-1190s]: to perform semi-supervised learning and
+[1188s-1191s]: we we saw that like merely 20 of
+[1190s-1194s]: annotations actually outperforms the
+[1191s-1196s]: fully supervised approaches and we also
+[1194s-1199s]: saw that auto distribution data uh is
+[1196s-1202s]: also helping and this approach is kind
+[1199s-1204s]: of generalized and it's it's it can be
+[1202s-1206s]: used for any spatial temporal learning
+[1204s-1208s]: task
+[1206s-1210s]: now let's move on to the second segment
+[1208s-1212s]: I have so in this one we'll talk about
+[1210s-1214s]: how we can use Active Learning uh for uh
+[1212s-1216s]: spatial temporal learning
+[1214s-1218s]: now higher nutrition cost we already
+[1216s-1219s]: discussed like uh we need these dense
+[1218s-1222s]: annotations
+[1219s-1224s]: and the hypothesis of uh
+[1222s-1226s]: this part is
+[1224s-1228s]: what if we don't annotate like all the
+[1226s-1229s]: frames which are present in the video so
+[1228s-1231s]: we're going to see how we can use active
+[1229s-1235s]: learning to actually perform frame
+[1231s-1237s]: selection and show that with like only
+[1235s-1240s]: annotating few frames in a video we can
+[1237s-1243s]: actually learn a very very strong models
+[1240s-1243s]: for spatial temporary learning
+[1244s-1248s]: okay so the idea is we will first have
+[1246s-1250s]: to identify the most informative frames
+[1248s-1252s]: and for that we'll need like some cost
+[1250s-1253s]: functions which can tell you which
+[1252s-1254s]: frames are important and which frames
+[1253s-1257s]: are not
+[1254s-1259s]: and then the second aspect will be
+[1257s-1261s]: because the traditional methods you need
+[1259s-1263s]: you need annotations and all the frames
+[1261s-1265s]: but in this case if you are selecting
+[1263s-1266s]: few frames then we will what we will
+[1265s-1269s]: need is a loss function to train your
+[1266s-1271s]: models where annotation is not available
+[1269s-1273s]: for all the frames okay so that's you
+[1271s-1274s]: can say is like you will link loss
+[1273s-1276s]: formulations when you have sparse
+[1274s-1276s]: annotations
+[1276s-1280s]: so these are the two different aspects
+[1279s-1284s]: when you have to use Active Learning uh
+[1280s-1287s]: at a frame level so the first one is you
+[1284s-1290s]: need like some kind of cost function and
+[1287s-1292s]: what what we uh found is
+[1290s-1294s]: a simple uncertainty based frame
+[1292s-1297s]: selection is actually pretty useful
+[1294s-1299s]: okay so what we do is if we we get first
+[1297s-1302s]: of all the spatial temporal detection
+[1299s-1304s]: from the model and then we can compute
+[1302s-1306s]: uncertainty at each pixel how certain
+[1304s-1307s]: the model is and there are like a lot of
+[1306s-1310s]: different ways how to compute
+[1307s-1311s]: uncertainty MC Dropout is just one so
+[1310s-1314s]: you can use like any other method as
+[1311s-1315s]: well and we have shown that even if you
+[1314s-1318s]: change like the method it actually works
+[1315s-1321s]: pretty well so the idea is you compute
+[1318s-1323s]: uncertainty at pixel level and then you
+[1321s-1325s]: can use that uncertainty to actually
+[1323s-1328s]: compute uncertainty at frame level
+[1325s-1330s]: and that uncertainty can be used to
+[1328s-1333s]: estimate how important or how
+[1330s-1335s]: informativeness uh that that particular
+[1333s-1335s]: frame is
+[1336s-1339s]: okay
+[1337s-1342s]: now the other interesting idea here was
+[1339s-1343s]: uh so uncertainty is one thing but if
+[1342s-1346s]: you think about let's say if we have a
+[1343s-1349s]: frame which is annotated so in videos as
+[1346s-1350s]: we actually as we as we uh saw earlier
+[1349s-1353s]: like there is some temporal continuity
+[1350s-1356s]: right so what we can do is
+[1353s-1359s]: we can assume that the nearby frames
+[1356s-1361s]: will have like similar informativeness
+[1359s-1365s]: right the utility is not going to change
+[1361s-1367s]: a lot so one interesting idea here was
+[1365s-1368s]: to select frames which are actually
+[1367s-1370s]: further away from the already selected
+[1368s-1372s]: frames that can reduce a lot of
+[1370s-1374s]: annotation costs okay so what we do we
+[1372s-1377s]: combine we try to combine both of these
+[1374s-1378s]: aspects together like how far your your
+[1377s-1380s]: frame is from the already annotated
+[1378s-1383s]: frames and what's the uncertainty of
+[1380s-1385s]: this particular frame so we use both
+[1383s-1387s]: these together to compute a overall
+[1385s-1389s]: score for each frame to represent its
+[1387s-1392s]: security and that's the equation shown
+[1389s-1394s]: on the right bottom here
+[1392s-1396s]: okay so the idea is like also depicted
+[1394s-1399s]: here in this plot
+[1396s-1401s]: and what will happen is if you have a
+[1399s-1403s]: frame which is which is very uncertain
+[1401s-1405s]: right so it's very very highly likely
+[1403s-1406s]: that the neighboring frames will also be
+[1405s-1408s]: very very unsetting
+[1406s-1410s]: therefore if you don't use this distance
+[1408s-1413s]: laser which is which we call like the
+[1410s-1415s]: Adaptive selection then what will happen
+[1413s-1417s]: the neighboring frames will be selected
+[1415s-1420s]: therefore what you want is we want to
+[1417s-1422s]: take this uh this distance measure into
+[1420s-1424s]: account so that like the device set of
+[1422s-1426s]: frames are being selected
+[1424s-1428s]: okay so once you have these uh frame
+[1426s-1430s]: selected then the question will be how
+[1428s-1432s]: to train your model because now not all
+[1430s-1434s]: frames are annotated and what we can do
+[1432s-1436s]: is we can actually use these frame level
+[1434s-1437s]: annotations to generate pseudo levels
+[1436s-1439s]: for the whole video
+[1437s-1441s]: and there can be different ways we can
+[1439s-1444s]: either mask like the non-enutated frames
+[1441s-1446s]: we can have simple interpolation of the
+[1444s-1448s]: existing frames and what we have here is
+[1446s-1451s]: like we interpolate those annotations
+[1448s-1453s]: but in addition to that we also assign
+[1451s-1455s]: some kind of importance to each
+[1453s-1457s]: annotation so which tells you how
+[1455s-1459s]: important the city level is
+[1457s-1461s]: and the idea here is if the frame is
+[1459s-1463s]: annotated it's given like very high
+[1461s-1465s]: importance and as we move away from that
+[1463s-1467s]: annotated frame we reduce the uh we
+[1465s-1469s]: reduce the importance of that serial
+[1467s-1473s]: level okay so combining these two simple
+[1469s-1475s]: ideas uh we can actually train uh
+[1473s-1477s]: uh three Now video action detection
+[1475s-1479s]: model in an active learning framework so
+[1477s-1481s]: on the left we have like you will have
+[1479s-1484s]: uh label videos you can train your model
+[1481s-1487s]: then what you can do is
+[1484s-1490s]: you can use like this uh sparse label
+[1487s-1492s]: learning cost loss formulation and on
+[1490s-1494s]: the right once you have that trained
+[1492s-1496s]: model you can compute like importance of
+[1494s-1498s]: each frames and you can use the Apu
+[1496s-1500s]: scoring which I explained earlier to
+[1498s-1502s]: to select like these are informative
+[1500s-1504s]: frames and then you can annotate add
+[1502s-1505s]: those to the label set and repeat this
+[1504s-1508s]: process
+[1505s-1509s]: and then what's going to happen is you
+[1508s-1510s]: will have like a very sparse annotation
+[1509s-1512s]: in your videos where instead of
+[1510s-1516s]: annotating all the frames we are going
+[1512s-1516s]: to annotate only few frames
+[1516s-1520s]: okay so let's see like how this kind of
+[1518s-1522s]: approach Works uh we can actually
+[1520s-1523s]: compare this to standard Active Learning
+[1522s-1526s]: approaches uh which are shown here like
+[1523s-1528s]: the second last and third last row and
+[1526s-1529s]: on the top we have random selection and
+[1528s-1530s]: what if we select like equidistant
+[1529s-1533s]: frames
+[1530s-1535s]: okay and on the bottom we see like using
+[1533s-1538s]: the proposed approach how the
+[1535s-1539s]: performance can be uh better and this is
+[1538s-1541s]: just using you can see on the left uh
+[1539s-1543s]: one percent of annotations then the
+[1541s-1545s]: second column is five percent it is
+[1543s-1548s]: third column is 10 percent
+[1545s-1550s]: so one thing you can note here is like
+[1548s-1552s]: uh compared with equidistant and random
+[1550s-1555s]: and they propose if you increase the
+[1552s-1556s]: level of annotations then all of them
+[1555s-1557s]: will actually converge to the same point
+[1556s-1560s]: because
+[1557s-1562s]: then you are kind of like annotating a
+[1560s-1564s]: lot a lot of frames in a video right but
+[1562s-1565s]: the major difference can be observed
+[1564s-1568s]: when you have like very few frames
+[1565s-1568s]: annotated
+[1568s-1572s]: now comparing this to like uh what we
+[1570s-1574s]: have for weekly uh weekly supervised and
+[1572s-1576s]: fully supervised uh you can see like the
+[1574s-1578s]: last row is
+[1576s-1581s]: what we can do using this Active
+[1578s-1584s]: Learning uh criteria and that if you
+[1581s-1586s]: compare with like a hundred percent
+[1584s-1588s]: okay so 100 is the last row and the
+[1586s-1590s]: second last row is the active learning
+[1588s-1591s]: uh which we just discussed and you can
+[1590s-1593s]: see like just using 10 percent of
+[1591s-1595s]: annotations you can actually match the
+[1593s-1598s]: performance of your uh fully supervised
+[1595s-1598s]: model
+[1598s-1603s]: okay so again frame selection uh what we
+[1602s-1605s]: discussed today you can compare that
+[1603s-1607s]: with like you can do random frame
+[1605s-1609s]: selection or you can like select frame
+[1607s-1610s]: which are equidistant to each other you
+[1609s-1612s]: can use other active learning strategies
+[1610s-1614s]: which are entropy and uncertainty and
+[1612s-1616s]: instead it's actually uh doing much
+[1614s-1618s]: better and at the end all are converting
+[1616s-1619s]: to the same point because as more of
+[1618s-1621s]: more and more streams are getting
+[1619s-1623s]: annotated all will like converge to the
+[1621s-1626s]: same point
+[1623s-1628s]: now this is one interesting uh figure I
+[1626s-1630s]: will say how like the proposed approach
+[1628s-1631s]: differs from the other active learning
+[1630s-1634s]: strategies and random and equidistance
+[1631s-1635s]: frame selection so you can see that
+[1634s-1637s]: because this is trying to utilize like
+[1635s-1639s]: the importance of frames and also the
+[1637s-1641s]: diversity of frames
+[1639s-1643s]: and you can see that like uh on the uh
+[1641s-1645s]: the video on the left like only a few
+[1643s-1646s]: initial frames are actually getting
+[1645s-1648s]: selected
+[1646s-1649s]: and the idea is those frames are
+[1648s-1651s]: actually important for this particular
+[1649s-1652s]: action
+[1651s-1654s]: and similarly on the right you can see
+[1652s-1655s]: like the frames which are towards the
+[1654s-1657s]: end of the video are getting selected
+[1655s-1659s]: because those are the videos actually
+[1657s-1661s]: this is high jump video and that's the
+[1659s-1664s]: location in the video where most of the
+[1661s-1664s]: action is happening
+[1665s-1670s]: right so as I said like uh you need like
+[1668s-1672s]: a loss function to train using these
+[1670s-1674s]: pass labels and uh you can do
+[1672s-1676s]: interpolation and you can do masking but
+[1674s-1679s]: still like if you
+[1676s-1681s]: if you use like uh this uh method which
+[1679s-1684s]: you discussed it's better than both uh
+[1681s-1684s]: both of these baselines
+[1686s-1690s]: now again this is a very generalized
+[1688s-1693s]: solution and not just video action
+[1690s-1695s]: detection this can be used for other
+[1693s-1697s]: spatial temporal tasks such as a video
+[1695s-1698s]: object segmentation and you can here you
+[1697s-1701s]: can see that like
+[1698s-1702s]: on the last row we had the performance
+[1701s-1704s]: using this active learning strategy
+[1702s-1707s]: compared with other strategies and it's
+[1704s-1707s]: string much better
+[1708s-1712s]: okay so the key finding was uh we really
+[1710s-1714s]: don't need to annotate each and every
+[1712s-1716s]: frame in the video for spatio uh Tempo
+[1714s-1719s]: detection task
+[1716s-1721s]: and a few interesting uh findings we had
+[1719s-1723s]: we can actually take very very small
+[1721s-1725s]: steps when we try to select more frames
+[1723s-1727s]: which actually does better but then we
+[1725s-1729s]: go the the issue is it will require a
+[1727s-1730s]: lot of time so there is some kind of
+[1729s-1732s]: trade-off between those two either you
+[1730s-1734s]: want to take bigger budget steps or
+[1732s-1736s]: smaller budget steps
+[1734s-1738s]: the other interesting aspect here we saw
+[1736s-1739s]: is you can perform either Global frame
+[1738s-1742s]: selection or local frame selection so
+[1739s-1744s]: local frame selection is when you try to
+[1742s-1745s]: select like certain number of frames
+[1744s-1748s]: from each video globalists you don't
+[1745s-1750s]: care about each video independently and
+[1748s-1752s]: what will happen here is that if some
+[1750s-1756s]: video is not important then you will not
+[1752s-1756s]: select frames from that particular video
+[1756s-1760s]: okay so uh that's all I have uh thank
+[1759s-1762s]: you thank you for listening thank you
+[1760s-1766s]: for your time if you have any questions
+[1762s-1766s]: uh I would be happy to answer

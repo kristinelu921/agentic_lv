@@ -1,0 +1,16 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+I don’t see any actual caption data included—just an empty set: `[]`. To create a global summary (characters, setting, plot, vibe, etc.), I need the frame-by-frame captions or at least a substantial excerpt.
+
+Please either:
+- Paste the caption data (or a large section of it) into your message, or  
+- Upload a file / provide a link if that’s supported in your interface, or  
+- If it’s very long, paste the beginning, middle, and end segments so I can infer the overall arc.
+
+Once I have the text of the captions, I’ll produce a concise global summary with the requested elements.
+
+================================================================================
+Generated at: 2025-12-05 13:50:12
+================================================================================

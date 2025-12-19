@@ -1,0 +1,95 @@
+=== SUBTITLE TRANSCRIPT ===
+
+[0s-4s]: the mole fraction of a gas consists of
+[2s-6s]: the moles of that specific gas divided
+[4s-9s]: by the total moles of the gas mixture
+[6s-11s]: this page is part of my gas law guide
+[9s-14s]: which teaches you how to use each gas
+[11s-17s]: law using step-by-step examples it could
+[14s-20s]: also help you avoid common mistakes and
+[17s-22s]: cut your study time in half to get this
+[20s-24s]: guide you'll find the link in the
+[22s-26s]: description box now we'll apply this
+[24s-28s]: formula and two different examples one
+[26s-30s]: finding the mole fractions when given
+[28s-32s]: the mass and the second fighting the
+[30s-35s]: mole fraction when given the partial
+[32s-38s]: pressure and total pressure example 1 a
+[35s-39s]: solution is prepared by mixing a hundred
+[38s-42s]: grams of water and a hundred grams of
+[39s-45s]: ethanol determine the mole fractions of
+[42s-47s]: each substance we can use our mole
+[45s-49s]: fraction formula for either a gas
+[47s-51s]: mixture or in this case a solution since
+[49s-53s]: we are finding the mole fractions of
+[51s-55s]: each substance we will alter the mole
+[53s-57s]: fraction formula for each specific
+[55s-59s]: substance of water and ethanol
+[57s-62s]: we'll start by converting the grams of
+[59s-63s]: each substance to moles to do this we
+[62s-66s]: will find the molar mass of each
+[63s-68s]: substance for water we have two
+[66s-71s]: hydrogen's multiply that by the mass of
+[68s-73s]: hydrogen and we get 2 point 0 2 and
+[71s-76s]: there's only one oxygen so our mass is
+[73s-79s]: 16 add all of these up to get the molar
+[76s-81s]: mass of water align the grams so they
+[79s-83s]: can cancel and place one mole of water
+[81s-85s]: on top and we just found our moles of
+[83s-88s]: water now let's find the molar mass of
+[85s-91s]: ethanol there's two carbons multiply 2
+[88s-94s]: by the mass of carbon and we get 24
+[91s-96s]: point zero 2 now for the hydrogen's we
+[94s-99s]: have 6 multiply that by the mass of
+[96s-101s]: hydrogen and we get six point zero six
+[99s-104s]: and there's only one oxygen so our mass
+[101s-107s]: is 16 add all these up to get the molar
+[104s-109s]: mass of ethanol which is 46 point zero
+[107s-111s]: eight grams per mole will place the
+[109s-114s]: grams of ethanol we just found on the
+[111s-116s]: bottom since we want the grams and grams
+[114s-119s]: to cancel and one mole of ethanol is
+[116s-121s]: left on top and these are our moles of
+[119s-124s]: ethanol so far we found the moles of
+[121s-126s]: each substance now we need the total
+[124s-128s]: moles of the solution to find the total
+[126s-131s]: moles of the solution we will add up all
+[128s-132s]: the moles of the substances in the
+[131s-133s]: solution
+[132s-136s]: adding the
+[133s-139s]: of water and moles of ethanol will give
+[136s-141s]: us this will place our total moles of
+[139s-144s]: the solution in our formula divide each
+[141s-147s]: and we just found each mole fraction
+[144s-150s]: note mole fractions do not have any
+[147s-154s]: units since the moles cancel out example
+[150s-156s]: two the partial pressure of f2 is 300
+[154s-158s]: tor in a mixture of gases where the
+[156s-161s]: total pressure is one atmosphere what is
+[158s-163s]: the mole fraction of f2 we will use a
+[161s-165s]: different formula this time since we are
+[163s-167s]: given our partial pressure and total
+[165s-169s]: pressure before plugging everything into
+[167s-172s]: the formula always make sure to check
+[169s-174s]: your units both pressures are in
+[172s-177s]: different units we need them to be the
+[174s-179s]: same so you can either have both
+[177s-182s]: pressures be in atmospheres or in torque
+[179s-186s]: I'll choose Torr remember that one
+[182s-189s]: atmosphere is equal to 760 Torr so our
+[186s-191s]: total pressure can be re-written as 760
+[189s-193s]: Torr now that all the units are the same
+[191s-195s]: we will plug everything into our formula
+[193s-198s]: and solve for the mole fraction divide
+[195s-201s]: both sides by 760 Torr and our mole
+[198s-204s]: fraction is this but we need to round up
+[201s-206s]: to three sig figs since our lowest given
+[204s-208s]: sig fig value was three and this is the
+[206s-210s]: correct mole fraction click here for
+[208s-213s]: more help with partial pressures click
+[210s-214s]: here for a complete guide on everything
+[213s-216s]: gas law related and check the
+[214s-218s]: description box for my recommended
+[216s-221s]: resources on online tutoring and
+[218s-225s]: homework help and remember stay
+[221s-225s]: determined you can do this

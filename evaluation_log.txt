@@ -1,0 +1,2900 @@
+Together API key loaded (length: 64)
+Loading questions from /resource/scripts/videos...
+Loaded 300 questions with ground truth
+
+================================================================================
+STARTING EVALUATION
+Questions: 300
+LLM: deepseek-ai/DeepSeek-V3.1
+VLM: meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8
+Critic: False
+Output: /resource/evaluation_results_300q
+================================================================================
+
+
+[1/300] Processing 00000000/55...
+
+================================================================================
+[00000000/55] Processing question...
+Question: What year appears in the opening caption of the video?
+(A) 1636
+(B) 1366
+(C) 1363
+(D) 1633
+Ground Truth: D
+================================================================================
+already completed question 55
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/55_trace.json
+Total time: 0.00s
+
+[2/300] Processing 00000000/56...
+
+================================================================================
+[00000000/56] Processing question...
+Question: How is the weather like in the opening?
+(A) Cloudy
+(B) Snowy
+(C) Sunny
+(D) Rainy
+Ground Truth: B
+================================================================================
+already completed question 56
+OS Answer: B (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/56_trace.json
+Total time: 0.00s
+
+[3/300] Processing 00000000/61...
+
+================================================================================
+[00000000/61] Processing question...
+Question: After the man with the gun threatens the cook, what does the protagonist do?
+(A) The protagonist pushes the table aside and stands up, confronting the man. After a series of quarrels, she kills the man and leaves the restaurant. The chef follows her
+(B) The protagonist pushes the table aside and stands up, confronting the man. After a series of quarrels, she injuries  the man and leaves the restaurant. The chef follows her
+(C) The protagonist pushes the table aside and stands up, taking out her gun and pointing at the man. After a series of quarrels, she kills the man and leaves the restaurant. The chef follows her
+(D) The protagonist pushes the table aside and stands up, taking out her gun and pointing at the man. After a series of quarrels, she kills the man and leaves the restaurant
+Ground Truth: A
+================================================================================
+already completed question 61
+OS Answer: C (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/61_trace.json
+Total time: 0.00s
+
+[4/300] Processing 00000000/62...
+
+================================================================================
+[00000000/62] Processing question...
+Question: What does the protagonist do when the man with the gun keeps approaching her?
+(A) The protagonist cuts off the hand of the man with the gun with her sword
+(B) The protagonist cuts off two fingers of the man with the gun with her sword
+(C) The protagonist impales the man with the gun with her word
+(D) The protagonist breaks the windows with her sword and flees
+Ground Truth: B
+================================================================================
+already completed question 62
+OS Answer: B (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/62_trace.json
+Total time: 0.00s
+
+[5/300] Processing 00000000/63...
+
+================================================================================
+[00000000/63] Processing question...
+Question: How many sticks does the protagonist put in the incense burner?
+(A) 3
+(B) 2
+(C) 5
+(D) 1
+Ground Truth: D
+================================================================================
+already completed question 63
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/63_trace.json
+Total time: 0.00s
+
+[6/300] Processing 00000000/65...
+
+================================================================================
+[00000000/65] Processing question...
+Question: Why are the mother and child, who line in front of the protagonist, unable to enter the city?
+(A) They do not bribe the guard
+(B) They are foreigners
+(C) They bring illegal weapons
+(D) They do not have a pass
+Ground Truth: A
+================================================================================
+already completed question 65
+OS Answer: B (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/65_trace.json
+Total time: 0.00s
+
+[7/300] Processing 00000000/67...
+
+================================================================================
+[00000000/67] Processing question...
+Question: How many people are carrying the sedan chair for the woman?
+(A) 4
+(B) 8
+(C) 6
+(D) 2
+Ground Truth: C
+================================================================================
+already completed question 67
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/67_trace.json
+Total time: 0.00s
+
+[8/300] Processing 00000000/68...
+
+================================================================================
+[00000000/68] Processing question...
+Question: What happens when the woman wearing a red kimono kneels?
+(A) A child rides on her back
+(B) A man kneels beside her
+(C) A man takes out his sword
+(D) A child hits her head with noodles
+Ground Truth: D
+================================================================================
+already completed question 68
+OS Answer: B (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/68_trace.json
+Total time: 0.00s
+
+[9/300] Processing 00000000/71...
+
+================================================================================
+[00000000/71] Processing question...
+Question: How many times does the protagonist knock on the green door?
+(A) 1
+(B) 5
+(C) 2
+(D) 4
+Ground Truth: D
+================================================================================
+already completed question 71
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/71_trace.json
+Total time: 0.00s
+
+[10/300] Processing 00000000/72...
+
+================================================================================
+[00000000/72] Processing question...
+Question: What does the protagonist see through the window after she is taken to the utility room?
+(A) A group of monks sitting cross-legged in the snow
+(B) A group of citizens chatting together
+(C) A group of warriors practicing swords
+(D) A group of samurais eating
+Ground Truth: C
+================================================================================
+already completed question 72
+OS Answer: C (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/72_trace.json
+Total time: 0.00s
+
+Checkpoint saved: /resource/evaluation_results_300q/results_checkpoint_10.json
+
+[11/300] Processing 00000000/73...
+
+================================================================================
+[00000000/73] Processing question...
+Question: Why does the protagonist tie iron to her limbs?
+(A) Because she wants to strength her body
+(B) Because irons are decorations
+(C) Because she has superpower and iron surpress it
+(D) Because tying iron is a culture tradition
+Ground Truth: A
+================================================================================
+already completed question 73
+OS Answer: C (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/73_trace.json
+Total time: 0.00s
+
+[12/300] Processing 00000000/75...
+
+================================================================================
+[00000000/75] Processing question...
+Question: What does the protagonist wipe her face with when she is knocked to the ground during a solo fight?
+(A) With snow on the ground
+(B) With her sleeves
+(C) With her hands
+(D) With a handkerchief in her pocket
+Ground Truth: A
+================================================================================
+already completed question 75
+OS Answer: B (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/75_trace.json
+Total time: 0.00s
+
+[13/300] Processing 00000000/78...
+
+================================================================================
+[00000000/78] Processing question...
+Question: Why does the protagonist aim her sword at the cook?
+(A) Because he is a spy
+(B) Because he wants to steal the sword
+(C) Because he wants to challenge the protagonist
+(D) Because he finds out that the protagonist is a woman
+Ground Truth: D
+================================================================================
+already completed question 78
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/78_trace.json
+Total time: 0.00s
+
+[14/300] Processing 00000000/79...
+
+================================================================================
+[00000000/79] Processing question...
+Question: What is the protagonist primary objection at the spring?
+(A) Sleep
+(B) Drink some water
+(C) Wash clothes
+(D) Take a bath
+Ground Truth: D
+================================================================================
+already completed question 79
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/79_trace.json
+Total time: 0.00s
+
+[15/300] Processing 00000000/80...
+
+================================================================================
+[00000000/80] Processing question...
+Question: What else does the protagonist do in the shower besides taking a shower?
+(A) Eat some food
+(B) Stitches her wound
+(C) Drink spring water
+(D) Relax
+Ground Truth: B
+================================================================================
+already completed question 80
+OS Answer: B (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/80_trace.json
+Total time: 0.00s
+
+[16/300] Processing 00000000/82...
+
+================================================================================
+[00000000/82] Processing question...
+Question: When the protagonist moves the table at the restaurant, what happens to the things on the table?
+(A) One of the chopsticks on the bowl falls to the table
+(B) One of the chopsticks on the bowl falls to the floor
+(C) The seasoning bottle falls
+(D) The bowl falls to the floor
+Ground Truth: A
+================================================================================
+already completed question 82
+OS Answer: B (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/82_trace.json
+Total time: 0.00s
+
+[17/300] Processing 00000000/83...
+
+================================================================================
+[00000000/83] Processing question...
+Question: What part of the cook is different from other people?
+(A) Leg
+(B) Foot
+(C) Eye
+(D) Hand
+Ground Truth: D
+================================================================================
+already completed question 83
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/83_trace.json
+Total time: 0.00s
+
+[18/300] Processing 00000000/84...
+
+================================================================================
+[00000000/84] Processing question...
+Question: What does the protagonist cut off from the man who she fights in the snow in the end?
+(A) Leg
+(B) Cloth
+(C) Eye
+(D) Hair
+Ground Truth: D
+================================================================================
+already completed question 84
+OS Answer: NONE OF THE ABOVE (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/84_trace.json
+Total time: 0.00s
+
+[19/300] Processing 00000001/113...
+
+================================================================================
+[00000001/113] Processing question...
+Question: What color is the scene at the begining?
+(A) White
+(B) Blue
+(C) Brown
+(D) Grey
+Ground Truth: D
+================================================================================
+already completed question 113
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/113_trace.json
+Total time: 0.00s
+
+[20/300] Processing 00000001/115...
+
+================================================================================
+[00000001/115] Processing question...
+Question: What happens from 01:58-02:46?
+(A) A woman runs, stumbles against a man, and knocks over all his stuff
+(B) A woman runs, stumbles against a man, and he cries
+(C) A man runs, stumbles against a woman, and she cries
+(D) A man runs, stumbles against a woman, and knocks over all her stuff
+Ground Truth: D
+================================================================================
+already completed question 115
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/115_trace.json
+Total time: 0.00s
+
+Checkpoint saved: /resource/evaluation_results_300q/results_checkpoint_20.json
+
+[21/300] Processing 00000001/117...
+
+================================================================================
+[00000001/117] Processing question...
+Question: What does the woman in red do after she collides with the man?
+(A) She picks up things on the ground on her own and throws them away
+(B) She picks up things on the ground with the man
+(C) She picks up things on the ground on her own
+(D) She picks up things on the ground with a passerby
+Ground Truth: C
+================================================================================
+already completed question 117
+OS Answer: B (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/117_trace.json
+Total time: 0.00s
+
+[22/300] Processing 00000001/120...
+
+================================================================================
+[00000001/120] Processing question...
+Question: What does the man do after the second collision?
+(A) He looks for his book
+(B) He looks for his phone
+(C) He looks for the woman
+(D) He looks for the post
+Ground Truth: A
+================================================================================
+already completed question 120
+OS Answer: C (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/120_trace.json
+Total time: 0.00s
+
+[23/300] Processing 00000001/121...
+
+================================================================================
+[00000001/121] Processing question...
+Question: Why does the man follow the woman in red after they meet for the third time?
+(A) He falls in love with the woman
+(B) He is a spy
+(C) The woman has his phone
+(D) The woman has his book
+Ground Truth: D
+================================================================================
+already completed question 121
+OS Answer: B (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/121_trace.json
+Total time: 0.00s
+
+[24/300] Processing 00000001/123...
+
+================================================================================
+[00000001/123] Processing question...
+Question: What best summarizes the first half of the events when the woman and the man meet for the third time?
+(A) They walk for a while and then sit down at the patio of a coffee shop. She eats, drinks, and smokes while the man stares at her. She goes to a beach
+(B) They walk for a while and then sit down at the patio of a coffee shop. She eats, drinks, and smokes while the man reads a book. He then leaves
+(C) They walk for a while and then sit down at the patio of a coffee shop. She eats, drinks, and smokes while the man stares at her. She then sits near a rive
+(D) They walk for a while and then sit down at the patio of a coffee shop. She eats, drinks, and smokes while the man stares at her. He then leaves
+Ground Truth: C
+================================================================================
+already completed question 123
+OS Answer: C (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/123_trace.json
+Total time: 0.00s
+
+[25/300] Processing 00000001/125...
+
+================================================================================
+[00000001/125] Processing question...
+Question: What color is the first plane?
+(A) Yellow
+(B) Red
+(C) White
+(D) Blue
+Ground Truth: A
+================================================================================
+already completed question 125
+OS Answer: C (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/125_trace.json
+Total time: 0.00s
+
+[26/300] Processing 00000001/126...
+
+================================================================================
+[00000001/126] Processing question...
+Question: What appears on the screen after the fictional character from the man's book appears in the air for the first time, traveling between buildings?
+(A) The book
+(B) A butterfly
+(C) A rainbow
+(D) A plane
+Ground Truth: C
+================================================================================
+already completed question 126
+OS Answer: B (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/126_trace.json
+Total time: 0.00s
+
+[27/300] Processing 00000001/127...
+
+================================================================================
+[00000001/127] Processing question...
+Question: What does the man do after he sees the woman for the third time?
+(A) He runs a marathon
+(B) He sleeps in his bed
+(C) He draws the woman in the book
+(D) He looks for the woman
+Ground Truth: C
+================================================================================
+already completed question 127
+OS Answer: C (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/127_trace.json
+Total time: 0.00s
+
+[28/300] Processing 00000001/128...
+
+================================================================================
+[00000001/128] Processing question...
+Question: What does the woman do before throwing the Coca-Cola can into the air?
+(A) She dances with people
+(B) She throws her shoe away
+(C) She walks barefoot
+(D) She fights with a police
+Ground Truth: A
+================================================================================
+already completed question 128
+OS Answer: None of the above (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/128_trace.json
+Total time: 0.00s
+
+[29/300] Processing 00000001/130...
+
+================================================================================
+[00000001/130] Processing question...
+Question: What does the woman do after she sees a rolling stone on the ground
+(A) She runs away
+(B) She goes to meet the man
+(C) She throws her shoe away
+(D) She dances with people
+Ground Truth: C
+================================================================================
+already completed question 130
+OS Answer: C (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/130_trace.json
+Total time: 0.00s
+
+[30/300] Processing 00000001/132...
+
+================================================================================
+[00000001/132] Processing question...
+Question: Where do the man and the woman sit at where the woman is eating a pear?
+(A) A river
+(B) A fountain
+(C) A street corner
+(D) A park bench
+Ground Truth: B
+================================================================================
+already completed question 132
+OS Answer: C (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/132_trace.json
+Total time: 0.00s
+
+Checkpoint saved: /resource/evaluation_results_300q/results_checkpoint_30.json
+
+[31/300] Processing 00000001/133...
+
+================================================================================
+[00000001/133] Processing question...
+Question: What happens from 35:52-36:41?
+(A) The woman goes to meet the man barefoot, but she is stopped by other people
+(B) The woman goes to meet the man, but she is stopped by other people
+(C) The woman goes to meet the man barefoot, but she is stopped by a car
+(D) The woman goes to meet the man, but she is stopped by some dancers
+Ground Truth: B
+================================================================================
+already completed question 133
+OS Answer: D (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/133_trace.json
+Total time: 0.00s
+
+[32/300] Processing 00000001/134...
+
+================================================================================
+[00000001/134] Processing question...
+Question: How is the weather before the season transitions to winter?
+(A) Rainy
+(B) Windy
+(C) Snowy
+(D) Sunny
+Ground Truth: A
+================================================================================
+already completed question 134
+OS Answer: A (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/134_trace.json
+Total time: 0.00s
+
+[33/300] Processing 00000001/135...
+
+================================================================================
+[00000001/135] Processing question...
+Question: What happens from 37:30-38:05?
+(A) The man visits the places that he and the woman have been to before
+(B) The man visits the new places
+(C) The man visits the places that he and the woman have been to before, would like to go to, and new places
+(D) The man visits the places that he and the woman would like to go to
+Ground Truth: A
+================================================================================
+already completed question 135
+OS Answer: A (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/135_trace.json
+Total time: 0.00s
+
+[34/300] Processing 00000001/136...
+
+================================================================================
+[00000001/136] Processing question...
+Question: When does the man meet the woman for the last time?
+(A) Autumn
+(B) Winter
+(C) Spring
+(D) Summer
+Ground Truth: C
+================================================================================
+already completed question 136
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/136_trace.json
+Total time: 0.00s
+
+[35/300] Processing 00000001/137...
+
+================================================================================
+[00000001/137] Processing question...
+Question: What happens to the woman in the man's imagery when she is not around?
+(A) She becomes an angel
+(B) She turns into an elvis
+(C) She turns into a flower fairy
+(D) She grows six more hands
+Ground Truth: C
+================================================================================
+already completed question 137
+OS Answer: D (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000001/137_trace.json
+Total time: 0.00s
+
+[36/300] Processing 00000003/250...
+
+================================================================================
+[00000003/250] Processing question...
+Question: What is the first word in the video?
+(A) ENT
+(B) NET
+(C) TNE
+(D) ETN
+Ground Truth: B
+================================================================================
+already completed question 250
+OS Answer: B (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/250_trace.json
+Total time: 0.00s
+
+[37/300] Processing 00000003/251...
+
+================================================================================
+[00000003/251] Processing question...
+Question: How many birds are there flying at the beginning of the video?
+(A) 6
+(B) 4
+(C) 5
+(D) 8
+Ground Truth: C
+================================================================================
+already completed question 251
+OS Answer: C (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/251_trace.json
+Total time: 0.00s
+
+[38/300] Processing 00000003/252...
+
+================================================================================
+[00000003/252] Processing question...
+Question: How many doors have colored lights at 00:29?
+(A) 2
+(B) 1
+(C) 3
+(D) 0
+Ground Truth: C
+================================================================================
+already completed question 252
+OS Answer: D (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/252_trace.json
+Total time: 0.00s
+
+[39/300] Processing 00000003/253...
+
+================================================================================
+[00000003/253] Processing question...
+Question: What is the character doing between 01:05-01:09?
+(A) Tie the gift box
+(B) Destroy the gift box
+(C) Colour the gift box
+(D) Stuff a gift box with something
+Ground Truth: A
+================================================================================
+already completed question 253
+OS Answer: A (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/253_trace.json
+Total time: 0.00s
+
+[40/300] Processing 00000003/254...
+
+================================================================================
+[00000003/254] Processing question...
+Question: What color are the clothes on the two men playing the trumpet?
+(A) Blue
+(B) Yellow
+(C) Lilac
+(D) Rose
+Ground Truth: C
+================================================================================
+already completed question 254
+OS Answer: C (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/254_trace.json
+Total time: 0.00s
+
+Checkpoint saved: /resource/evaluation_results_300q/results_checkpoint_40.json
+
+[41/300] Processing 00000003/255...
+
+================================================================================
+[00000003/255] Processing question...
+Question: Does the Queen go first or does the king go first?
+(A) Their children
+(B) King
+(C) Queen
+(D) They walk side by side
+Ground Truth: C
+================================================================================
+already completed question 255
+OS Answer: C (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/255_trace.json
+Total time: 0.00s
+
+[42/300] Processing 00000003/257...
+
+================================================================================
+[00000003/257] Processing question...
+Question: After the king talk to the green Dragon, who embraces the king?
+(A) Prince
+(B) Green dragon
+(C) Queen
+(D) Princess
+Ground Truth: A
+================================================================================
+already completed question 257
+OS Answer: C (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/257_trace.json
+Total time: 0.00s
+
+[43/300] Processing 00000003/258...
+
+================================================================================
+[00000003/258] Processing question...
+Question: What are the patterns on the shawls of Kings and queens?
+(A) Heart pattern
+(B) Circle pattern
+(C) Star pattern
+(D) Fruit pattern
+Ground Truth: A
+================================================================================
+already completed question 258
+OS Answer: A (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/258_trace.json
+Total time: 0.00s
+
+[44/300] Processing 00000003/259...
+
+================================================================================
+[00000003/259] Processing question...
+Question: What color are the teeth in the middle of the green dragon?
+(A) Yellow
+(B) Aqua
+(C) Brown
+(D) Faint yellow
+Ground Truth: D
+================================================================================
+already completed question 259
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/259_trace.json
+Total time: 0.00s
+
+[45/300] Processing 00000003/264...
+
+================================================================================
+[00000003/264] Processing question...
+Question: What happens when the villain's mirror breaks?
+(A) The mirror fragments automatically fuse on the ground into a whole mirror again
+(B) The mirror fragments cut the villain's hand
+(C) The mirror fragments are thrown away by the villains
+(D) The mirror fragments fly into the sky
+Ground Truth: D
+================================================================================
+already completed question 264
+OS Answer: None of the options are correct - the fragments simply fall to the ground and remain there (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/264_trace.json
+Total time: 0.00s
+
+[46/300] Processing 00000003/266...
+
+================================================================================
+[00000003/266] Processing question...
+Question: Who save the green dragon from the net?
+(A) Villain
+(B) Prince
+(C) Pink dragon
+(D) Princess
+Ground Truth: B
+================================================================================
+already completed question 266
+OS Answer: NONE OF THE ABOVE (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/266_trace.json
+Total time: 0.00s
+
+[47/300] Processing 00000003/267...
+
+================================================================================
+[00000003/267] Processing question...
+Question: Who grasps the villain in the net?
+(A) Green dragon and light blue dragon
+(B) Yellow dragon and light blue dragon
+(C) The prince and the pink dragon
+(D) Yellow dragon and pink dragon
+Ground Truth: B
+================================================================================
+already completed question 267
+OS Answer: D (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/267_trace.json
+Total time: 0.00s
+
+[48/300] Processing 00000003/268...
+
+================================================================================
+[00000003/268] Processing question...
+Question: How does the villain follow the prince, princess and dragon?
+(A) Run after
+(B) Pilot a plane
+(C) Drive a car
+(D) Ride a bike
+Ground Truth: C
+================================================================================
+already completed question 268
+OS Answer: B (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/268_trace.json
+Total time: 0.00s
+
+[49/300] Processing 00000003/273...
+
+================================================================================
+[00000003/273] Processing question...
+Question: What instruments do the prince and princess play respectively during the performance?
+(A) Both the prince and the princess are playing the guitar
+(B) The prince is playing the guitar and the princess is playing the drum set
+(C) The prince is playing the guitar and the princess is playing the piano
+(D) The prince plays the drum set and the princess plays the guitar
+Ground Truth: D
+================================================================================
+already completed question 273
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/273_trace.json
+Total time: 0.00s
+
+[50/300] Processing 00000003/274...
+
+================================================================================
+[00000003/274] Processing question...
+Question: When the prince and princess play, the green dragon is singing in the sky while dropping what?
+(A) Tree leaf
+(B) Star
+(C) Snowflake
+(D) Flower
+Ground Truth: D
+================================================================================
+already completed question 274
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/274_trace.json
+Total time: 0.00s
+
+Checkpoint saved: /resource/evaluation_results_300q/results_checkpoint_50.json
+
+[51/300] Processing 00000003/277...
+
+================================================================================
+[00000003/277] Processing question...
+Question: Why is the king so happy after using the telescope?
+(A) Because the king is curious about binoculars
+(B) Because he sees his children greeting him
+(C) Because he sees the first prize
+(D) The villain makes a fool of himself because his sleigh caught fire
+Ground Truth: D
+================================================================================
+already completed question 277
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/277_trace.json
+Total time: 0.00s
+
+[52/300] Processing 00000003/278...
+
+================================================================================
+[00000003/278] Processing question...
+Question: What festival are they celebrating?
+(A) Mid-Autumn Festival
+(B) Christmas Day
+(C) All Saints' Day
+(D) Valentine's day
+Ground Truth: B
+================================================================================
+already completed question 278
+OS Answer: B (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/278_trace.json
+Total time: 0.00s
+
+[53/300] Processing 00000003/279...
+
+================================================================================
+[00000003/279] Processing question...
+Question: What is on the green dragon at 27:08?
+(A) Black scarf
+(B) Red scarf
+(C) Green scarf
+(D) Yellow scarf
+Ground Truth: D
+================================================================================
+already completed question 279
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000003/279_trace.json
+Total time: 0.00s
+
+[54/300] Processing 00000004/398...
+
+================================================================================
+[00000004/398] Processing question...
+Question: Who gets the lollipop last?
+(A) Frankenstein
+(B) Zombie
+(C) Vampire
+(D) Dokkaebi
+Ground Truth: B
+================================================================================
+already completed question 398
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/398_trace.json
+Total time: 0.00s
+
+[55/300] Processing 00000004/399...
+
+================================================================================
+[00000004/399] Processing question...
+Question: Why doesn't the vampire want the lollipop?
+(A) Because he thinks it is child who eat lollipop
+(B) Because he can't eat lollipop
+(C) Because he doesn't like lollipop
+(D) Because he thinks the lollipop is dirty
+Ground Truth: D
+================================================================================
+already completed question 399
+OS Answer: C (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/399_trace.json
+Total time: 0.00s
+
+[56/300] Processing 00000004/401...
+
+================================================================================
+[00000004/401] Processing question...
+Question: When is the school let out in the afternoon?
+(A) 2:00 pm
+(B) 3:30 pm
+(C) 2:30 pm
+(D) 3:00 pm
+Ground Truth: A
+================================================================================
+already completed question 401
+OS Answer: D (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/401_trace.json
+Total time: 0.00s
+
+[57/300] Processing 00000004/402...
+
+================================================================================
+[00000004/402] Processing question...
+Question: What does the vampire do when the girl first finds him?
+(A) Hide in the cabinet
+(B) Return the phone
+(C) Drink tomato juice
+(D) Clean the desk
+Ground Truth: D
+================================================================================
+already completed question 402
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/402_trace.json
+Total time: 0.00s
+
+[58/300] Processing 00000004/403...
+
+================================================================================
+[00000004/403] Processing question...
+Question: What happens in the vampire's dream after he faints in front of the girl?
+(A) The girl ties him to a tree and washes him
+(B) The girl ties him to a cross and burns him
+(C) The girl ties him to a cross and washes him
+(D) The girl ties him to a tree and burns him
+Ground Truth: D
+================================================================================
+already completed question 403
+OS Answer: B (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/403_trace.json
+Total time: 0.00s
+
+[59/300] Processing 00000004/407...
+
+================================================================================
+[00000004/407] Processing question...
+Question: Why the girl faints after the Frankenstein enters the room in the night she hides in the cabinet?
+(A) She is scared by a ghost hunter
+(B) She is scared by a zombie's head
+(C) She is scared by a vampire
+(D) She is scared by the Frankenstein
+Ground Truth: B
+================================================================================
+already completed question 407
+OS Answer: D (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/407_trace.json
+Total time: 0.00s
+
+[60/300] Processing 00000004/410...
+
+================================================================================
+[00000004/410] Processing question...
+Question: Why does vampire bang his head on a table?
+(A) He have no money to compensate
+(B) The girl is noisy and doesn't study hard
+(C) He is hungry
+(D) He is nervous
+Ground Truth: B
+================================================================================
+already completed question 410
+OS Answer: D (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/410_trace.json
+Total time: 0.00s
+
+Checkpoint saved: /resource/evaluation_results_300q/results_checkpoint_60.json
+
+[61/300] Processing 00000004/412...
+
+================================================================================
+[00000004/412] Processing question...
+Question: Where does the girl take the vampire after the exam?
+(A) A playground
+(B) Her home
+(C) The principal room
+(D) A park
+Ground Truth: D
+================================================================================
+already completed question 412
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/412_trace.json
+Total time: 0.00s
+
+[62/300] Processing 00000004/414...
+
+================================================================================
+[00000004/414] Processing question...
+Question: What happens to the girl and the vampire?
+(A) The vampire breaks the girl's game console but has no money to compensate, so he can only help the girl study. In the end, they become good friends
+(B) The vampire breaks the girl's game console but has no money to compensate, so he can only work in labor to earn money with the girl. In the end, they become good friends
+(C) The vampire breaks the girl's cell phone but has no money to compensate, so he can only work in labor to earn money with the girl. In the end, they become good friends
+(D) The vampire breaks the girl's cell phone but has no money to compensate, so he can only help the girl study. In the end, they become good friends
+Ground Truth: D
+================================================================================
+already completed question 414
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/414_trace.json
+Total time: 0.00s
+
+[63/300] Processing 00000004/416...
+
+================================================================================
+[00000004/416] Processing question...
+Question: What does dokkaebi do after dancing alone?
+(A) Vomit
+(B) Play music
+(C) Sing
+(D) Eat lollipop
+Ground Truth: A
+================================================================================
+already completed question 416
+OS Answer: A (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/416_trace.json
+Total time: 0.00s
+
+[64/300] Processing 00000004/417...
+
+================================================================================
+[00000004/417] Processing question...
+Question: How many monsters does the ghost hunter capture first?
+(A) 3
+(B) 6
+(C) 5
+(D) 4
+Ground Truth: D
+================================================================================
+already completed question 417
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/417_trace.json
+Total time: 0.00s
+
+[65/300] Processing 00000004/419...
+
+================================================================================
+[00000004/419] Processing question...
+Question: Who stop the ghost hunter at last?
+(A) Skeleton
+(B) The human girl
+(C) Principal
+(D) Vampire
+Ground Truth: D
+================================================================================
+already completed question 419
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000004/419_trace.json
+Total time: 0.00s
+
+[66/300] Processing 00000004/421...
+
+=================================================================
+[00000000/63] Processing question...
+Question: How many sticks does the protagonist put in the incense burner?
+(A) 3
+(B) 2
+(C) 5
+(D) 1
+Ground Truth: D
+================================================================================
+already completed question 63
+OS Answer: A (Correct: False)
+========== Requesting Critical VLM Assessment ==========
+Critic initial response: {
+    "tool": "VLM_QUERY",
+    "frames": ["frames/...
+Parsed response 63
+VLM Prompt: Video context: None
+
+Please verify: How many incen...
+Frames to verify: ['.//resource/scripts/videos/00000000/
+Question: How many round glasses are there in the round frame above the house?
+(A) 7
+(B) 5
+(C) 6
+(D) 8
+Ground Truth: A
+================================================================================
+====================Querying model with prompt: 0, 503 ====================
+Prompt length: 9242 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  stained glass window
+search for stained glass window embedded.
+====================Querying model with prompt: 1, 503 ====================
+Prompt length: 22636 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_0085.jpg', 'frames/frame_0086.jpg', 'frames/frame_0087.jpg', 'frames/frame_0088.jpg', 'frames/frame_0089.jpg', 'frames/frame_0090.jpg'], 'prompt': 'Look at the stained glass window. Is there a round frame? Does it contain any round glasses (spectacles/eyeglasses)? If so, count how many distinct pairs of round glasses are visible in the round frame. Describe the round glasses and their positions.'}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Look at the stained glass window. Is there a round frame? Does it contain any round glasses (spectacles/eyeglasses)? If so, count how many distinct pairs of round glasses are visible in the round frame. Describe the round glasses and their positions.
+========== Querying VLM ==========for image_paths ['/resource/scripts/videos/00000005/frames/frame_0085.jpg']...
+CONDENSED RESPONSE:  **Scene Summary (Frames 85‑90)**  
+
+The camera pan...
+====================Querying model with prompt: 2, 503 ====================
+Prompt length: 27566 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  round frame above house with glasses spectacles
+search for round frame above house with glasses spectacles embedded.
+====================Querying model with prompt: 3, 503 ====================
+Prompt length: 37310 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  house with round frame above containing glasses spectacles
+search for house with round frame above containing glasses spectacles embedded.
+====================Querying model with prompt: 4, 503 ====================
+Prompt length: 46871 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  round glasses spectacles in circular stained glass window
+search for round glasses spectacles in circular stained glass window embedded.
+====================Querying model with prompt: 5, 503 ====================
+Prompt length: 56543 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  round frame above house with spectacles eyeglasses
+search for round frame above house with spectacles eyeglasses embedded.
+====================Querying model with prompt: 6, 503 ====================
+Prompt length: 66343 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  house with circular window containing spectacles eyeglasses
+search for house with circular window containing spectacles eyeglasses embedded.
+====================Querying model with prompt: 7, 503 ====================
+Prompt length: 76213 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  round frame circular window with spectacles eyeglasses above house building
+search for round frame circular window with spectacles eyeglasses above house building embedded.
+====================Querying model with prompt: 8, 503 ====================
+Prompt length: 85995 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_0030.jpg', 'frames/frame_0031.jpg', 'frames/frame_0032.jpg', 'frames/frame_0033.jpg', 'frames/frame_0034.jpg', 'frames/frame_0035.jpg', 'frames/frame_0040.jpg', 'frames/frame_0041.jpg', 'frames/frame_0042.jpg', 'frames/frame_0043.jpg', 'frames/frame_0044.jpg', 'frames/frame_0045.jpg'], 'prompt': 'Look at the circular window on the building. Does it contain any round glasses (spectacles/eyeglasses)? If so, count how many distinct pairs of round glasses are visible in the circular window. Describe the circular window and its location on the building.'}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Look at the circular window on the building. Does it contain any round glasses (spectacles/eyeglasses)? If so, count how many distinct pairs of round glasses are visible in the circular window. Describe the circular window and its location on the building.
+========== Querying VLM ==========for image_paths ['/resource/scripts/videos/00000005/frames/frame_0030.jpg']...
+CONDENSED RESPONSE:  **Overall scene (frames 0030‑0045)**  
+- Night‑tim...
+====================Querying model with prompt: 9, 503 ====================
+Prompt length: 102738 characters
+reached here
+Successfully completed on attempt 1
+saved answer 503!
+saved answer 503!
+OS Answer: C (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000005/503_trace.json
+Total time: 58.35s
+
+[68/300] Processing 00000005/506...
+
+================================================================================
+[00000005/506] Processing question...
+Question: What are running around the street?
+(A) Rabbit
+(B) Spider
+(C) Cat
+(D) Mouse
+Ground Truth: D
+================================================================================
+====================Querying model with prompt: 0, 506 ====================
+Prompt length: 9208 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  rats running in the street
+search for rats running in the street embedded.
+====================Querying model with prompt: 1, 506 ====================
+Prompt length: 18899 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_0800.jpg', 'frames/frame_0801.jpg', 'frames/frame_0802.jpg', 'frames/frame_0803.jpg', 'frames/frame_0804.jpg', 'frames/frame_0805.jpg', 'frames/frame_0806.jpg', 'frames/frame_0807.jpg', 'frames/frame_0808.jpg', 'frames/frame_0809.jpg', 'frames/frame_0810.jpg', 'frames/frame_0811.jpg', 'frames/frame_0812.jpg', 'frames/frame_0813.jpg', 'frames/frame_0814.jpg', 'frames/frame_0815.jpg', 'frames/frame_0816.jpg', 'frames/frame_0817.jpg', 'frames/frame_0818.jpg', 'frames/frame_0819.jpg', 'frames/frame_0820.jpg', 'frames/frame_0821.jpg', 'frames/frame_0822.jpg', 'frames/frame_0823.jpg', 'frames/frame_0824.jpg', 'frames/frame_0825.jpg', 'frames/frame_0826.jpg', 'frames/frame_0827.jpg', 'frames/frame_0828.jpg', 'frames/frame_0829.jpg', 'frames/frame_0830.jpg'], 'prompt': "Are there any animals running around in the street? If so, what type of animals are they? Please describe what you see in detail, including the environment and the animals' appearance and behavior."}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Are there any animals running around in the street? If so, what type of animals are they? Please describe what you see in detail, including the environment and the animals' appearance and behavior.
+========== Querying VLM ==========for image_paths ['/resource/scripts/videos/00000005/frames/frame_0800.jpg']...
+CONDENSED RESPONSE:  **Condensed “rats in the street” scene – character...
+====================Querying model with prompt: 2, 506 ====================
+Prompt length: 47397 characters
+reached here
+Successfully completed on attempt 1
+saved answer 506!
+saved answer 506!
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000005/506_trace.json
+Total time: 38.62s
+
+[69/300] Processing 00000005/508...
+
+================================================================================
+[00000005/508] Processing question...
+Question: Why do the two women break down and cover their ears?
+(A) Because they can not finish the chores
+(B) Because the neighbor is renovating the house
+(C) Because there are dogs everywhere
+(D) Because there are rats everywhere
+Ground Truth: D
+================================================================================
+====================Querying model with prompt: 0, 508 ====================
+Prompt length: 9500 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  two women cover their ears
+search for two women cover their ears embedded.
+====================Querying model with prompt: 1, 508 ====================
+Prompt length: 20040 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  rats women covering ears scream
+search for rats women covering ears scream embedded.
+====================Querying model with prompt: 2, 508 ====================
+Prompt length: 29738 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  women screaming covering ears rats infestation
+search for women screaming covering ears rats infestation embedded.
+====================Querying model with prompt: 3, 508 ====================
+Prompt length: 38450 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_0790.jpg', 'frames/frame_0795.jpg', 'frames/frame_0800.jpg', 'frames/frame_0805.jpg', 'frames/frame_0810.jpg', 'frames/frame_0815.jpg', 'frames/frame_0820.jpg', 'frames/frame_0825.jpg', 'frames/frame_0830.jpg', 'frames/frame_0835.jpg', 'frames/frame_0840.jpg', 'frames/frame_0845.jpg', 'frames/frame_0850.jpg', 'frames/frame_0855.jpg', 'frames/frame_0860.jpg', 'frames/frame_0865.jpg', 'frames/frame_0870.jpg', 'frames/frame_0875.jpg', 'frames/frame_0880.jpg', 'frames/frame_0885.jpg', 'frames/frame_0890.jpg', 'frames/frame_0895.jpg', 'frames/frame_0900.jpg', 'frames/frame_0905.jpg', 'frames/frame_0910.jpg', 'frames/frame_0915.jpg', 'frames/frame_0920.jpg', 'frames/frame_0925.jpg', 'frames/frame_0930.jpg', 'frames/frame_0935.jpg'], 'prompt': 'Look for scenes with women reacting to rats. Specifically, are there any women showing distress, covering their ears, or breaking down emotionally? Describe any human reactions to the rat infestation you see in these frames.'}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Look for scenes with women reacting to rats. Specifically, are there any women showing distress, covering their ears, or breaking down emotionally? Describe any human reactions to the rat infestation you see in these frames.
+========== Querying VLM ==========for image_paths ['/resource/scripts/videos/00000005/frames/frame_0790.jpg']...
+CONDENSED RESPONSE:  **Condensed Scene‑by‑Scene Summary (frames 0790‑09...
+====================Querying model with prompt: 4, 508 ====================
+Prompt length: 69016 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  women covering ears screaming distress rats
+search for women covering ears screaming distress rats embedded.
+====================Querying model with prompt: 5, 508 ====================
+Prompt length: 77657 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  women crying covering ears scream distress
+search for women crying covering ears scream distress embedded.
+====================Querying model with prompt: 6, 508 ====================
+Prompt length: 87392 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_0190.jpg', 'frames/frame_0191.jpg', 'frames/frame_0192.jpg', 'frames/frame_0193.jpg', 'frames/frame_0194.jpg', 'frames/frame_0195.jpg', 'frames/frame_0196.jpg', 'frames/frame_0197.jpg', 'frames/frame_0198.jpg', 'frames/frame_0199.jpg', 'frames/frame_0200.jpg', 'frames/frame_0201.jpg', 'frames/frame_0202.jpg', 'frames/frame_0203.jpg', 'frames/frame_0204.jpg', 'frames/frame_0205.jpg', 'frames/frame_0206.jpg', 'frames/frame_0207.jpg', 'frames/frame_0208.jpg', 'frames/frame_0209.jpg', 'frames/frame_0210.jpg', 'frames/frame_0211.jpg', 'frames/frame_0212.jpg', 'frames/frame_0213.jpg', 'frames/frame_0214.jpg', 'frames/frame_0215.jpg', 'frames/frame_0216.jpg', 'frames/frame_0217.jpg', 'frames/frame_0218.jpg', 'frames/frame_0219.jpg', 'frames/frame_0220.jpg'], 'prompt': 'Look closely at these frames. Are there two women showing distress, covering their ears, or breaking down emotionally? If so, what is causing their reaction? Pay special attention to any visible causes like rats, loud noises, or other disturbances in their environment.'}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Look closely at these frames. Are there two women showing distress, covering their ears, or breaking down emotionally? If so, what is causing their reaction? Pay special attention to any visible causes like rats, loud noises, or other disturbances in their environment.
+========== Querying VLM ==========for image_paths ['/resource/scripts/videos/00000005/frames/frame_0190.jpg']...
+CONDENSED RESPONSE:  **Condensed scene summary (frames 0190‑0220)**  
+
+...
+====================Querying model with prompt: 7, 508 ====================
+Prompt length: 124057 characters
+reached here
+Successfully completed on attempt 1
+saved answer 508!
+saved answer 508!
+OS Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000005/508_trace.json
+Total time: 158.56s
+
+[70/300] Processing 00000005/509...
+
+================================================================================
+[00000005/509] Processing question...
+Question: How many mice run across the roof above the street?
+(A) 5
+(B) 2
+(C) 3
+(D) 1
+Ground Truth: B
+================================================================================
+====================Querying model with prompt: 0, 509 ====================
+Prompt length: 9208 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  mice running across roof above street
+search for mice running across roof above street embedded.
+====================Querying model with prompt: 1, 509 ====================
+Prompt length: 18871 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  roof above street mice running across
+search for roof above street mice running across embedded.
+====================Querying model with prompt: 2, 509 ====================
+Prompt length: 27562 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_0800.jpg', 'frames/frame_0810.jpg', 'frames/frame_0820.jpg', 'frames/frame_0830.jpg', 'frames/frame_0840.jpg', 'frames/frame_0850.jpg', 'frames/frame_0860.jpg', 'frames/frame_0870.jpg', 'frames/frame_0880.jpg', 'frames/frame_0890.jpg', 'frames/frame_0900.jpg', 'frames/frame_0910.jpg', 'frames/frame_0920.jpg', 'frames/frame_0930.jpg', 'frames/frame_0940.jpg', 'frames/frame_0950.jpg', 'frames/frame_0960.jpg', 'frames/frame_0970.jpg', 'frames/frame_0980.jpg', 'frames/frame_0990.jpg', 'frames/frame_1000.jpg'], 'prompt': 'Count how many mice are running across a roof above a street. Look carefully for any scenes showing mice/rats on rooftops with streets visible below. Provide the exact number of mice visible running on the roof.'}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Count how many mice are running across a roof above a street. Look carefully for any scenes showing mice/rats on rooftops with streets visible below. Provide the exact number of mice visible running on the roof.
+========== Querying VLM ==========for image_paths ['/resource/scripts/videos/00000005/frames/frame_0800.jpg']...
+Failed to process /resource/scripts/videos/00000005/frames/frame_0830.jpg: Error code: 503 - The server is overloaded or not ready yet.
+Failed to process /resource/scripts/videos/00000005/frames/frame_0860.jpg: Error code: 503 - The server is overloaded or not ready yet.
+Failed to process /resource/scripts/videos/00000005/frames/frame_0890.jpg: Error code: 503 - The server is overloaded or not ready yet.
+Failed to process /resource/scripts/videos/00000005/frames/frame_0920.jpg: Error code: 503 - The server is overloaded or not ready yet.
+Failed to process /resource/scripts/videos/00000005/frames/frame_0990.jpg: Error code: 503 - The server is overloaded or not ready yet.
+Retrying 5 failed images in batch...
+Retrying batch after 2 seconds...
+CONDENSED RESPONSE:  **Condensed scene summary (character‑tracking view...
+====================Querying model with prompt: 3, 509 ====================
+Prompt length: 43479 characters
+reached here
+Successfully completed on attempt 1
+saved answer 509!
+saved answer 509!
+OS Answer: A (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000005/509_trace.json
+Total time: 88.78s
+
+Checkpoint saved: /resource/evaluation_results_300q/results_checkpoint_70.json
+
+[71/300] Processing 00000005/510...
+
+================================================================================
+[00000005/510] Processing question...
+Question: There is a group of people wearing the same outfit, lining up in a line across the street. How many people are there
+(A) 8
+(B) 6
+(C) 5
+(D) 4
+Ground Truth: B
+================================================================================
+====================Querying model with prompt: 0, 510 ====================
+Prompt length: 9338 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  group of people wearing same outfit lining up across the street
+search for group of people wearing same outfit lining up across the street embedded.
+====================Querying model with prompt: 1, 510 ====================
+Prompt length: 20061 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_0250.jpg', 'frames/frame_0251.jpg', 'frames/frame_0252.jpg', 'frames/frame_0253.jpg', 'frames/frame_0254.jpg', 'frames/frame_0255.jpg', 'frames/frame_0256.jpg', 'frames/frame_0257.jpg', 'frames/frame_0258.jpg', 'frames/frame_0259.jpg', 'frames/frame_0260.jpg', 'frames/frame_0261.jpg', 'frames/frame_0262.jpg', 'frames/frame_0263.jpg', 'frames/frame_0264.jpg', 'frames/frame_0265.jpg'], 'prompt': "Count the number of people wearing the same outfit who are lining up in a straight line. Are they standing across a street or road? Describe the scene, the outfits they're wearing, and provide an exact count of how many people are in the line formation."}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Count the number of people wearing the same outfit who are lining up in a straight line. Are they standing across a street or road? Describe the scene, the outfits they're wearing, and provide an exact count of how many people are in the line formation.
+========== Querying VLM ==========for image_paths ['/resource/scripts/videos/00000005/frames/frame_0250.jpg']...
+CONDENSED RESPONSE:  **Condensed Summary – “Monks in a Straight Line” (...
+====================Querying model with prompt: 2, 510 ====================
+Prompt length: 38995 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  people lining up across street, people standing in line across road, procession across street, people in same outfit crossing street
+search for people lining up across street, people standing in line across road, procession across street, people in same outfit crossing street embedded.
+====================Querying model with prompt: 3, 510 ====================
+Prompt length: 49139 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  line of people across street, people standing in row across road, straight line formation street, cobblestone street line of people
+search for line of people across street, people standing in row across road, straight line formation street, cobblestone street line of people embedded.
+====================Querying model with prompt: 4, 510 ====================
+Prompt length: 59770 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_1060.jpg', 'frames/frame_1065.jpg', 'frames/frame_1070.jpg', 'frames/frame_1075.jpg', 'frames/frame_1080.jpg', 'frames/frame_1085.jpg', 'frames/frame_1090.jpg', 'frames/frame_1095.jpg', 'frames/frame_1100.jpg', 'frames/frame_1105.jpg', 'frames/frame_1110.jpg', 'frames/frame_1115.jpg', 'frames/frame_1120.jpg', 'frames/frame_1125.jpg', 'frames/frame_1130.jpg', 'frames/frame_1135.jpg', 'frames/frame_1140.jpg', 'frames/frame_1145.jpg', 'frames/frame_1150.jpg', 'frames/frame_1155.jpg', 'frames/frame_1160.jpg', 'frames/frame_1165.jpg', 'frames/frame_1170.jpg', 'frames/frame_1175.jpg', 'frames/frame_1180.jpg', 'frames/frame_1185.jpg', 'frames/frame_1190.jpg', 'frames/frame_1195.jpg', 'frames/frame_1200.jpg', 'frames/frame_1205.jpg', 'frames/frame_1210.jpg', 'frames/frame_1215.jpg', 'frames/frame_1220.jpg', 'frames/frame_1225.jpg', 'frames/frame_1230.jpg', 'frames/frame_1235.jpg', 'frames/frame_1240.jpg', 'frames/frame_1245.jpg', 'frames/frame_1250.jpg', 'frames/frame_1255.jpg', 'frames/frame_1260.jpg', 'frames/frame_1265.jpg', 'frames/frame_1270.jpg', 'frames/frame_1275.jpg', 'frames/frame_1280.jpg', 'frames/frame_1285.jpg', 'frames/frame_1290.jpg', 'frames/frame_1295.jpg', 'frames/frame_1300.jpg', 'frames/frame_1305.jpg', 'frames/frame_1310.jpg', 'frames/frame_1315.jpg', 'frames/frame_1320.jpg', 'frames/frame_1325.jpg', 'frames/frame_1330.jpg', 'frames/frame_1335.jpg', 'frames/frame_1340.jpg', 'frames/frame_1345.jpg', 'frames/frame_1350.jpg', 'frames/frame_1355.jpg', 'frames/frame_1360.jpg', 'frames/frame_1365.jpg', 'frames/frame_1370.jpg', 'frames/frame_1375.jpg', 'frames/frame_1380.jpg', 'frames/frame_1385.jpg', 'frames/frame_1390.jpg', 'frames/frame_1395.jpg', 'frames/frame_1400.jpg', 'frames/frame_1405.jpg', 'frames/frame_1410.jpg', 'frames/frame_1415.jpg', 'frames/frame_1420.jpg', 'frames/frame_1425.jpg', 'frames/frame_1430.jpg', 'frames/frame_1435.jpg', 'frames/frame_1440.jpg', 'frames/frame_1445.jpg', 'frames/frame_1450.jpg', 'frames/frame_1455.jpg', 'frames/frame_1460.jpg', 'frames/frame_1465.jpg', 'frames/frame_1470.jpg', 'frames/frame_1475.jpg', 'frames/frame_1480.jpg', 'frames/frame_1485.jpg', 'frames/frame_1490.jpg', 'frames/frame_1495.jpg', 'frames/frame_1500.jpg', 'frames/frame_1505.jpg', 'frames/frame_1510.jpg', 'frames/frame_1515.jpg', 'frames/frame_1520.jpg', 'frames/frame_1525.jpg', 'frames/frame_1530.jpg', 'frames/frame_1535.jpg', 'frames/frame_1540.jpg', 'frames/frame_1545.jpg', 'frames/frame_1550.jpg', 'frames/frame_1555.jpg', 'frames/frame_1560.jpg', 'frames/frame_1565.jpg', 'frames/frame_1570.jpg', 'frames/frame_1575.jpg', 'frames/frame_1580.jpg', 'frames/frame_1585.jpg', 'frames/frame_1590.jpg', 'frames/frame_1595.jpg', 'frames/frame_1600.jpg'], 'prompt': 'Look for any scene where people are standing in a straight line formation across a street or road. Specifically search for groups of people wearing the same outfit who are lined up across the width of a street. If you find such a scene, count how many people are in the line and describe their outfits. Also note if they are definitely standing across a street/road.'}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Look for any scene where people are standing in a straight line formation across a street or road. Specifically search for groups of people wearing the same outfit who are lined up across the width of a street. If you find such a scene, count how many people are in the line and describe their outfits. Also note if they are definitely standing across a street/road.Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b93110>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b91d10>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b91950>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b93d90>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b92210>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b93c50>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b92d50>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b91310>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b92c10>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b90050>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b92850>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b91e50>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b91810>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b92fd0>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b92490>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b91450>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b92710>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5c7d0>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b920d0>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5e0d0>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5d450>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5d6d0>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5e350>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5fc50>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5dbd0>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5fed0>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5f390>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7c5fd90>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee8960410>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7f9ee7b90cd0>
+
+========== Querying VLM ==========for image_paths ['/resource/scripts/videos/00000005/frames/frame_1060.jpg']...
+Timeout on attempt 1, retrying...
+====================Querying model with prompt: 0, 510 ====================
+Prompt length: 9338 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  group of people wearing same outfit lining up in a line across the street
+search for group of people wearing same outfit lining up in a line across the street embedded.
+====================Querying model with prompt: 1, 510 ====================
+Prompt length: 20073 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_0257.jpg', 'frames/frame_0258.jpg', 'frames/frame_0259.jpg', 'frames/frame_0260.jpg', 'frames/frame_0261.jpg', 'frames/frame_0262.jpg'], 'prompt': 'Count the number of people wearing the same outfit who are lining up in a line. They should be standing across a street or in a row. Provide the exact count.'}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Count the number of people wearing the same outfit who are lining up in a line. They should be standing across a street or in a row. Provide the exact count.
+========== Querying VLM ==========for image_paths ['/resource/scripts/videos/00000005/frames/frame_0257.jpg']...
+CONDENSED RESPONSE:  **Scene Summary (Frames 0257‑0262)**  
+
+The video ...
+====================Querying model with prompt: 2, 510 ====================
+Prompt length: 23776 characters
+reached here
+parsed response:  {'tool': 'VLM_QUERY', 'frames': ['frames/frame_0250.jpg', 'frames/frame_0251.jpg', 'frames/frame_0252.jpg', 'frames/frame_0253.jpg', 'frames/frame_0254.jpg', 'frames/frame_0255.jpg', 'frames/frame_0256.jpg', 'frames/frame_0257.jpg', 'frames/frame_0258.jpg', 'frames/frame_0259.jpg', 'frames/frame_0260.jpg', 'frames/frame_0261.jpg', 'frames/frame_0262.jpg', 'frames/frame_0263.jpg', 'frames/frame_0264.jpg', 'frames/frame_0265.jpg', 'frames/frame_0266.jpg', 'frames/frame_0267.jpg', 'frames/frame_0268.jpg', 'frames/frame_0269.jpg', 'frames/frame_0270.jpg'], 'prompt': 'Count the exact number of people wearing identical dark hooded robes who are standing in a straight line formation. They should all be wearing the same outfit. Provide the count for each frame and identify which frame shows the most stable/clear view of the complete lineup.'}
+============================================================Querying VLM============================================================
+PROMPT:  Here is a global summary of the video for general context: ================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+The given SET of frame-by-frame captions data appears to be a detailed description of a stop-motion animated video, likely an adaptation of Robert Browning's poem "The Pied Piper of Hamelin." Here's a global summary based on the provided captions:
+
+**Main Characters and Setting:**
+The story is set in a medieval, Gothic-inspired world with a focus on a snowy village and a large, ornate church or cathedral. The main characters include the Pied Piper, depicted as a mysterious figure in a red cloak, and various other characters such as monks, knights, and villagers. The narrative also features fantastical creatures, including rats and other animals.
+
+**Plot Line:**
+The story begins with a dark and mysterious atmosphere, gradually introducing the Pied Piper and his magical abilities. The Pied Piper is tasked with leading away the rats that are infesting the town. The narrative follows the Piper as he accomplishes this task and later faces consequences or further adventures. The story is rich in medieval imagery, with scenes depicting a bustling market, a grand feast, and various interactions between characters in elaborate costumes.
+
+**Vibes and General Details:**
+The overall vibe of the video is dark, mystical, and somewhat eerie, with a blend of medieval and fantasy elements. The use of stop-motion animation and detailed costumes and settings creates a rich, immersive world. The narrative is likely to be a faithful adaptation of the original poem, with the Pied Piper's story being the central focus. The inclusion of various characters and creatures adds depth and complexity to the story.
+
+**Notable Elements:**
+The captions highlight the attention to detail in the animation, with descriptions of intricate costumes, settings, and character interactions. The use of stained glass windows as a backdrop for various scenes adds a layer of depth and visual interest. The narrative appears to be a mix of fantasy, adventure, and possibly cautionary themes, given the origins of the Pied Piper story.
+
+**Credits and Production:**
+The captions also include credits for the production, mentioning the narrator (Robert Hardy), music composers (David Rohl & Stuart J. Wolstenholme), animators (Marj Graham & Barry Purves), and other crew members. The production company is credited as Cosgrove-Hall Productions Ltd., with a copyright date of 1980.
+
+Overall, the video is a beautifully crafted, stop-motion animated adaptation of "The Pied Piper of Hamelin," with a rich, immersive world and detailed characters.
+
+================================================================================
+Generated at: 2025-08-20 21:19:12
+================================================================================
+
+Count the exact number of people wearing identical dark hooded robes who are standing in a straight line formation. They should all be wearing the same outfit. Provide the count for each frame and identify which frame shows the most stable/clear view of the complete lineup.
+reached here
+reaching parsed response get tool caption search
+search query from json:  woman tying iron to limbs
+search for woman tying iron to limbs embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 14, 73 ====================
+Prompt length: 12796 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist tie iron to limbs
+search for protagonist tie iron to limbs embedded.
+Error updating prompt: No embeddings found in JSONL.
+Successfully completed on attempt 1
+saved answer 73!
+saved answer 73!
+Re-eval Answer:  (Correct: False)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/73_trace.json
+Total time: 39.57s
+
+[12/300] Processing 00000000/75...
+
+================================================================================
+[00000000/75] Processing question...
+Question: What does the protagonist wipe her face with when she is knocked to the ground during a solo fight?
+(A) With snow on the ground
+(B) With her sleeves
+(C) With her hands
+(D) With a handkerchief in her pocket
+Ground Truth: A
+================================================================================
+already completed question 75
+OS Answer: B (Correct: False)
+========== Requesting Critical VLM Assessment ==========
+Critic initial response: {
+    "tool": "VLM_QUERY",
+    "frames": ["frames/...
+Parsed response 75
+VLM Prompt: Video context: None
+
+Please verify: Does the prota...
+Frames to verify: ['.//resource/scripts/videos/00000000/frames/frame_1190.jpg']...
+========== Querying VLM ==========for image_paths ['.//resource/scripts/videos/00000000/frames/frame_1190.jpg']...
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1190.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1192.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1193.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1194.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1214.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1221.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1228.jpg
+No valid tasks in batch, skipping...
+
+Failed to process 7 images:
+  - .//resource/scripts/videos/00000000/frames/frame_1190.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_1192.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_1193.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_1194.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_1214.jpg: File not found
+  ... and 2 more
+No successful VLM responses
+Critical assessment response: {
+    "confidence": 100,
+    "possible_errors": []...
+Critic Confidence: 100%
+Trace saved: /resource/evaluation_results_300q/traces/00000000/75_trace.json
+Total time: 1.79s
+
+[13/300] Processing 00000000/78...
+
+================================================================================
+[00000000/78] Processing question...
+Question: Why does the protagonist aim her sword at the cook?
+(A) Because he is a spy
+(B) Because he wants to steal the sword
+(C) Because he wants to challenge the protagonist
+(D) Because he finds out that the protagonist is a woman
+Ground Truth: D
+================================================================================
+already completed question 78
+OS Answer: D (Correct: True)
+========== Requesting Critical VLM Assessment ==========
+Critic initial response: {
+    "tool": "VLM_QUERY",
+    "frames": ["frames/...
+Parsed response 78
+VLM Prompt: Video context: None
+
+Please verify: Does the cook ...
+Frames to verify: ['.//resource/scripts/videos/00000000/frames/frame_0390.jpg']...
+========== Querying VLM ==========for image_paths ['.//resource/scripts/videos/00000000/frames/frame_0390.jpg']...
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0390.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0395.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0400.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0405.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0410.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0415.jpg
+No valid tasks in batch, skipping...
+
+Failed to process 6 images:
+  - .//resource/scripts/videos/00000000/frames/frame_0390.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_0395.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_0400.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_0405.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_0410.jpg: File not found
+  ... and 1 more
+No successful VLM responses
+Critical assessment response: {
+    "confidence": 0,
+    "possible_errors": [
+  ...
+Critic Confidence: 0%
+Low confidence, re-evaluating...
+QUESTION uid 78 being called
+Attempt 1/15 for question: Why does the protagonist aim her sword at the cook...
+====================Querying model with prompt: 0, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 1, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 2, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist samurai sword cook chef kitchen confrontation altercation
+search for protagonist samurai sword cook chef kitchen confrontation altercation embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 3, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist samurai woman aims sword at cook chef kitchen confrontation
+search for protagonist samurai woman aims sword at cook chef kitchen confrontation embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 4, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist sword cook kitchen confrontation
+search for protagonist sword cook kitchen confrontation embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 5, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 6, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 7, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 8, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 9, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 10, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  samurai aims sword at cook
+search for samurai aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 11, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 12, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 13, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 14, 78 ====================
+Prompt length: 12768 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist aims sword at cook
+search for protagonist aims sword at cook embedded.
+Error updating prompt: No embeddings found in JSONL.
+Successfully completed on attempt 1
+saved answer 78!
+saved answer 78!
+Re-eval Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/78_trace.json
+Total time: 26.84s
+
+[14/300] Processing 00000000/79...
+
+================================================================================
+[00000000/79] Processing question...
+Question: What is the protagonist primary objection at the spring?
+(A) Sleep
+(B) Drink some water
+(C) Wash clothes
+(D) Take a bath
+Ground Truth: D
+================================================================================
+already completed question 79
+OS Answer: D (Correct: True)
+========== Requesting Critical VLM Assessment ==========
+Critic initial response: {
+    "tool": "VLM_QUERY",
+    "frames": ["frames/...
+Parsed response 79
+VLM Prompt: Video context: None
+
+Please verify: Does the femal...
+Frames to verify: ['.//resource/scripts/videos/00000000/frames/frame_0170.jpg']...
+========== Querying VLM ==========for image_paths ['.//resource/scripts/videos/00000000/frames/frame_0170.jpg']...
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0170.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0171.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0172.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0187.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0188.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0189.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0190.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0191.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1410.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1411.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1412.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1417.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1418.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1427.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1428.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_1429.jpg
+No valid tasks in batch, skipping...
+
+Failed to process 16 images:
+  - .//resource/scripts/videos/00000000/frames/frame_0170.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_0171.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_0172.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_0187.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_0188.jpg: File not found
+  ... and 11 more
+No successful VLM responses
+Critical assessment response: {
+    "confidence": 0,
+    "possible_errors": [
+  ...
+Critic Confidence: 0%
+Low confidence, re-evaluating...
+QUESTION uid 79 being called
+Attempt 1/15 for question: What is the protagonist primary objection at the s...
+====================Querying model with prompt: 0, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse objecting refusing bath
+search for protagonist at spring bathhouse objecting refusing bath embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 1, 79 ====================Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse water objection refuse
+search for protagonist at spring bathhouse water objection refuse embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 2, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  spring bath bathhouse protagonist object refuse
+search for spring bath bathhouse protagonist object refuse embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 3, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse objecting refusing taking bath washing clothes drinking water sleeping
+search for protagonist at spring bathhouse objecting refusing taking bath washing clothes drinking water sleeping embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 4, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist objection spring bath wash clothes drink water sleep
+search for protagonist objection spring bath wash clothes drink water sleep embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 5, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse objecting refusing
+search for protagonist at spring bathhouse objecting refusing embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 6, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse objecting refusing
+search for protagonist at spring bathhouse objecting refusing embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 7, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse objecting refusing
+search for protagonist at spring bathhouse objecting refusing embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 8, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  spring bath bathhouse protagonist objection refuse hesitant reluctant wash clothes drink water sleep
+search for spring bath bathhouse protagonist objection refuse hesitant reluctant wash clothes drink water sleep embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 9, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse objecting refusing
+search for protagonist at spring bathhouse objecting refusing embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 10, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist spring bath bathhouse objection refuse wash water
+search for protagonist spring bath bathhouse objection refuse wash water embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 11, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse objecting refusing bath washing clothes drinking water sleeping
+search for protagonist at spring bathhouse objecting refusing bath washing clothes drinking water sleeping embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 12, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse objecting refusing bath washing clothes drinking water sleeping
+search for protagonist at spring bathhouse objecting refusing bath washing clothes drinking water sleeping embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 13, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist at spring bathhouse objection refuse bath
+search for protagonist at spring bathhouse objection refuse bath embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 14, 79 ====================
+Prompt length: 12756 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  spring bath bathhouse protagonist woman object refuse protest
+search for spring bath bathhouse protagonist woman object refuse protest embedded.
+Error updating prompt: No embeddings found in JSONL.
+Successfully completed on attempt 1
+saved answer 79!
+saved answer 79!
+Re-eval Answer: D (Correct: True)
+Trace saved: /resource/evaluation_results_300q/traces/00000000/79_trace.json
+Total time: 38.93s
+
+[15/300] Processing 00000000/80...
+
+================================================================================
+[00000000/80] Processing question...
+Question: What else does the protagonist do in the shower besides taking a shower?
+(A) Eat some food
+(B) Stitches her wound
+(C) Drink spring water
+(D) Relax
+Ground Truth: B
+================================================================================
+already completed question 80
+OS Answer: B (Correct: True)
+========== Requesting Critical VLM Assessment ==========
+Critic initial response: {
+    "tool": "VLM_QUERY",
+    "frames": ["frames/...
+Parsed response 80
+VLM Prompt: Video context: None
+
+Please verify: Is the protago...
+Frames to verify: ['.//resource/scripts/videos/00000000/frames/frame_0120.jpg']...
+========== Querying VLM ==========for image_paths ['.//resource/scripts/videos/00000000/frames/frame_0120.jpg']...
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0120.jpg
+Warning: Image file not found: .//resource/scripts/videos/00000000/frames/frame_0145.jpg
+No valid tasks in batch, skipping...
+
+Failed to process 2 images:
+  - .//resource/scripts/videos/00000000/frames/frame_0120.jpg: File not found
+  - .//resource/scripts/videos/00000000/frames/frame_0145.jpg: File not found
+No successful VLM responses
+Critical assessment response: {
+    "confidence": 0,
+    "possible_errors": [
+  ...
+Critic Confidence: 0%
+Low confidence, re-evaluating...
+QUESTION uid 80 being called
+Attempt 1/15 for question: What else does the protagonist do in the shower be...
+====================Querying model with prompt: 0, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower bathroom stitching wound medical supplies
+search for protagonist in shower bathroom stitching wound medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 1, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist shower bathroom stitches wound
+search for protagonist shower bathroom stitches wound embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 2, 80 ====================
+Prompt length: 12038 charactersTraceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+
+reached here
+reaching parsed response get tool caption search
+search query from json:  woman in shower bathroom
+search for woman in shower bathroom embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 3, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  shower bathroom wound stitching medical supplies
+search for shower bathroom wound stitching medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 4, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower bathroom stitching wound medical supplies needle thread
+search for protagonist in shower bathroom stitching wound medical supplies needle thread embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 5, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  shower bathroom wound stitches medical supplies
+search for shower bathroom wound stitches medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 6, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower or bathroom stitching wound or using medical supplies
+search for protagonist in shower or bathroom stitching wound or using medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 7, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  shower bathroom wound stitching medical
+search for shower bathroom wound stitching medical embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 8, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower or bathroom stitching wound or using medical supplies
+search for protagonist in shower or bathroom stitching wound or using medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 9, 80 ====================
+Prompt length: 12038 characters
+Timeout on attempt 1, retrying...
+Attempt 2/15 for question: What else does the protagonist do in the shower be...
+====================Querying model with prompt: 0, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower or bathroom stitching wound or using medical supplies
+search for protagonist in shower or bathroom stitching wound or using medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 1, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist shower bathroom stitches wound
+search for protagonist shower bathroom stitches wound embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 2, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower bathroom stitching wound medical supplies
+search for protagonist in shower bathroom stitching wound medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 3, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower bathroom stitching wound medical supplies
+search for protagonist in shower bathroom stitching wound medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 4, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  shower
+search for shower embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 5, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  shower
+search for shower embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 6, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower or bathroom stitching wound or using medical supplies
+search for protagonist in shower or bathroom stitching wound or using medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 7, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  shower bathroom
+search for shower bathroom embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 8, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower or bathroom stitching wound or using medical supplies
+search for protagonist in shower or bathroom stitching wound or using medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 9, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower bathroom
+search for protagonist in shower bathroom embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 10, 80 ====================
+Prompt length: 12038 characters
+Timeout on attempt 2, retrying...
+Attempt 3/15 for question: What else does the protagonist do in the shower be...
+====================Querying model with prompt: 0, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower bathroom stitching wound medical supplies
+search for protagonist in shower bathroom stitching wound medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 1, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  shower
+search for shower embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 2, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower or bathroom stitching wound or using medical supplies
+search for protagonist in shower or bathroom stitching wound or using medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 3, 80 ====================
+Prompt length: 12038 characters
+reached here
+reaching parsed response get tool caption search
+search query from json:  protagonist in shower or bathroom stitching wound or using medical supplies
+search for protagonist in shower or bathroom stitching wound or using medical supplies embedded.
+Error updating prompt: No embeddings found in JSONL.
+====================Querying model with prompt: 4, 80 ====================
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.
+Traceback (most recent call last):
+  File "/resource/scripts/critic_response.py", line 382, in query_model_iterative
+    retrieved_info = await search_captions(vid_path, question_uid, search_query, f"{vid_path}/captions/frame_captions_sorted_embeddings.jsonl", 30)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 382, in search_captions
+    records, matrix = load_jsonl_embeddings(embeddings_path)
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/resource/scripts/search_frame_captions.py", line 110, in load_jsonl_embeddings
+    raise RuntimeError("No embeddings found in JSONL.")
+RuntimeError: No embeddings found in JSONL.

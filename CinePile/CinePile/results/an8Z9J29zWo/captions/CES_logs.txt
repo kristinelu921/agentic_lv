@@ -1,0 +1,30 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Middle-aged Man in Black Suit: Description: A formally dressed man with short brown hair, wearing a black suit, white shirt, and black tie, often seen standing or walking in various luxurious settings.
+Man in Dark Blue Pajama Shirt: Description: A man with short brown hair, wearing a dark blue pajama shirt, often seen sitting on a bed or green couch in a room with green walls and lush greenery.
+Man in Red Robe: Description: A man with shaggy or short brown hair, wearing a red robe, often seen standing or talking to others in luxurious settings.
+Woman in Red Jacket: Description: A woman with short brown or gray hair, wearing a red jacket, seen talking to the Middle-aged Man in Black Suit in a green-walled room.
+
+SCENES:
+Luxurious Bedroom: Description: A lavish bedroom with green walls, a large window looking into a lush greenhouse or conservatory, and a bed with green blankets or headboard. [Frames 1-8]
+Dark Green Paneled Room: Description: A room with dark green paneling, various furnishings, and a large window with white curtains. [Frames 11-14]
+Hotel Bedroom: Description: A luxurious hotel bedroom with a large bed, white sheets, and a nightstand. [Frames 15-16]
+Green-Walled Room: Description: A room with green walls, often featuring a chandelier, paintings, and luxurious furnishings. [Frames 23-49]
+Conservatory/Sunroom: Description: A room filled with lush greenery and vibrant flowers, often featuring a green velvet sofa or banquette. [Frames 50-85]
+Formal Room/Study: Description: A formal room with green walls, a large tapestry or painting, and luxurious furnishings. [Frames 132-136]
+Fandango MovieClips Advertisement: Description: A promotional graphic for Fandango MovieClips, featuring a collage of scenes from the movie "Arthur 2: On the Rocks" and other movie clips. [Frames 155-184]
+
+EVENTS:
+Breakfast Service: Description: A butler or man in a black suit serving breakfast to a man lying in bed. [Frames 1-8]
+Conversation in Bedroom: Description: A man in a black suit talking to a man lying in bed or sitting on a couch. [Frames 9-22]
+Man's Reaction to News: Description: A man reacting with shock or surprise to some news or event. [Frames 23-39]
+Man Reading Newspaper: Description: A man sitting on a green couch or banquette, reading a newspaper. [Frames 66-85]
+Conversation between Man in Black Suit and Man in Red Robe: Description: A conversation between a man in a black suit and a man wearing a red robe, often in a luxurious setting. [Frames 99-127]
+Man Holding Teacup: Description: A man in a red robe holding a white teacup and saucer, often standing in front of a white curtain. [Frames 140-146]
+
+================================================================================
+Generated at: 2025-11-25 13:07:16
+================================================================================

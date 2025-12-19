@@ -1,0 +1,1504 @@
+1
+00:00:00,280 --> 00:00:04,279
+greetings fellow Learners before we
+
+2
+00:00:02,200 --> 00:00:05,759
+begin our titular tale of transfer
+
+3
+00:00:04,279 --> 00:00:07,000
+learning I have a thought-provoking
+
+4
+00:00:05,759 --> 00:00:10,360
+question for
+
+5
+00:00:07,000 --> 00:00:13,080
+you what activity or skill was easy for
+
+6
+00:00:10,360 --> 00:00:16,160
+you to pick up but not necessarily for
+
+7
+00:00:13,080 --> 00:00:18,800
+anyone else for me I would say it was
+
+8
+00:00:16,160 --> 00:00:20,560
+teaching and I attribute a lot of this
+
+9
+00:00:18,800 --> 00:00:22,720
+to the public speaking i' had been doing
+
+10
+00:00:20,560 --> 00:00:24,400
+since I was growing up by the time I was
+
+11
+00:00:22,720 --> 00:00:26,480
+in 10th Grade I was speaking in front of
+
+12
+00:00:24,400 --> 00:00:28,760
+thousands of people hosting events when
+
+13
+00:00:26,480 --> 00:00:30,439
+I was in school studying in India and
+
+14
+00:00:28,760 --> 00:00:32,160
+eventually I started hosting other
+
+15
+00:00:30,439 --> 00:00:34,399
+events which you can still find on my
+
+16
+00:00:32,160 --> 00:00:36,480
+channel till this day so public speaking
+
+17
+00:00:34,399 --> 00:00:39,280
+is definitely a transferable skill I
+
+18
+00:00:36,480 --> 00:00:42,039
+used for teaching on YouTube and so
+
+19
+00:00:39,280 --> 00:00:44,200
+teaching came a little bit quick to me
+
+20
+00:00:42,039 --> 00:00:46,520
+but please comment down below what your
+
+21
+00:00:44,200 --> 00:00:48,640
+superpower skill is and I would love to
+
+22
+00:00:46,520 --> 00:00:50,520
+know you better now this video is going
+
+23
+00:00:48,640 --> 00:00:52,600
+to be divided into three passes where we
+
+24
+00:00:50,520 --> 00:00:55,239
+start with an overview of transfer
+
+25
+00:00:52,600 --> 00:00:58,359
+learning followed by some detailed
+
+26
+00:00:55,239 --> 00:01:00,519
+example and how we would exactly solve a
+
+27
+00:00:58,359 --> 00:01:02,680
+transfer learning problem and then we're
+
+28
+00:01:00,519 --> 00:01:05,400
+going to code that same thing out in
+
+29
+00:01:02,680 --> 00:01:08,439
+pass three of the explanation so stay
+
+30
+00:01:05,400 --> 00:01:08,439
+tuned we're going to learn a
+
+31
+00:01:10,119 --> 00:01:15,560
+lot this is a neural network so let's
+
+32
+00:01:13,799 --> 00:01:18,400
+say that we want to train this network
+
+33
+00:01:15,560 --> 00:01:21,680
+to take in a given question and produce
+
+34
+00:01:18,400 --> 00:01:24,400
+an answer to do so we construct a data
+
+35
+00:01:21,680 --> 00:01:25,880
+set of about 1 million questions along
+
+36
+00:01:24,400 --> 00:01:28,320
+with their
+
+37
+00:01:25,880 --> 00:01:31,159
+answers now during the training phase of
+
+38
+00:01:28,320 --> 00:01:34,360
+the network we will pass question answer
+
+39
+00:01:31,159 --> 00:01:36,799
+pairs to the model the model updates its
+
+40
+00:01:34,360 --> 00:01:39,200
+parameters and we repeat this process
+
+41
+00:01:36,799 --> 00:01:40,720
+until the model eventually learns to
+
+42
+00:01:39,200 --> 00:01:43,840
+answer
+
+43
+00:01:40,720 --> 00:01:46,640
+questions now during the inference phase
+
+44
+00:01:43,840 --> 00:01:49,920
+the model can take an unseen question
+
+45
+00:01:46,640 --> 00:01:52,439
+and then it can produce an answer so
+
+46
+00:01:49,920 --> 00:01:55,719
+this is great now let's say that we want
+
+47
+00:01:52,439 --> 00:01:58,439
+to perform another related task where we
+
+48
+00:01:55,719 --> 00:02:01,600
+translate a given English sentence to a
+
+49
+00:01:58,439 --> 00:02:04,000
+French sentence so to do so we will
+
+50
+00:02:01,600 --> 00:02:06,479
+construct a data set of like let's say
+
+51
+00:02:04,000 --> 00:02:08,319
+again 1 million English sentences with
+
+52
+00:02:06,479 --> 00:02:10,920
+their French
+
+53
+00:02:08,319 --> 00:02:13,360
+translations we start with an untrained
+
+54
+00:02:10,920 --> 00:02:16,280
+Network and during the training phase of
+
+55
+00:02:13,360 --> 00:02:20,080
+the network we pass English French pairs
+
+56
+00:02:16,280 --> 00:02:22,319
+to the model and update the model
+
+57
+00:02:20,080 --> 00:02:24,280
+parameters now during the inference
+
+58
+00:02:22,319 --> 00:02:26,720
+phase the model can take an unseen
+
+59
+00:02:24,280 --> 00:02:28,440
+English sentence and then produce a
+
+60
+00:02:26,720 --> 00:02:30,959
+French
+
+61
+00:02:28,440 --> 00:02:34,519
+translation this is is great
+
+62
+00:02:30,959 --> 00:02:37,440
+again but now one major pain Point here
+
+63
+00:02:34,519 --> 00:02:41,159
+is that building data sets of this 1
+
+64
+00:02:37,440 --> 00:02:43,080
+million size can be very difficult and
+
+65
+00:02:41,159 --> 00:02:46,040
+if we wanted to now solve the problem of
+
+66
+00:02:43,080 --> 00:02:47,599
+say translating English to Spanish this
+
+67
+00:02:46,040 --> 00:02:50,480
+can be difficult because we would need
+
+68
+00:02:47,599 --> 00:02:53,200
+to collect 1 million examples again from
+
+69
+00:02:50,480 --> 00:02:55,280
+scratch now transfer learning helps
+
+70
+00:02:53,200 --> 00:02:57,120
+mitigate this problem so let's say that
+
+71
+00:02:55,280 --> 00:02:59,280
+we want to build an English Spanish
+
+72
+00:02:57,120 --> 00:03:02,120
+translator we can first train the model
+
+73
+00:02:59,280 --> 00:03:04,159
+on one problem like English to French
+
+74
+00:03:02,120 --> 00:03:06,680
+and then we can fine-tune this model on
+
+75
+00:03:04,159 --> 00:03:09,640
+the problem we want to solve which is
+
+76
+00:03:06,680 --> 00:03:11,840
+English to Spanish in this way knowledge
+
+77
+00:03:09,640 --> 00:03:15,239
+can be transferred using a model trained
+
+78
+00:03:11,840 --> 00:03:17,840
+on one problem as a starting point and
+
+79
+00:03:15,239 --> 00:03:21,280
+hence we don't need as much English to
+
+80
+00:03:17,840 --> 00:03:23,910
+Spanish data for the model to actually
+
+81
+00:03:21,280 --> 00:03:25,720
+learn quiz
+
+82
+00:03:23,910 --> 00:03:28,000
+[Music]
+
+83
+00:03:25,720 --> 00:03:30,560
+time have you been paying attention
+
+84
+00:03:28,000 --> 00:03:34,439
+let's quiz you to find out what is the
+
+85
+00:03:30,560 --> 00:03:37,280
+benefit of transfer learning a it
+
+86
+00:03:34,439 --> 00:03:41,000
+reduces the need for computational
+
+87
+00:03:37,280 --> 00:03:44,840
+resources B it overcomes data
+
+88
+00:03:41,000 --> 00:03:49,080
+limitations C it enhances model
+
+89
+00:03:44,840 --> 00:03:50,799
+interpretability or d none of the above
+
+90
+00:03:49,080 --> 00:03:53,239
+please comment your answer down below
+
+91
+00:03:50,799 --> 00:03:55,200
+and let's have a discussion if you think
+
+92
+00:03:53,239 --> 00:03:57,159
+I deserve and you love learning please
+
+93
+00:03:55,200 --> 00:03:59,640
+do consider hitting that like button
+
+94
+00:03:57,159 --> 00:04:00,959
+because it will help me a lot that's
+
+95
+00:03:59,640 --> 00:04:03,000
+that's going to do it for pass one in
+
+96
+00:04:00,959 --> 00:04:07,319
+quiz time for now but keep paying
+
+97
+00:04:03,000 --> 00:04:07,319
+attention because I will be back to quiz
+
+98
+00:04:08,519 --> 00:04:13,599
+you let's illustrate transfer learning
+
+99
+00:04:11,120 --> 00:04:16,840
+by teaching a model to perform an NLP
+
+100
+00:04:13,599 --> 00:04:18,959
+task which is question answering in the
+
+101
+00:04:16,840 --> 00:04:20,959
+simplest form of question answering the
+
+102
+00:04:18,959 --> 00:04:23,639
+network is given a context and a
+
+103
+00:04:20,959 --> 00:04:26,800
+question and the output answer can be
+
+104
+00:04:23,639 --> 00:04:28,440
+extracted from the context so the output
+
+105
+00:04:26,800 --> 00:04:30,639
+is essentially just going to be two
+
+106
+00:04:28,440 --> 00:04:33,560
+numbers the first number is going to be
+
+107
+00:04:30,639 --> 00:04:35,400
+the index of the start position and the
+
+108
+00:04:33,560 --> 00:04:38,160
+second number is going to be the index
+
+109
+00:04:35,400 --> 00:04:41,160
+of the end position for this type of
+
+110
+00:04:38,160 --> 00:04:43,479
+network we will use Bert with transfer
+
+111
+00:04:41,160 --> 00:04:46,639
+learning for details on the architecture
+
+112
+00:04:43,479 --> 00:04:49,560
+of Bert you can check out this video and
+
+113
+00:04:46,639 --> 00:04:52,680
+for now just know that Bert is a stack
+
+114
+00:04:49,560 --> 00:04:53,800
+of the encoder part of the Transformer
+
+115
+00:04:52,680 --> 00:04:57,639
+neural
+
+116
+00:04:53,800 --> 00:05:00,960
+network and it is trained in two phases
+
+117
+00:04:57,639 --> 00:05:04,720
+we have a pre-training phase and a fine
+
+118
+00:05:00,960 --> 00:05:07,360
+tuning phase so let's talk about each of
+
+119
+00:05:04,720 --> 00:05:09,360
+these so during the pre-training phase
+
+120
+00:05:07,360 --> 00:05:11,960
+we will take a dumb Network and we'll
+
+121
+00:05:09,360 --> 00:05:15,600
+train it on two problems Mass language
+
+122
+00:05:11,960 --> 00:05:17,400
+modeling and next sentence prediction so
+
+123
+00:05:15,600 --> 00:05:20,280
+in Mass language modeling the model will
+
+124
+00:05:17,400 --> 00:05:23,520
+take in a mask input and determine what
+
+125
+00:05:20,280 --> 00:05:25,280
+those masks are in next sentence
+
+126
+00:05:23,520 --> 00:05:27,160
+prediction the model will take in two
+
+127
+00:05:25,280 --> 00:05:30,120
+sentences and determine whether the
+
+128
+00:05:27,160 --> 00:05:33,199
+second sentence logically follows the
+
+129
+00:05:30,120 --> 00:05:37,800
+first and once it is trained on these
+
+130
+00:05:33,199 --> 00:05:40,080
+two problems The Bert model is set to be
+
+131
+00:05:37,800 --> 00:05:41,880
+pre-trained now you as a user don't
+
+132
+00:05:40,080 --> 00:05:43,600
+usually need to pre-train a model
+
+133
+00:05:41,880 --> 00:05:46,039
+yourself and these models can be
+
+134
+00:05:43,600 --> 00:05:48,280
+downloaded online and then fine tuned
+
+135
+00:05:46,039 --> 00:05:50,960
+for your use
+
+136
+00:05:48,280 --> 00:05:53,160
+case during the fine-tuning phase we
+
+137
+00:05:50,960 --> 00:05:56,080
+will take this pre-train network and
+
+138
+00:05:53,160 --> 00:05:58,560
+train it further on question answering
+
+139
+00:05:56,080 --> 00:06:01,039
+so the data set would have a question
+
+140
+00:05:58,560 --> 00:06:03,160
+plus context we concatenate these
+
+141
+00:06:01,039 --> 00:06:05,639
+together this stream of text is then
+
+142
+00:06:03,160 --> 00:06:09,280
+broken down into individual units called
+
+143
+00:06:05,639 --> 00:06:12,280
+a token we then pass these tokens into
+
+144
+00:06:09,280 --> 00:06:14,520
+Bert and in code we're going to use a
+
+145
+00:06:12,280 --> 00:06:17,800
+version of Bert called distill Bert that
+
+146
+00:06:14,520 --> 00:06:20,360
+converts each token into a
+
+147
+00:06:17,800 --> 00:06:23,120
+768 dimensional
+
+148
+00:06:20,360 --> 00:06:26,800
+embedding when I say embedding they are
+
+149
+00:06:23,120 --> 00:06:29,840
+basically vectors that is a set of 768
+
+150
+00:06:26,800 --> 00:06:33,400
+numbers that represent the meaning of a
+
+151
+00:06:29,840 --> 00:06:36,639
+word now each of these 384 tokens are
+
+152
+00:06:33,400 --> 00:06:38,680
+then mapped into a two-dimensional
+
+153
+00:06:36,639 --> 00:06:40,759
+Vector now the first number will
+
+154
+00:06:38,680 --> 00:06:43,919
+determine the probability that this
+
+155
+00:06:40,759 --> 00:06:45,680
+token is the start token of the answer
+
+156
+00:06:43,919 --> 00:06:48,199
+and the second number determines the
+
+157
+00:06:45,680 --> 00:06:51,520
+probability that this token is the end
+
+158
+00:06:48,199 --> 00:06:54,000
+token of the answer so they are numbers
+
+159
+00:06:51,520 --> 00:06:56,319
+between 0o and
+
+160
+00:06:54,000 --> 00:07:00,759
+one and we have
+
+161
+00:06:56,319 --> 00:07:03,000
+384 of these two-dimensional vectors
+
+162
+00:07:00,759 --> 00:07:05,800
+we can then take the maximum values
+
+163
+00:07:03,000 --> 00:07:08,080
+across these columns to get the start
+
+164
+00:07:05,800 --> 00:07:10,240
+position and end
+
+165
+00:07:08,080 --> 00:07:13,520
+position and there's a little bit of
+
+166
+00:07:10,240 --> 00:07:16,160
+postprocessing to handle some edge cases
+
+167
+00:07:13,520 --> 00:07:19,080
+overall the big picture here is birch
+
+168
+00:07:16,160 --> 00:07:22,599
+requires substantially less question
+
+169
+00:07:19,080 --> 00:07:24,560
+answer data than if we had trained a
+
+170
+00:07:22,599 --> 00:07:28,319
+model from
+
+171
+00:07:24,560 --> 00:07:29,879
+scratch squeeze
+
+172
+00:07:28,319 --> 00:07:31,720
+time
+
+173
+00:07:29,879 --> 00:07:34,039
+it's that time of video again have you
+
+174
+00:07:31,720 --> 00:07:36,120
+been paying attention let's quiz you to
+
+175
+00:07:34,039 --> 00:07:39,840
+find out which of the following
+
+176
+00:07:36,120 --> 00:07:44,440
+architectures can make use of transfer
+
+177
+00:07:39,840 --> 00:07:49,639
+learning a Bert b
+
+178
+00:07:44,440 --> 00:07:51,000
+GPT C feed forward neural networks or D
+
+179
+00:07:49,639 --> 00:07:54,039
+all of the
+
+180
+00:07:51,000 --> 00:07:56,080
+above comment your answer down below and
+
+181
+00:07:54,039 --> 00:07:57,960
+let's have a discussion that's going to
+
+182
+00:07:56,080 --> 00:08:00,240
+do it for quiz time for now but keep
+
+183
+00:07:57,960 --> 00:08:02,759
+paying attention because I will be back
+
+184
+00:08:00,240 --> 00:08:02,759
+to quiz
+
+185
+00:08:04,000 --> 00:08:09,000
+you in this pass we are going to
+
+186
+00:08:06,240 --> 00:08:11,560
+fine-tune Bert on the question answering
+
+187
+00:08:09,000 --> 00:08:13,400
+data set this notebook we describe a few
+
+188
+00:08:11,560 --> 00:08:15,560
+processes the first is loading up the
+
+189
+00:08:13,400 --> 00:08:17,440
+training data then we're going to have
+
+190
+00:08:15,560 --> 00:08:19,360
+to pre-process that training data so
+
+191
+00:08:17,440 --> 00:08:22,080
+that it can be fed to a model then
+
+192
+00:08:19,360 --> 00:08:24,360
+loading and training of the model itself
+
+193
+00:08:22,080 --> 00:08:27,120
+and then some postprocessing to be able
+
+194
+00:08:24,360 --> 00:08:29,599
+to interpret the results from the model
+
+195
+00:08:27,120 --> 00:08:32,440
+and then performance evaluation so let's
+
+196
+00:08:29,599 --> 00:08:34,519
+go through each starting with just
+
+197
+00:08:32,440 --> 00:08:36,399
+loading the data set in this case we're
+
+198
+00:08:34,519 --> 00:08:38,599
+going to use Squad version one which
+
+199
+00:08:36,399 --> 00:08:41,000
+means that the answers will always be
+
+200
+00:08:38,599 --> 00:08:43,399
+present within the context that is
+
+201
+00:08:41,000 --> 00:08:45,240
+provided so as to simplify the process
+
+202
+00:08:43,399 --> 00:08:47,360
+we're going to use distilled Bert and
+
+203
+00:08:45,240 --> 00:08:49,839
+the batch size is 16 which means that we
+
+204
+00:08:47,360 --> 00:08:52,600
+can pass 16 examples to the network all
+
+205
+00:08:49,839 --> 00:08:55,519
+in parallel and we can get 16 results in
+
+206
+00:08:52,600 --> 00:08:58,200
+parallel this data set has 87,000
+
+207
+00:08:55,519 --> 00:09:00,399
+training examples and 10,000 test
+
+208
+00:08:58,200 --> 00:09:02,360
+examples and so this shows that we only
+
+209
+00:09:00,399 --> 00:09:04,360
+need so many examples to actually
+
+210
+00:09:02,360 --> 00:09:05,959
+fine-tune our model instead of the
+
+211
+00:09:04,360 --> 00:09:08,519
+millions that we would potentially need
+
+212
+00:09:05,959 --> 00:09:10,720
+if training from scratch and here is a
+
+213
+00:09:08,519 --> 00:09:13,440
+record of how exactly that training data
+
+214
+00:09:10,720 --> 00:09:16,519
+looks the important part is the context
+
+215
+00:09:13,440 --> 00:09:18,519
+the question and then the answer where
+
+216
+00:09:16,519 --> 00:09:21,079
+the answer is we can see that the text
+
+217
+00:09:18,519 --> 00:09:23,399
+that the answer respond corresponds to
+
+218
+00:09:21,079 --> 00:09:26,399
+and this text is directly present within
+
+219
+00:09:23,399 --> 00:09:29,560
+the context itself so they consider to
+
+220
+00:09:26,399 --> 00:09:32,040
+be unscriptural doctrines that is
+
+221
+00:09:29,560 --> 00:09:35,040
+present right over here and then its
+
+222
+00:09:32,040 --> 00:09:37,000
+starting position is also given over
+
+223
+00:09:35,040 --> 00:09:39,320
+here which is the position of they in
+
+224
+00:09:37,000 --> 00:09:41,320
+this case step one of loading the data
+
+225
+00:09:39,320 --> 00:09:43,600
+set is complete now we want to go to
+
+226
+00:09:41,320 --> 00:09:45,760
+step two of actually pre-processing the
+
+227
+00:09:43,600 --> 00:09:49,200
+training data so first thing we want to
+
+228
+00:09:45,760 --> 00:09:51,839
+do is concatenate the question and the
+
+229
+00:09:49,200 --> 00:09:55,079
+context and then we will break that text
+
+230
+00:09:51,839 --> 00:09:57,760
+down into individual tokens via an auto
+
+231
+00:09:55,079 --> 00:10:00,839
+tokenizer so you could see that here
+
+232
+00:09:57,760 --> 00:10:02,920
+this is the question this is the context
+
+233
+00:10:00,839 --> 00:10:06,480
+we have broken it down into individual
+
+234
+00:10:02,920 --> 00:10:09,279
+tokens and then we have padded it using
+
+235
+00:10:06,480 --> 00:10:11,720
+a padding token this is required because
+
+236
+00:10:09,279 --> 00:10:13,680
+we want some fix size inputs
+
+237
+00:10:11,720 --> 00:10:16,360
+mathematical inputs to be passed into
+
+238
+00:10:13,680 --> 00:10:18,560
+the model at a given time and then we
+
+239
+00:10:16,360 --> 00:10:20,079
+also want to fetch the start position
+
+240
+00:10:18,560 --> 00:10:21,720
+this will indicate the index of the
+
+241
+00:10:20,079 --> 00:10:23,880
+start of the answer and then the index
+
+242
+00:10:21,720 --> 00:10:25,440
+of the end of the answer because it's
+
+243
+00:10:23,880 --> 00:10:30,519
+already present in the context so for
+
+244
+00:10:25,440 --> 00:10:32,760
+example 33 to 39 for this fifth example
+
+245
+00:10:30,519 --> 00:10:35,399
+right over here which is the same one
+
+246
+00:10:32,760 --> 00:10:38,279
+right over here it just basically says
+
+247
+00:10:35,399 --> 00:10:40,839
+that I think a golden statue of the
+
+248
+00:10:38,279 --> 00:10:44,120
+Virgin Mary answers this question and
+
+249
+00:10:40,839 --> 00:10:47,160
+this a golden I think this is the 33rd
+
+250
+00:10:44,120 --> 00:10:51,760
+token whereas this is the 39th
+
+251
+00:10:47,160 --> 00:10:54,120
+token so how do we go from this to
+
+252
+00:10:51,760 --> 00:10:57,079
+creating this tokenized version plus
+
+253
+00:10:54,120 --> 00:10:59,760
+padding plus you know getting the start
+
+254
+00:10:57,079 --> 00:11:03,000
+and end positions right over here of the
+
+255
+00:10:59,760 --> 00:11:05,079
+answer well we have a function that does
+
+256
+00:11:03,000 --> 00:11:06,880
+all of that right over here which is
+
+257
+00:11:05,079 --> 00:11:09,160
+going to be called prepare training
+
+258
+00:11:06,880 --> 00:11:10,959
+features so we were able to load the
+
+259
+00:11:09,160 --> 00:11:14,079
+data set and we are now able to
+
+260
+00:11:10,959 --> 00:11:17,000
+pre-process our input data and our
+
+261
+00:11:14,079 --> 00:11:20,480
+output data now we need to load and
+
+262
+00:11:17,000 --> 00:11:22,720
+fine-tune our model and this here is the
+
+263
+00:11:20,480 --> 00:11:25,760
+architecture so what happens here is we
+
+264
+00:11:22,720 --> 00:11:29,160
+now have the input tokens which were the
+
+265
+00:11:25,760 --> 00:11:31,279
+384 tokens each of those tokens is is
+
+266
+00:11:29,160 --> 00:11:34,959
+going to be mapped to a
+
+267
+00:11:31,279 --> 00:11:37,480
+768 dimensional embedding Vector
+
+268
+00:11:34,959 --> 00:11:39,639
+position embedding allows the tokens to
+
+269
+00:11:37,480 --> 00:11:42,120
+encode positional information because
+
+270
+00:11:39,639 --> 00:11:44,800
+their position matters layer Norm is
+
+271
+00:11:42,120 --> 00:11:47,440
+going to help stabilize training Dropout
+
+272
+00:11:44,800 --> 00:11:50,440
+is going to act as a regularizer to
+
+273
+00:11:47,440 --> 00:11:52,760
+prevent or mitigate overfitting then we
+
+274
+00:11:50,440 --> 00:11:56,079
+have the Transformer and this consists
+
+275
+00:11:52,760 --> 00:11:58,560
+of six encoder Transformer blocks
+
+276
+00:11:56,079 --> 00:12:00,120
+because this is Burt and with the
+
+277
+00:11:58,560 --> 00:12:03,200
+encoder Transformer it's going to
+
+278
+00:12:00,120 --> 00:12:05,399
+perform a series of attention operations
+
+279
+00:12:03,200 --> 00:12:08,200
+in order to better encapsulate the
+
+280
+00:12:05,399 --> 00:12:09,720
+meaning of every single token and that's
+
+281
+00:12:08,200 --> 00:12:12,320
+why the output of every single token is
+
+282
+00:12:09,720 --> 00:12:14,240
+going to be 768 Dimensions better
+
+283
+00:12:12,320 --> 00:12:16,600
+encapsulating meaning if you want to get
+
+284
+00:12:14,240 --> 00:12:19,079
+an idea of exactly how every single
+
+285
+00:12:16,600 --> 00:12:21,199
+component works I highly recommend you
+
+286
+00:12:19,079 --> 00:12:23,800
+take a look at the Transformers from
+
+287
+00:12:21,199 --> 00:12:27,120
+scratch playlist now we going to have
+
+288
+00:12:23,800 --> 00:12:29,959
+384 tokens and each of those is going to
+
+289
+00:12:27,120 --> 00:12:32,680
+be mapped to a two dimensional output
+
+290
+00:12:29,959 --> 00:12:34,440
+which indicates the probability of start
+
+291
+00:12:32,680 --> 00:12:37,120
+index and the probability that this
+
+292
+00:12:34,440 --> 00:12:38,920
+token is the end index so that's the
+
+293
+00:12:37,120 --> 00:12:41,000
+model that we're dealing with and we can
+
+294
+00:12:38,920 --> 00:12:42,279
+actually start the training process
+
+295
+00:12:41,000 --> 00:12:45,320
+fairly
+
+296
+00:12:42,279 --> 00:12:47,920
+easily so we've loaded the data set we
+
+297
+00:12:45,320 --> 00:12:50,240
+have pre-processed the data we now have
+
+298
+00:12:47,920 --> 00:12:52,560
+trained the model and now let's actually
+
+299
+00:12:50,240 --> 00:12:55,360
+look at post-processing and prediction
+
+300
+00:12:52,560 --> 00:12:57,560
+of the model itself so this code over
+
+301
+00:12:55,360 --> 00:13:00,519
+here is going to take a batch of
+
+302
+00:12:57,560 --> 00:13:02,639
+examples and generate some predictions
+
+303
+00:13:00,519 --> 00:13:05,320
+now this is going to be a list of 384
+
+304
+00:13:02,639 --> 00:13:08,199
+tokens which indicates the probabilities
+
+305
+00:13:05,320 --> 00:13:10,680
+of it each being the start index and
+
+306
+00:13:08,199 --> 00:13:13,560
+another 384 token list of it being the
+
+307
+00:13:10,680 --> 00:13:16,160
+end index you could see and it also has
+
+308
+00:13:13,560 --> 00:13:18,480
+a batch size because we're passing 16
+
+309
+00:13:16,160 --> 00:13:20,760
+examples at a time but we really only
+
+310
+00:13:18,480 --> 00:13:22,279
+need the position like the true position
+
+311
+00:13:20,760 --> 00:13:24,440
+for every single column we can actually
+
+312
+00:13:22,279 --> 00:13:26,519
+just take like the maximum value over
+
+313
+00:13:24,440 --> 00:13:29,000
+here so that means that for example this
+
+314
+00:13:26,519 --> 00:13:32,800
+is going to be a list of 16 examples in
+
+315
+00:13:29,000 --> 00:13:35,120
+the batch so for the first example token
+
+316
+00:13:32,800 --> 00:13:38,000
+46 is the start and then it ends at
+
+317
+00:13:35,120 --> 00:13:40,279
+token 47 that's the answer then the
+
+318
+00:13:38,000 --> 00:13:43,480
+second example the answer starts at
+
+319
+00:13:40,279 --> 00:13:45,560
+token 57 and ends at token 58 for the
+
+320
+00:13:43,480 --> 00:13:49,880
+third example the answer starts at token
+
+321
+00:13:45,560 --> 00:13:51,759
+78 and ends at token 81 and so on and so
+
+322
+00:13:49,880 --> 00:13:53,839
+now that we've done the load data set
+
+323
+00:13:51,759 --> 00:13:56,040
+the pre-processing the model training
+
+324
+00:13:53,839 --> 00:13:58,279
+the postprocessing we can now do some
+
+325
+00:13:56,040 --> 00:14:00,519
+Hardy evaluation because we had our
+
+326
+00:13:58,279 --> 00:14:03,360
+evaluation ation set of about 10,000
+
+327
+00:14:00,519 --> 00:14:05,720
+examples and we could see how much there
+
+328
+00:14:03,360 --> 00:14:09,120
+was an exact match to the actual answers
+
+329
+00:14:05,720 --> 00:14:12,160
+generated by the model and the answers
+
+330
+00:14:09,120 --> 00:14:15,120
+that are actually true and we can also
+
+331
+00:14:12,160 --> 00:14:16,560
+generate some other evaluation metrics
+
+332
+00:14:15,120 --> 00:14:22,600
+and once done you can push your
+
+333
+00:14:16,560 --> 00:14:22,600
+fine-tune model to hugging face Hub quiz
+
+334
+00:14:23,399 --> 00:14:29,160
+time all right this is going to be a fun
+
+335
+00:14:26,519 --> 00:14:34,240
+one what is the primary advantage of
+
+336
+00:14:29,160 --> 00:14:36,320
+using disle Bert over Bert a disle Bert
+
+337
+00:14:34,240 --> 00:14:41,000
+is larger and more
+
+338
+00:14:36,320 --> 00:14:43,959
+powerful B distill Bert provides better
+
+339
+00:14:41,000 --> 00:14:46,600
+interpretability C distill Bert is
+
+340
+00:14:43,959 --> 00:14:50,000
+faster and has a smaller memory
+
+341
+00:14:46,600 --> 00:14:52,880
+footprint or D disal BT has a higher
+
+342
+00:14:50,000 --> 00:14:54,959
+capacity for model
+
+343
+00:14:52,880 --> 00:14:57,560
+complexity comment your answer down
+
+344
+00:14:54,959 --> 00:14:59,399
+below and let's have a discussion and if
+
+345
+00:14:57,560 --> 00:15:01,440
+you think I do deserve it please do
+
+346
+00:14:59,399 --> 00:15:03,360
+consider giving this video a like
+
+347
+00:15:01,440 --> 00:15:04,800
+because it'll help me out a lot now
+
+348
+00:15:03,360 --> 00:15:06,759
+that's going to do for quiz time and
+
+349
+00:15:04,800 --> 00:15:11,130
+pass three of the explanation of the
+
+350
+00:15:06,759 --> 00:15:14,000
+video but before we go let's generate a
+
+351
+00:15:11,130 --> 00:15:16,360
+[Music]
+
+352
+00:15:14,000 --> 00:15:19,920
+summary transfer learning involves
+
+353
+00:15:16,360 --> 00:15:22,279
+pre-training a model on a general task
+
+354
+00:15:19,920 --> 00:15:25,600
+then further fine-tuning the model on a
+
+355
+00:15:22,279 --> 00:15:29,519
+specific task this way we don't need as
+
+356
+00:15:25,600 --> 00:15:31,920
+much task specific data now Bert uses
+
+357
+00:15:29,519 --> 00:15:34,319
+transfer learning by pre-training on
+
+358
+00:15:31,920 --> 00:15:37,519
+mass language modeling that is given a
+
+359
+00:15:34,319 --> 00:15:40,040
+MK input determine the masks and next
+
+360
+00:15:37,519 --> 00:15:42,000
+sentence prediction that is given two
+
+361
+00:15:40,040 --> 00:15:45,319
+sentences determine if the second
+
+362
+00:15:42,000 --> 00:15:48,120
+sentence logically follows the first and
+
+363
+00:15:45,319 --> 00:15:51,839
+we can use less data to fine-tune on
+
+364
+00:15:48,120 --> 00:15:53,560
+other NLP tasks like question answering
+
+365
+00:15:51,839 --> 00:15:55,360
+and that's all we have for today the
+
+366
+00:15:53,560 --> 00:15:57,199
+links to the code and all the resources
+
+367
+00:15:55,360 --> 00:15:59,480
+will be provided in the description down
+
+368
+00:15:57,199 --> 00:16:02,759
+below so do check it out if you want to
+
+369
+00:15:59,480 --> 00:16:05,519
+know more about how Bert works I highly
+
+370
+00:16:02,759 --> 00:16:08,480
+suggest you check out this video right
+
+371
+00:16:05,519 --> 00:16:12,279
+over here and you can watch the rest of
+
+372
+00:16:08,480 --> 00:16:14,639
+the NLP playlist as well thank you all
+
+373
+00:16:12,279 --> 00:16:16,560
+so much for watching if you do think I
+
+374
+00:16:14,639 --> 00:16:19,560
+deserve it please do give this video a
+
+375
+00:16:16,560 --> 00:16:23,040
+like thank you and I will see you in the
+
+376
+00:16:19,560 --> 00:16:23,040
+next one bye-bye
+

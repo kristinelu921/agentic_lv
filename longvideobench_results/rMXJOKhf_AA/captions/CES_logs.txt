@@ -1,0 +1,60 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Man with curly brown hair and black shirt: Description: A young man with curly brown hair, often wearing a black long-sleeved shirt, appearing in various locations such as in front of buildings, on balconies, and in streets.
+
+Queen Elizabeth II: Description: The Queen of England, appearing in formal attire and settings.
+
+Politicians/Government Officials: Description: Formally dressed individuals, often men and women in suits, appearing in parliamentary or legislative settings.
+
+Clowns: Description: Individuals dressed in colorful clown costumes and accessories, appearing in a street scene.
+
+SCENES:
+Scene 1: Outside a white building with a black door (frame 1-14, 152-164): Description: A man with curly brown hair stands outside a white building with a black door featuring the number "10".
+
+Scene 2: Buckingham Palace (frame 15-22, 135-151, 293-302): Description: The man with curly brown hair appears in front of Buckingham Palace, a large white building with many windows and a gold gate.
+
+Scene 3: Houses of Parliament/Big Ben (frame 25-49, 129-134, 309-317): Description: The man appears in front of the Houses of Parliament and Big Ben, iconic London landmarks.
+
+Scene 4: Cityscape/Balcony (frame 56-60, 89-91, 93-97, 172-183, 318-320, 322, 325, 327, 329-332): Description: The man stands on a balcony with a light blue railing, gesturing as if speaking, against a cityscape backdrop.
+
+Scene 5: Crowd with Union Jack flags (frame 61-64, 328): Description: A large crowd is gathered, waving Union Jack flags.
+
+Scene 6: Parliamentary Chamber (frame 65-69, 197-210, 222-229): Description: Formally dressed individuals are seated or standing in a parliamentary or legislative setting.
+
+Scene 7: Map of the United Kingdom (frame 70-78): Description: The man stands next to a map of the United Kingdom.
+
+Scene 8: Polling Station (frame 79-82): Description: Individuals are casting their votes in a polling station.
+
+Scene 9: Ballot Paper (frame 83-88): Description: A person is marking a ballot paper.
+
+Scene 10: Library (frame 116-125, 188-196): Description: The man is sitting or standing at a table in a library, wearing yellow gloves and examining a large book.
+
+Scene 11: Street with parked cars (frame 211-216): Description: The man stands in the middle of a street lined with parked cars and terraced houses.
+
+Scene 12: Formal Assembly (frame 126-128): Description: Men in formal suits are engaged in a chaotic altercation in a legislative assembly room.
+
+Scene 13: Historical Scenes (frame 141-145): Description: Historical paintings or scenes depicting regal figures and formal events.
+
+Scene 14: Grand Staircase/Hallway (frame 247-253): Description: Formally dressed men are walking up and down a staircase in a grand building.
+
+Scene 15: House of Lords (frame 260-266): Description: Formally dressed individuals are gathered in the House of Lords.
+
+Scene 16: State Opening of Parliament (frame 282-292): Description: Queen Elizabeth II is addressing both houses of parliament in a grand hall.
+
+EVENTS:
+Event 1: The man gesturing/speaking (various frames): Description: The man with curly brown hair and black shirt is gesturing or speaking in various locations.
+
+Event 2: Clowns dancing (frame 98-102): Description: Clowns are dancing together in front of a brick wall.
+
+Event 3: People voting (frame 79-82): Description: Individuals are casting their votes in a polling station.
+
+Event 4: Man examining a large book (frame 116-125, 188-196): Description: The man is examining a large book in a library, wearing yellow gloves.
+
+Event 5: Formal gathering (various frames): Description: Formally dressed individuals are gathered in various parliamentary or legislative settings.
+
+================================================================================
+Generated at: 2025-12-05 09:21:43
+================================================================================

@@ -1,0 +1,29 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Man with Raw Meat on Head: Description: A man with a piece of raw meat strapped to his head, often stuck in a hole in the ground or a wooden platform.
+Man with Beard and Hat: Description: A bearded man wearing a hat, sometimes stuck in a hole in the ground.
+Man with Black Cap: Description: A man wearing a black cap, often with a serious or shocked expression.
+Woman in Beige Sweater: Description: A woman wearing a beige sweater, standing in front of a curtain or wall.
+Monitor Lizard/Komodo Dragon: Description: A large reptile with a dark-colored scaly body, often seen in a dimly lit room or enclosure.
+
+SCENES:
+Scene 1: Dark Room with Grid-Patterned Wall: Description: A dark room with a grid-patterned wall, where men are stuck in holes in the ground or a wooden platform. [Frame 1-16]
+Scene 2: Narrow Corridor/Alleyway: Description: A narrow corridor or alleyway with a high ceiling, black walls, and a wire mesh fence. [Frame 17-18]
+Scene 3: Dark Room with Curtain/Wall: Description: A dark room with a curtain or wall, where a woman is standing. [Frame 30-31]
+Scene 4: Dimly Lit Room/Enclosure with Reptiles: Description: A dimly lit room or enclosure with reptiles, such as monitor lizards or Komodo dragons. [Frame 21-25, 37-38, 49, 75-80]
+Scene 5: Cage/Prison Cell: Description: A cage or prison cell with metal bars, where men are standing or being attacked by creatures. [Frame 81-88, 105-108]
+Scene 6: Concrete Pit/Enclosure: Description: A concrete pit or enclosure with a reptile, such as an alligator or lizard. [Frame 102-104]
+
+EVENTS:
+Event 1: Men Stuck in Holes: Description: Men are stuck in holes in the ground or a wooden platform, often with a piece of raw meat on their heads. [Frame 1-16]
+Event 2: Man Running/Chased: Description: A man is running or being chased through a narrow corridor or alleyway. [Frame 17-18]
+Event 3: Reptile Encounter: Description: Men are encountering reptiles, such as monitor lizards or Komodo dragons, in a dimly lit room or enclosure. [Frame 21-25, 37-38, 49, 75-80]
+Event 4: Attack by Creature: Description: Men are being attacked by creatures, such as snakes or humanoid panthers, in a cage or prison cell. [Frame 81-88]
+Event 5: Men Observing Reptiles: Description: Men are observing reptiles in a cage or enclosure, often with a mixture of fear and fascination. [Frame 105-108]
+
+================================================================================
+Generated at: 2025-11-27 00:31:06
+================================================================================

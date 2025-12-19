@@ -1,0 +1,56 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Woman Preparing Hot Drink): Description: Adult woman with red/orange-painted fingernails, wearing a black top/shirt and a light beige/white cardigan, working at a table making tea/hot chocolate in a clear glass mug with red/white heart designs and “Cacau Show” label. Often interacts with a metal kettle/teapot, tea boxes (e.g., “chá misto Quentão”), wooden board, egg, and letter tiles spelling “men”. [Appears frames_0001–0035]
+
+SCENES:
+Scene 1 (Indoor Kitchen/Dining Table Setup): Description: Indoor room with white wall and brown cabinet in background, centered on a table covered with a white/white-lace floral-patterned tablecloth. On the table are a clear glass heart-pattern mug, silver kettle/teapot, tea/ chocolate packets, wooden cutting board, an egg, letter blocks spelling “men”, sometimes a card with “111”. Used as a demonstration/preparation area for making a hot drink. [frames_0001–0035]
+
+EVENTS:
+Event 1 (Adding Powder/Ingredients to Mug): Description: Person 1 stands behind the table and sprinkles powder or ingredient from her hand into a clear mug with a heart design. [frame_0001]
+
+Event 2 (Tabletop Setup / Display of Tea Items): Description: Person 1 stands behind the table as the various props are clearly arranged and visible: tea box, kettle, mug, spoon, cutting board, coffee pot, egg, and “men” letter blocks. [frame_0004]
+
+Event 3 (Preparing Tea – Initial Handling): Description: Person 1, with red-painted fingernails, stands behind the table and begins preparing tea/hot drink, handling items on the table. [frame_0005]
+
+Event 4 (Holding Tea Bag Packet Over Mug): Description: Person 1 holds an orange tea bag packet over the clear heart-design mug on the white tablecloth with kettle, “men” block, and egg nearby. [frame_0006]
+
+Event 5 (Comprehensive Preparation View): Description: Wider view of Person 1 preparing tea in the heart mug labeled “Cacau Show”, surrounded by tea box, kettle, spoon, tray, coffee pot, egg, orange envelopes, and “men” tiles. [frame_0009]
+
+Event 6 (Indicating/Pointing at Kettle): Description: Person 1 points with left hand at the stainless steel tea kettle on the table, drawing attention to it. [frame_0010]
+
+Event 7 (Pouring Hot Water into Mug): Description: Person 1 pours hot water from a metal kettle into the clear glass heart-design mug on the white tablecloth. [frame_0011]
+
+Event 8 (Handling Kettle and Opening Teapot): Description: Person 1 holds the silver kettle in one hand and opens a matching teapot with the other, showing interior or preparing to use it. [frame_0014]
+
+Event 9 (Full Product Layout with Sign): Description: Person 1 stands behind table where box, metal teapot, mug, hot chocolate mix packet, coffee pot, egg, and “men” letter sign are organized for display. [frame_0015]
+
+Event 10 (Stirring Dark Liquid in Mug): Description: Person 1 stirs a spoon in a dark liquid inside the clear glass mug with red/white hearts and “Cacau Show” tag on floral tablecloth. [frame_0016]
+
+Event 11 (Close-up Stirring): Description: Closer view of Person 1 stirring spoon in the dark liquid in the heart-decorated mug next to silver kettle and tea box. [frame_0017]
+
+Event 12 (Standing with Mug and Tea Box): Description: Person 1 stands behind table where the heart mug and tea box are placed, emphasizing the drink and packaging. [frame_0022]
+
+Event 13 (Placing Teapot on Wooden Board): Description: Person 1 sets a silver teapot down on a wooden board beside the heart mug on the floral-pattern white tablecloth. [frame_0023]
+
+Event 14 (Picking Up Number Card “111”): Description: Person 1, with bright orange/red nails, picks up a card displaying the number “111” from the embroidered white tablecloth. [frame_0024]
+
+Event 15 (Reaching for Mug with Tea Bag): Description: Person 1 reaches toward the clear heart-design mug containing a tea bag on the white table. [frame_0025]
+
+Event 16 (Product Display with “chá misto Quentão”): Description: Person 1 stands behind table where the heart mug, silver teapot, and box of “chá misto Quentão” are arranged prominently. [frame_0026]
+
+Event 17 (Pouring from Teapot into Mug): Description: Person 1 pours water or tea from the silver teapot into the heart mug. [frame_0027]
+
+Event 18 (Making Tea – Kitchen Context): Description: Person 1 continues preparing tea using the clear heart mug with “Cacau Show” label on floral-pattern tablecloth in a kitchen environment. [frame_0028]
+
+Event 19 (Reaching for White Box with Blue Text): Description: Person 1 reaches for and interacts with a white box with large blue text near the heart mug, metal kettle, and “chá misto Quentão” box. [frame_0032]
+
+Event 20 (Placing White Box Beside Mug): Description: Person 1 positions the white box with blue lettering beside the heart mug as part of the preparation or product arrangement. [frame_0033]
+
+Event 21 (Reaching for Silver Kettle on Counter): Description: Person 1 stands at kitchen counter, reaching for a silver kettle while the heart mug and brown “Cacau Show” packet are on the counter in front of her. [frame_0035]
+
+================================================================================
+Generated at: 2025-12-05 12:54:19
+================================================================================

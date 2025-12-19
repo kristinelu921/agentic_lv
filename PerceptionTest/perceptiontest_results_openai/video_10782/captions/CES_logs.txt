@@ -1,0 +1,30 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Woman in striped shirt): Description: Dark-skinned woman wearing a black/navy and white horizontally striped t-shirt, seen repeatedly behind a white marble kitchen counter preparing ingredients like lemon, white powder, and using cardboard cutouts.
+
+SCENES:
+Scene 1 (Marble Counter Kitchen Setup): Description: Bright kitchen with a white marble countertop, glass mixing bowl, red-and-white striped mug, lemon, various ingredient bags/boxes, black electric kettle, and cardboard cutout letters/stand (“TASTED”/“TASTY”/“STAND” variants) used as props on or near the counter. [frames 0001–0035]
+
+EVENTS:
+Event 1 (Pouring Dry/Powder Ingredients): Description: Person 1 pours a white powdery substance and a brown liquid/granules from dark red bags/containers into a clear glass bowl on the marble countertop. [frames 0001–0003, 0017, 0019]
+
+Event 2 (Handling Mug and Kettle): Description: Person 1 reaches for and uses a red-and-white striped mug, with a black electric kettle present, suggesting tea or hot drink preparation. [frames 0001, 0004, 0031, 0033]
+
+Event 3 (Juicing/Squeezing Lemons): Description: Person 1 uses a manual juicer and directly squeezes lemon halves/wedges into a glass bowl and into the red-and-white mug, repeatedly adding lemon juice to mixtures. [frames 0005–0008, 0010, 0013, 0015–0016, 0020–0023, 0035]
+
+Event 4 (Mixing in Glass Bowl): Description: Person 1 uses a spoon over the glass bowl containing white or beige/crumbly substance, combining ingredients like powder and lemon juice. [frames 0007, 0009, 0021]
+
+Event 5 (Cardboard Sign/Cutout Crafting): Description: Person 1 cuts and arranges cardboard pieces/letters to form words like “TASTED,” “TASTY,” “STAND,” and mounts them on supports as decorative props near the bowl and lemon. [frames 0012, 0014, 0018, 0023, 0026, 0027, 0030, 0034]
+
+Event 6 (Pouring from Mug into Bowl): Description: Person 1 pours liquid from the red-and-white mug into the glass bowl, likely combining tea or hot liquid with the bowl mixture. [frames 0024–0025]
+
+Event 7 (Using Tools: Knife/Scissors/Metal Object): Description: Person 1 uses a knife and scissors to cut cardboard and possibly crackers, and handles a small metal object (possibly a tool or utensil) while standing at the counter. [frames 0027–0030, 0032–0034]
+
+Event 8 (Preparing Tea Bag): Description: Person 1 opens or handles a brown cardboard tea box, uses a spoon to pick up a tea bag, suggesting preparation of tea in conjunction with the mug and kettle. [frame 0031]
+
+================================================================================
+Generated at: 2025-12-05 12:10:11
+================================================================================

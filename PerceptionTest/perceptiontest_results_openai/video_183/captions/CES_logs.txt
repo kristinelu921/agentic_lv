@@ -1,0 +1,36 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Woman in gray t-shirt making tea): Description: Adult woman wearing a gray T-shirt (and blue jeans when standing), repeatedly seen behind or sitting at a table preparing a hot drink in a lime green mug using a silver electric kettle, orange juice/creamer carton, and white container with red lid.
+
+Person 2 (Young child making tea): Description: Young child reaching up to the table, seen putting a tea bag into a green mug filled with hot water on the white floral/checkered tablecloth with kettle and red tea box spelling “CHA”.
+
+SCENES:
+Scene 1 (Indoor kitchen/dining table with floral tablecloth): Description: Indoor casual setting with a white tablecloth featuring a floral/checked pattern on a table. On the table are a silver electric kettle/large metal thermos, a lime green mug with spoon and tea bag, a red/orange juice or creamer carton, a white container with a red lid, sugar/tea box and open packets that spell “CHA”, and sometimes alphabet cookies “A H C”. The woman/child sit or stand behind the table preparing a drink. [~frame_0003 – frame_0035 seconds]
+
+EVENTS:
+Event 1 (Initial table setup): Description: Woman in gray T-shirt and blue jeans stands behind the table; on the floral tablecloth are a silver electric kettle, lime green cup with silver spoon, orange juice carton, and white container with red lid, all arranged as she is about to prepare a drink. [frame_0003 seconds]
+
+Event 2 (Woman seated at table with drink items): Description: Woman sits in front of the floral/white tablecloth with kettle, mug, and a carton of creamer/orange juice as she prepares to make a hot drink. [frame_0010 seconds]
+
+Event 3 (Stirring drink with tea bag): Description: Woman sits at the table stirring a drink in the lime green mug using a tea bag, with kettle and other drink-making items nearby. [frame_0013 seconds]
+
+Event 4 (Pouring hot water into mug): Description: Person in gray shirt stands behind the floral tablecloth pouring liquid from a silver kettle/large metal thermos into the green mug containing tea/brown liquid and spoon. [frame_0017–0021 seconds]
+
+Event 5 (Alphabet cookies appear): Description: Person sits at the table with kettle, cup with spoon, carton of milk/juice, and three alphabet cookies forming the letters A, H, and C arranged in front of them. [frame_0022 seconds]
+
+Event 6 (Pouring juice/creamer into mug): Description: Person in gray T-shirt stands behind the floral table, pouring juice or creamer from a red carton into the green mug with their left hand, with silver electric kettle and white container with red lid also on the table. [frame_0023 seconds]
+
+Event 7 (Child adds tea bag to mug): Description: Young child reaches to put a tea bag into a green mug filled with hot water on the white floral/checkered tablecloth, with silver kettle and red tea box spelling “CHA” visible. [frame_0025 seconds]
+
+Event 8 (General tea preparation seated): Description: Person sits at table with white checkered/floral tablecloth, preparing a cup of tea, handling the mug and items around it. [frame_0026 seconds]
+
+Event 9 (Stirring finished tea): Description: Person in gray shirt stirs a spoon in the green mug filled with dark brown liquid on the floral tablecloth, with silver electric kettle to the left and red/white plastic bottle plus open packet and red box spelling “CHA” to the right. [frame_0033 seconds]
+
+Event 10 (Continued stirring with sugar/CHA box): Description: Person in gray shirt continues stirring the green mug on the floral table, with kettle, a box of sugar, and letters/box spelling “CHA” arranged in front. [frame_0035 seconds]
+
+================================================================================
+Generated at: 2025-12-05 13:00:11
+================================================================================

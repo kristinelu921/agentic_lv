@@ -1,0 +1,38 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Adult with light-brown skin, seen only by arms/hands): Description: Adult person with medium-brown complexion, visible via forearms and hands only. Performs all drink-making actions at the wooden dining table (placing drink mix, opening box, pouring kettle, adding creamer/powder, stirring, discarding tea bag, capping bottle). Clothing generally short-sleeved, gender and age otherwise unclear from frames. [~frames 0006–0034]
+
+SCENES:
+Scene 1 (Dining room with wooden table and red curtains): Description: Cozy indoor dining room featuring a rectangular wooden dining table, matching wooden chairs, red curtains, and a gray/white wall. Table holds a rotating assortment of items: orange/light-orange mug, white electric kettle labeled “Pineware”/“Pikante”, boxes of Laager Rooibos tea and other drink mixes (Swiss Miss, 3‑in‑1 coffee), salt shaker on a saucer, tissue box, books (“SWAP ANY CARD”, “No Pretty Bones”, “SAMSUNG GALAXY A03S USER GUIDE”, “MY PRETTY GARDEN”, “SWAP AND SELL”, “My Prayer Book for Kids”), small bottle in a bowl/plate, yellow tennis ball or small yellow ball, zebra‑print cloth/bag, water bottle, small white trash bin, and occasionally a rice cooker in the background. Zebra-print pillow/fabric and a hanging black wire rack appear in some angles. All frames in this set occur in this same dining-room setting. [~frames 0001–0035]
+
+EVENTS:
+Event 1 (Initial table setup / static display): Description: Static shots of the wooden dining table showing tea, kettle, mug, books, ball, and other props arranged but no visible hand activity yet. Primarily establishes the dining-room environment and objects (Laager Rooibos box, kettle, orange mug, books, tennis ball). [~frames 0001–0005]
+
+Event 2 (Placing hot chocolate / drink mix on table): Description: Person 1 places a box of Swiss Miss hot chocolate (or similar drink mix) on the wooden table among the existing items (kettle, mug, small water bottle), adjusting or adding to the drink-making supplies. [~frame 0006]
+
+Event 3 (Handling/opening packet or box at table): Description: Person 1’s hand holds or opens a packet/box over the table with mug, kettle, bottle in a bowl, menu/book, and tennis ball present. This appears to be preparation for making a hot drink (either tea or coffee/chocolate) by getting a sachet/packet ready. [~frames 0007–0009]
+
+Event 4 (Reaching for and preparing kettle): Description: Person 1 reaches toward the white electric kettle on the table, positioning it to pour. This marks the transition from dry ingredients/tea bag prep to using hot water. [~frame 0010]
+
+Event 5 (Pouring hot liquid from kettle – various vessels): Description: A sequence where Person 1 pours steaming/hot liquid from the white electric kettle into different containers on or near the table: initially into a bowl, then into the orange mug, repeatedly shown from multiple angles. This includes shots where the kettle logo (“Pikante”/“Pineware”) and black stripe are visible. [~frames 0011–0019]
+
+Event 6 (Handling coffee/creamer packet with spoon): Description: Person 1 holds a spoon and a packet labeled as coffee/creamer (“Labaqa 3‑in‑1 coffee” and other creamer pack) over/near the orange mug, preparing to add powdered mix or creamer to the hot drink. [~frames 0020–0021]
+
+Event 7 (Stirring drink in mug – first stirring sequence): Description: Person 1 stirs a brown/dark liquid in the light-orange mug using a metal spoon, with Laager tea box, kettle, salt shaker on a plate, and book (“MY PRETTY GARDEN”) plus yellow tennis ball visible. This appears to be mixing the freshly prepared drink. [~frames 0022–0023]
+
+Event 8 (Reaching for mug / interacting with mug on cluttered table): Description: Person 1 reaches toward or for the orange mug filled with dark liquid while the table shows books (“SWAP AND SELL” and others), water bottle, kettle, and other props, suggesting they might be about to drink or reposition the mug. [~frames 0023–0025, 0029, 0035]
+
+Event 9 (Adding white powder/creamer to mug): Description: Person 1 pours or places a white powder (likely sugar or creamer) into the light-orange mug already containing dark brown liquid, with the kettle visible nearby. This refines the drink after initial mixing. [~frame 0026]
+
+Event 10 (Discarding tea bag into trash bin – first instance): Description: Person 1 removes a used tea bag from a mug and drops it into a white plastic trash can placed on the wooden table, with tea box, yellow ball, and other objects nearby. This indicates a completed steeping step. [~frames 0027, 0030]
+
+Event 11 (Stirring drink in mug – second stirring sequence): Description: Person 1 again stirs the dark brown liquid in the orange mug with a spoon on the wooden table laden with kettle, book(s), zebra-print cloth, yellow ball, and other items, ensuring the drink is fully mixed after added powders/creamer. [~frames 0028, 0032–0034]
+
+Event 12 (Capping bottle on table): Description: Person 1 places or tightens a white lid on a bottle on the table, near the mug, book, zebra-print fabric, and kettle. This appears to be securing a bottle, possibly after using its contents in the drink-making process. [~frame 0031]
+
+================================================================================
+Generated at: 2025-12-05 11:30:26
+================================================================================

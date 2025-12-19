@@ -1,0 +1,50 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Woman in white cardigan): Description: Woman wearing a white cardigan or white sweater over a black top/dress, often with red-painted fingernails, preparing tea and handling various table items like kettle, glass cup with hearts, tea packets, letter tiles, and egg holder. [frames 0001-0034]
+
+SCENES:
+Scene 1 (Dining table with floral white tablecloth): Description: Indoor room with a white tablecloth featuring gray/pink/red floral pattern on a dining table; items often include a box of Hikari chá misto Quentão tea, a clear glass cup with heart designs, a silver kettle/coffee pot, small metal creamer/teapot, a brown egg on a wooden holder/board sometimes with letter tiles spelling words like “men/lem”, spoon, sugar packets, tea bags, and occasional background elements like a white wall and dark cabinet or black shelf with plant. [frames 0001-0034]
+
+EVENTS:
+Event 1 (Initial table setup view): Description: Static presentation of the table setup with Hikari tea box, heart glass, metal creamer and kettle, brown egg on wooden board with tiles spelling “men”. [frame 0001]
+
+Event 2 (Person stands behind prepared table): Description: Person 1 standing behind the already arranged table, showing the overall layout of tea items, kettle, egg, and “MEN” letter holder. [frames 0002, 0007-0008]
+
+Event 3 (Holding silver metal kettle): Description: Person 1 stands behind table, holding a silver kettle/coffee pot, getting ready to use it. [frames 0003-0004]
+
+Event 4 (Pouring sugar/powder from small packet): Description: Person 1 opens a small white packet and pours white sugar or powder into a metal cup/teapot over the floral tablecloth. [frames 0005-0006, 0016, 0032]
+
+Event 5 (Pouring liquid from jug into kettle): Description: Person 1 pours liquid (likely hot water) from a large stainless-steel jug into a smaller silver kettle on the table. [frames 0009-0011]
+
+Event 6 (Pouring hot water into heart glass): Description: Person 1 pours hot water from a silver kettle into a clear glass mug with red/white hearts on the floral tablecloth. [frames 0012-0013, 0015]
+
+Event 7 (Stirring kettle with stick): Description: Person 1 stirs contents of a small silver kettle with a chopstick or stick, surrounded by tea box, glass cup, egg, and “men” tiles. [frame 0014]
+
+Event 8 (Stirring drink in glass cup): Description: Person 1 uses a stick to stir a drink in the glass cup with hearts while standing behind the table. [frames 0017-0019]
+
+Event 9 (Opening capsule): Description: Close-up of Person 1’s red-nailed hands opening a blue and white capsule above the floral tablecloth. [frame 0020]
+
+Event 10 (Placing tea bag into glass cup): Description: Person 1 removes a brown tea bag from an orange/white wrapper and places it into the clear heart glass on the lace/floral tablecloth. [frame 0021]
+
+Event 11 (Arranging letter tiles): Description: Person 1 arranges small letter tiles on the tablecloth, forming or modifying words like “men/lem”. [frames 0022, 0026-0027, 0034]
+
+Event 12 (Sitting and preparing beverage/tea): Description: Person 1 sits at the table while preparing a drink, handling tea bag packets, possibly a wallet, with glass mug, Hikari tea box, and spoon present. [frames 0023-0024]
+
+Event 13 (Placing egg on wooden egg holder): Description: Person 1 carefully positions a brown egg on a brown multi-hole egg holder, near tea items, infuser, metal teapot, and kettle. [frame 0025]
+
+Event 14 (Standing behind table with items, presenting/setup): Description: Person 1 stands behind the fully set table with tea box, clear glass mug, wooden spoon, silver kettle, using her red nails prominently; more of a presentational pose. [frame 0028]
+
+Event 15 (Holding tea packet over glass cup): Description: Close-up of Person 1’s hands holding a small tea packet over the glass cup, indicating preparation of tea. [frame 0029]
+
+Event 16 (Arranging sugar cubes on wooden board): Description: Person 1 organizes sugar cubes on a brown wooden board on the floral tablecloth, possibly as part of drink preparation. [frame 0030]
+
+Event 17 (Preparing Quentão drink): Description: Person 1 prepares a Quentão drink with Hikari tea box visible, handling tea bag and kettle near the glass. [frame 0031]
+
+Event 18 (Breakfast/tea table still life): Description: Static composition of table with tea box, glass mug, sugar packet, metal coffee pot, wooden cutting board with egg and tomatoes, and spoon against wall and dark cabinet. [frame 0033]
+
+================================================================================
+Generated at: 2025-12-05 12:17:36
+================================================================================

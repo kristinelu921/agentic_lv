@@ -1,0 +1,35 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Man with Dark Hair and Black Glasses: Description: A man with short black hair, wearing black-framed glasses, and dressed in a dark gray or gray Henley shirt or T-shirt.
+
+Bee: Description: A honeybee with a fuzzy yellow and black striped body, transparent wings, and large black eyes.
+
+Beekeeper: Description: A person inspecting or checking on beehives.
+
+Person in White Protective Suit: Description: A person wearing a white protective suit, yellow gloves, and a blue face mask, spraying a substance onto green plants.
+
+SCENES:
+Intro/Outro Sequence: Description: A dark blue background with the "SciShow" logo. [1-4, 283-293]
+Beehive Scene: Description: A close-up view of bees on a honeycomb. [5-7, 37-46, 102-105, 173-180, 182-188]
+Man Speaking: Description: A man standing in front of a blue background, gesturing with his hands. [8-11, 21-24, 56-71, 96-101, 116-138, 148-172, 189-192, 201-219, 228-233, 246-282]
+Volcanic Eruption Scene: Description: A volcanic eruption with flames and smoke. [14-19, 25-36]
+Cumbre Vieja Volcano: Description: A specific volcanic eruption at Cumbre Vieja. [26-36]
+Wildfire/Notre Dame Fire: Description: A large fire engulfing a structure or landscape. [139-146]
+Apiary Scene: Description: A grassy clearing with numerous beehives. [220-227]
+Hurricane Scene: Description: A satellite image of a hurricane. [194-198]
+Crop Spraying Scene: Description: A person spraying a substance onto green plants. [234-245]
+SciShow Tangents: Description: A graphic with the "SciShow Tangents" logo. [258-282]
+
+EVENTS:
+Beekeeper Inspecting Hives: Description: A beekeeper checking on beehives near a volcano. [72-81]
+Bees Sealing Hives: Description: Tens of thousands of bees sealing themselves into hives with sticky bee glue. [82-90]
+Bees Feeding on Honey: Description: Bees snacking on honey left inside the hives. [106-115]
+Man Discussing Bees: Description: The man speaking in front of a blue background, discussing bees and their behavior. [122-127, 152-155, 174-180]
+Man Looking Surprised: Description: The man standing in front of a blue background with a surprised expression. [191, 202, 218, 230, 246, 271]
+
+================================================================================
+Generated at: 2025-12-05 09:23:38
+================================================================================

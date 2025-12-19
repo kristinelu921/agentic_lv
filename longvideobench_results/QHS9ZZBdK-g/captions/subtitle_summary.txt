@@ -1,0 +1,378 @@
+=== SUBTITLE TRANSCRIPT ===
+
+[0s-4s]: greetings fellow Learners before we
+[2s-5s]: begin our titular tale of transfer
+[4s-7s]: learning I have a thought-provoking
+[5s-10s]: question for
+[7s-13s]: you what activity or skill was easy for
+[10s-16s]: you to pick up but not necessarily for
+[13s-18s]: anyone else for me I would say it was
+[16s-20s]: teaching and I attribute a lot of this
+[18s-22s]: to the public speaking i' had been doing
+[20s-24s]: since I was growing up by the time I was
+[22s-26s]: in 10th Grade I was speaking in front of
+[24s-28s]: thousands of people hosting events when
+[26s-30s]: I was in school studying in India and
+[28s-32s]: eventually I started hosting other
+[30s-34s]: events which you can still find on my
+[32s-36s]: channel till this day so public speaking
+[34s-39s]: is definitely a transferable skill I
+[36s-42s]: used for teaching on YouTube and so
+[39s-44s]: teaching came a little bit quick to me
+[42s-46s]: but please comment down below what your
+[44s-48s]: superpower skill is and I would love to
+[46s-50s]: know you better now this video is going
+[48s-52s]: to be divided into three passes where we
+[50s-55s]: start with an overview of transfer
+[52s-58s]: learning followed by some detailed
+[55s-60s]: example and how we would exactly solve a
+[58s-62s]: transfer learning problem and then we're
+[60s-65s]: going to code that same thing out in
+[62s-68s]: pass three of the explanation so stay
+[65s-68s]: tuned we're going to learn a
+[70s-75s]: lot this is a neural network so let's
+[73s-78s]: say that we want to train this network
+[75s-81s]: to take in a given question and produce
+[78s-84s]: an answer to do so we construct a data
+[81s-85s]: set of about 1 million questions along
+[84s-88s]: with their
+[85s-91s]: answers now during the training phase of
+[88s-94s]: the network we will pass question answer
+[91s-96s]: pairs to the model the model updates its
+[94s-99s]: parameters and we repeat this process
+[96s-100s]: until the model eventually learns to
+[99s-103s]: answer
+[100s-106s]: questions now during the inference phase
+[103s-109s]: the model can take an unseen question
+[106s-112s]: and then it can produce an answer so
+[109s-115s]: this is great now let's say that we want
+[112s-118s]: to perform another related task where we
+[115s-121s]: translate a given English sentence to a
+[118s-124s]: French sentence so to do so we will
+[121s-126s]: construct a data set of like let's say
+[124s-128s]: again 1 million English sentences with
+[126s-130s]: their French
+[128s-133s]: translations we start with an untrained
+[130s-136s]: Network and during the training phase of
+[133s-140s]: the network we pass English French pairs
+[136s-142s]: to the model and update the model
+[140s-144s]: parameters now during the inference
+[142s-146s]: phase the model can take an unseen
+[144s-148s]: English sentence and then produce a
+[146s-150s]: French
+[148s-154s]: translation this is is great
+[150s-157s]: again but now one major pain Point here
+[154s-161s]: is that building data sets of this 1
+[157s-163s]: million size can be very difficult and
+[161s-166s]: if we wanted to now solve the problem of
+[163s-167s]: say translating English to Spanish this
+[166s-170s]: can be difficult because we would need
+[167s-173s]: to collect 1 million examples again from
+[170s-175s]: scratch now transfer learning helps
+[173s-177s]: mitigate this problem so let's say that
+[175s-179s]: we want to build an English Spanish
+[177s-182s]: translator we can first train the model
+[179s-184s]: on one problem like English to French
+[182s-186s]: and then we can fine-tune this model on
+[184s-189s]: the problem we want to solve which is
+[186s-191s]: English to Spanish in this way knowledge
+[189s-195s]: can be transferred using a model trained
+[191s-197s]: on one problem as a starting point and
+[195s-201s]: hence we don't need as much English to
+[197s-203s]: Spanish data for the model to actually
+[201s-205s]: learn quiz
+[203s-208s]: [Music]
+[205s-210s]: time have you been paying attention
+[208s-214s]: let's quiz you to find out what is the
+[210s-217s]: benefit of transfer learning a it
+[214s-221s]: reduces the need for computational
+[217s-224s]: resources B it overcomes data
+[221s-229s]: limitations C it enhances model
+[224s-230s]: interpretability or d none of the above
+[229s-233s]: please comment your answer down below
+[230s-235s]: and let's have a discussion if you think
+[233s-237s]: I deserve and you love learning please
+[235s-239s]: do consider hitting that like button
+[237s-240s]: because it will help me a lot that's
+[239s-243s]: that's going to do it for pass one in
+[240s-247s]: quiz time for now but keep paying
+[243s-247s]: attention because I will be back to quiz
+[248s-253s]: you let's illustrate transfer learning
+[251s-256s]: by teaching a model to perform an NLP
+[253s-258s]: task which is question answering in the
+[256s-260s]: simplest form of question answering the
+[258s-263s]: network is given a context and a
+[260s-266s]: question and the output answer can be
+[263s-268s]: extracted from the context so the output
+[266s-270s]: is essentially just going to be two
+[268s-273s]: numbers the first number is going to be
+[270s-275s]: the index of the start position and the
+[273s-278s]: second number is going to be the index
+[275s-281s]: of the end position for this type of
+[278s-283s]: network we will use Bert with transfer
+[281s-286s]: learning for details on the architecture
+[283s-289s]: of Bert you can check out this video and
+[286s-292s]: for now just know that Bert is a stack
+[289s-293s]: of the encoder part of the Transformer
+[292s-297s]: neural
+[293s-300s]: network and it is trained in two phases
+[297s-304s]: we have a pre-training phase and a fine
+[300s-307s]: tuning phase so let's talk about each of
+[304s-309s]: these so during the pre-training phase
+[307s-311s]: we will take a dumb Network and we'll
+[309s-315s]: train it on two problems Mass language
+[311s-317s]: modeling and next sentence prediction so
+[315s-320s]: in Mass language modeling the model will
+[317s-323s]: take in a mask input and determine what
+[320s-325s]: those masks are in next sentence
+[323s-327s]: prediction the model will take in two
+[325s-330s]: sentences and determine whether the
+[327s-333s]: second sentence logically follows the
+[330s-337s]: first and once it is trained on these
+[333s-340s]: two problems The Bert model is set to be
+[337s-341s]: pre-trained now you as a user don't
+[340s-343s]: usually need to pre-train a model
+[341s-346s]: yourself and these models can be
+[343s-348s]: downloaded online and then fine tuned
+[346s-350s]: for your use
+[348s-353s]: case during the fine-tuning phase we
+[350s-356s]: will take this pre-train network and
+[353s-358s]: train it further on question answering
+[356s-361s]: so the data set would have a question
+[358s-363s]: plus context we concatenate these
+[361s-365s]: together this stream of text is then
+[363s-369s]: broken down into individual units called
+[365s-372s]: a token we then pass these tokens into
+[369s-374s]: Bert and in code we're going to use a
+[372s-377s]: version of Bert called distill Bert that
+[374s-380s]: converts each token into a
+[377s-383s]: 768 dimensional
+[380s-386s]: embedding when I say embedding they are
+[383s-389s]: basically vectors that is a set of 768
+[386s-393s]: numbers that represent the meaning of a
+[389s-396s]: word now each of these 384 tokens are
+[393s-398s]: then mapped into a two-dimensional
+[396s-400s]: Vector now the first number will
+[398s-403s]: determine the probability that this
+[400s-405s]: token is the start token of the answer
+[403s-408s]: and the second number determines the
+[405s-411s]: probability that this token is the end
+[408s-414s]: token of the answer so they are numbers
+[411s-416s]: between 0o and
+[414s-420s]: one and we have
+[416s-423s]: 384 of these two-dimensional vectors
+[420s-425s]: we can then take the maximum values
+[423s-428s]: across these columns to get the start
+[425s-430s]: position and end
+[428s-433s]: position and there's a little bit of
+[430s-436s]: postprocessing to handle some edge cases
+[433s-439s]: overall the big picture here is birch
+[436s-442s]: requires substantially less question
+[439s-444s]: answer data than if we had trained a
+[442s-448s]: model from
+[444s-449s]: scratch squeeze
+[448s-451s]: time
+[449s-454s]: it's that time of video again have you
+[451s-456s]: been paying attention let's quiz you to
+[454s-459s]: find out which of the following
+[456s-464s]: architectures can make use of transfer
+[459s-469s]: learning a Bert b
+[464s-471s]: GPT C feed forward neural networks or D
+[469s-474s]: all of the
+[471s-476s]: above comment your answer down below and
+[474s-477s]: let's have a discussion that's going to
+[476s-480s]: do it for quiz time for now but keep
+[477s-482s]: paying attention because I will be back
+[480s-482s]: to quiz
+[484s-489s]: you in this pass we are going to
+[486s-491s]: fine-tune Bert on the question answering
+[489s-493s]: data set this notebook we describe a few
+[491s-495s]: processes the first is loading up the
+[493s-497s]: training data then we're going to have
+[495s-499s]: to pre-process that training data so
+[497s-502s]: that it can be fed to a model then
+[499s-504s]: loading and training of the model itself
+[502s-507s]: and then some postprocessing to be able
+[504s-509s]: to interpret the results from the model
+[507s-512s]: and then performance evaluation so let's
+[509s-514s]: go through each starting with just
+[512s-516s]: loading the data set in this case we're
+[514s-518s]: going to use Squad version one which
+[516s-521s]: means that the answers will always be
+[518s-523s]: present within the context that is
+[521s-525s]: provided so as to simplify the process
+[523s-527s]: we're going to use distilled Bert and
+[525s-529s]: the batch size is 16 which means that we
+[527s-532s]: can pass 16 examples to the network all
+[529s-535s]: in parallel and we can get 16 results in
+[532s-538s]: parallel this data set has 87,000
+[535s-540s]: training examples and 10,000 test
+[538s-542s]: examples and so this shows that we only
+[540s-544s]: need so many examples to actually
+[542s-545s]: fine-tune our model instead of the
+[544s-548s]: millions that we would potentially need
+[545s-550s]: if training from scratch and here is a
+[548s-553s]: record of how exactly that training data
+[550s-556s]: looks the important part is the context
+[553s-558s]: the question and then the answer where
+[556s-561s]: the answer is we can see that the text
+[558s-563s]: that the answer respond corresponds to
+[561s-566s]: and this text is directly present within
+[563s-569s]: the context itself so they consider to
+[566s-572s]: be unscriptural doctrines that is
+[569s-575s]: present right over here and then its
+[572s-577s]: starting position is also given over
+[575s-579s]: here which is the position of they in
+[577s-581s]: this case step one of loading the data
+[579s-583s]: set is complete now we want to go to
+[581s-585s]: step two of actually pre-processing the
+[583s-589s]: training data so first thing we want to
+[585s-591s]: do is concatenate the question and the
+[589s-595s]: context and then we will break that text
+[591s-597s]: down into individual tokens via an auto
+[595s-600s]: tokenizer so you could see that here
+[597s-602s]: this is the question this is the context
+[600s-606s]: we have broken it down into individual
+[602s-609s]: tokens and then we have padded it using
+[606s-611s]: a padding token this is required because
+[609s-613s]: we want some fix size inputs
+[611s-616s]: mathematical inputs to be passed into
+[613s-618s]: the model at a given time and then we
+[616s-620s]: also want to fetch the start position
+[618s-621s]: this will indicate the index of the
+[620s-623s]: start of the answer and then the index
+[621s-625s]: of the end of the answer because it's
+[623s-630s]: already present in the context so for
+[625s-632s]: example 33 to 39 for this fifth example
+[630s-635s]: right over here which is the same one
+[632s-638s]: right over here it just basically says
+[635s-640s]: that I think a golden statue of the
+[638s-644s]: Virgin Mary answers this question and
+[640s-647s]: this a golden I think this is the 33rd
+[644s-651s]: token whereas this is the 39th
+[647s-654s]: token so how do we go from this to
+[651s-657s]: creating this tokenized version plus
+[654s-659s]: padding plus you know getting the start
+[657s-663s]: and end positions right over here of the
+[659s-665s]: answer well we have a function that does
+[663s-666s]: all of that right over here which is
+[665s-669s]: going to be called prepare training
+[666s-670s]: features so we were able to load the
+[669s-674s]: data set and we are now able to
+[670s-677s]: pre-process our input data and our
+[674s-680s]: output data now we need to load and
+[677s-682s]: fine-tune our model and this here is the
+[680s-685s]: architecture so what happens here is we
+[682s-689s]: now have the input tokens which were the
+[685s-691s]: 384 tokens each of those tokens is is
+[689s-694s]: going to be mapped to a
+[691s-697s]: 768 dimensional embedding Vector
+[694s-699s]: position embedding allows the tokens to
+[697s-702s]: encode positional information because
+[699s-704s]: their position matters layer Norm is
+[702s-707s]: going to help stabilize training Dropout
+[704s-710s]: is going to act as a regularizer to
+[707s-712s]: prevent or mitigate overfitting then we
+[710s-716s]: have the Transformer and this consists
+[712s-718s]: of six encoder Transformer blocks
+[716s-720s]: because this is Burt and with the
+[718s-723s]: encoder Transformer it's going to
+[720s-725s]: perform a series of attention operations
+[723s-728s]: in order to better encapsulate the
+[725s-729s]: meaning of every single token and that's
+[728s-732s]: why the output of every single token is
+[729s-734s]: going to be 768 Dimensions better
+[732s-736s]: encapsulating meaning if you want to get
+[734s-739s]: an idea of exactly how every single
+[736s-741s]: component works I highly recommend you
+[739s-743s]: take a look at the Transformers from
+[741s-747s]: scratch playlist now we going to have
+[743s-749s]: 384 tokens and each of those is going to
+[747s-752s]: be mapped to a two dimensional output
+[749s-754s]: which indicates the probability of start
+[752s-757s]: index and the probability that this
+[754s-758s]: token is the end index so that's the
+[757s-761s]: model that we're dealing with and we can
+[758s-762s]: actually start the training process
+[761s-765s]: fairly
+[762s-767s]: easily so we've loaded the data set we
+[765s-770s]: have pre-processed the data we now have
+[767s-772s]: trained the model and now let's actually
+[770s-775s]: look at post-processing and prediction
+[772s-777s]: of the model itself so this code over
+[775s-780s]: here is going to take a batch of
+[777s-782s]: examples and generate some predictions
+[780s-785s]: now this is going to be a list of 384
+[782s-788s]: tokens which indicates the probabilities
+[785s-790s]: of it each being the start index and
+[788s-793s]: another 384 token list of it being the
+[790s-796s]: end index you could see and it also has
+[793s-798s]: a batch size because we're passing 16
+[796s-800s]: examples at a time but we really only
+[798s-802s]: need the position like the true position
+[800s-804s]: for every single column we can actually
+[802s-806s]: just take like the maximum value over
+[804s-809s]: here so that means that for example this
+[806s-812s]: is going to be a list of 16 examples in
+[809s-815s]: the batch so for the first example token
+[812s-818s]: 46 is the start and then it ends at
+[815s-820s]: token 47 that's the answer then the
+[818s-823s]: second example the answer starts at
+[820s-825s]: token 57 and ends at token 58 for the
+[823s-829s]: third example the answer starts at token
+[825s-831s]: 78 and ends at token 81 and so on and so
+[829s-833s]: now that we've done the load data set
+[831s-836s]: the pre-processing the model training
+[833s-838s]: the postprocessing we can now do some
+[836s-840s]: Hardy evaluation because we had our
+[838s-843s]: evaluation ation set of about 10,000
+[840s-845s]: examples and we could see how much there
+[843s-849s]: was an exact match to the actual answers
+[845s-852s]: generated by the model and the answers
+[849s-855s]: that are actually true and we can also
+[852s-856s]: generate some other evaluation metrics
+[855s-862s]: and once done you can push your
+[856s-862s]: fine-tune model to hugging face Hub quiz
+[863s-869s]: time all right this is going to be a fun
+[866s-874s]: one what is the primary advantage of
+[869s-876s]: using disle Bert over Bert a disle Bert
+[874s-881s]: is larger and more
+[876s-883s]: powerful B distill Bert provides better
+[881s-886s]: interpretability C distill Bert is
+[883s-890s]: faster and has a smaller memory
+[886s-892s]: footprint or D disal BT has a higher
+[890s-894s]: capacity for model
+[892s-897s]: complexity comment your answer down
+[894s-899s]: below and let's have a discussion and if
+[897s-901s]: you think I do deserve it please do
+[899s-903s]: consider giving this video a like
+[901s-904s]: because it'll help me out a lot now
+[903s-906s]: that's going to do for quiz time and
+[904s-911s]: pass three of the explanation of the
+[906s-914s]: video but before we go let's generate a
+[911s-916s]: [Music]
+[914s-919s]: summary transfer learning involves
+[916s-922s]: pre-training a model on a general task
+[919s-925s]: then further fine-tuning the model on a
+[922s-929s]: specific task this way we don't need as
+[925s-931s]: much task specific data now Bert uses
+[929s-934s]: transfer learning by pre-training on
+[931s-937s]: mass language modeling that is given a
+[934s-940s]: MK input determine the masks and next
+[937s-942s]: sentence prediction that is given two
+[940s-945s]: sentences determine if the second
+[942s-948s]: sentence logically follows the first and
+[945s-951s]: we can use less data to fine-tune on
+[948s-953s]: other NLP tasks like question answering
+[951s-955s]: and that's all we have for today the
+[953s-957s]: links to the code and all the resources
+[955s-959s]: will be provided in the description down
+[957s-962s]: below so do check it out if you want to
+[959s-965s]: know more about how Bert works I highly
+[962s-968s]: suggest you check out this video right
+[965s-972s]: over here and you can watch the rest of
+[968s-974s]: the NLP playlist as well thank you all
+[972s-976s]: so much for watching if you do think I
+[974s-979s]: deserve it please do give this video a
+[976s-983s]: like thank you and I will see you in the
+[979s-983s]: next one bye-bye

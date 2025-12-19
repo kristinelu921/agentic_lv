@@ -1,0 +1,25 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+News Anchor: A middle-aged man with short gray hair, wearing a dark blue suit jacket and a white shirt.
+Man in Yellow Hard Hat: A man wearing a yellow hard hat, often being escorted or assisted by others, sometimes wearing a tan or white jacket.
+Rescue Workers: People wearing orange or green jackets, sometimes with reflective strips, assisting or escorting the man in the yellow hard hat.
+Emergency Responders: Individuals in uniforms, hard hats, and high-visibility vests responding to an incident.
+
+SCENES:
+News Studio: A television news studio with numerous screens on the wall behind the news anchor. [1-13]
+Rescue Scene: A scene where the man in the yellow hard hat is being escorted or assisted by others, likely at a news conference or press event. [14-38]
+Ambulance Scene: A scene showing an ambulance and other emergency vehicles with flashing lights, often with people gathered around. [39-138]
+Tunnel Scene: A scene showing the inside or outside of a tunnel, with rescue workers and emergency vehicles present. [139-478]
+
+EVENTS:
+News Anchor Presentation: The news anchor is speaking directly to the camera in the news studio. [1-13]
+Rescue Operation: The man in the yellow hard hat is being escorted or assisted by others, indicating a rescue operation is underway. [14-38]
+Ambulance Transport: Ambulances are shown transporting rescued workers, with flashing lights and people gathered around. [39-138]
+Tunnel Rescue: Rescue workers and emergency vehicles are shown responding to an incident at a tunnel, with workers being rescued. [139-478]
+
+================================================================================
+Generated at: 2025-12-05 09:28:12
+================================================================================

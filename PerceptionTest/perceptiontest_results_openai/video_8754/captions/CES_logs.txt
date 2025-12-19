@@ -1,0 +1,40 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Breakfast Preparer): Description: Adult with light skin tone (gender not clearly visible), seen only by hands and partial arm; wears a silver wristwatch in one frame and has pink-painted fingernails, interacts with breakfast items and drinkware on a wooden tray and table.
+
+SCENES:
+Scene 1 (Breakfast Tray on Wooden Table): Description: Close-up views of a wooden tray on a light brown wooden table, flanked by grey surfaces. The tray holds various breakfast and tea/coffee items such as a white mug and saucer, white teapot or electric kettle, carton of milk/cream, glass jars (sugar, tea/coffee), strawberries, pastries/hot cross buns, clotted cream, and other condiments. Actions include sprinkling powder, pouring hot water, and stirring a drink. [Approx. frames 0001–0032]
+
+EVENTS:
+Event 1 (Sprinkling Powder into Jar with Ice Cubes): Description: Person 1 sprinkles white powder from a glass jar into another glass jar containing white ice cubes on a wooden tray, with a white teapot and cup nearby. [~frame 0001]
+
+Event 2 (Hand Over Fully Set Breakfast Tray): Description: Person 1’s hand hovers above a wooden tray loaded with breakfast items (cream carton, bread, strawberries, white coffee cup and saucer, sugar jar) on the wooden table with grey surfaces on either side. [~frame 0007]
+
+Event 3 (Adjusting/Using Coffee Grinder): Description: Person 1’s hand, with pink fingernail and silver watch, holds a small block of wood to a white coffee grinder positioned on the wooden table. [~frame 0010]
+
+Event 4 (Coffee/Tea Station Overview with White Pot): Description: A white coffee pot is on or above the wooden table next to the tray containing cream carton, sugar container, jar of used tea bags, used teacup, strawberries, and hot cross buns packet, suggesting setup or cleanup of a tea/coffee service. [~frame 0011]
+
+Event 5 (Pouring Liquid from Pitcher into Mug): Description: Person 1 pours liquid from a white pitcher into a white mug on a saucer that sits on the breakfast tray with assorted food items and condiments. [~frame 0014]
+
+Event 6 (Pouring Hot Water from Electric Kettle into Mug): Description: Person 1 pours hot water from a white electric kettle into a white mug on a saucer in the tray, which contains milk carton, tea box, sugar jar, pastries, on the wooden counter with three green stickers visible. [~frame 0015]
+
+Event 7 (Pouring Hot Water into Glass with Tea Bag): Description: Person 1 pours steaming water from a white carafe into a glass containing tea bags on the crowded wooden tray (hot cross buns, strawberries, clotted cream, measuring cup of light brown sugar, blue lid). [~frame 0016]
+
+Event 8 (Pouring Hot Water into Glass Jar with Tea Bag): Description: Person 1 pours hot water from a white electric kettle into a glass jar containing a tea bag on the wooden table. [~frame 0017]
+
+Event 9 (Pouring Water into Tea Leaf Container): Description: Person 1 pours water from a white pitcher into a glass container filled with tea leaves on the wooden table, preparing loose-leaf tea. [~frame 0018]
+
+Event 10 (Stirring Prepared Tea/Coffee – Close View): Description: Person 1 stirs a spoon in a white mug filled with creamy beige liquid (tea or coffee) on a saucer on the breakfast tray with milk carton, sugar jar, tea bag container, croissants, strawberries, and white electric kettle visible. [~frame 0028]
+
+Event 11 (Stirring Prepared Drink – Alternate View): Description: Person 1 stirs a cup of coffee/tea with a spoon on a white saucer, surrounded by breakfast items and condiments on the tray. [~frame 0029]
+
+Event 12 (Tea Preparation with Teapot): Description: Person 1 prepares tea using a white teapot, a cup of tea, carton of milk, and other ingredients on the wooden tray. [~frame 0031]
+
+Event 13 (Reaching Over Tea Setup): Description: Person 1 reaches their hand over the table toward the wooden tray containing a cup of tea, milk carton, bag of hot cross buns, and other tea-making items, next to a white teapot and sugar container. [~frame 0032]
+
+================================================================================
+Generated at: 2025-12-05 13:05:31
+================================================================================

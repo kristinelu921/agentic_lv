@@ -1,0 +1,38 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Man with Maroon Hoodie: Description: A young man with short brown hair, wearing a maroon hoodie over a blue or purple shirt and black-framed glasses.
+Healthcare Worker: Description: A person wearing a blue hazmat suit, yellow helmet, face mask, and protective face shield.
+Scientists: Description: People wearing white lab coats and protective eyewear working in a modern laboratory.
+
+SCENES:
+Intro: Description: A stylized logo and intro sequence for SciShow. [1-3]
+Man Speaking in Front of Yellow Background: Description: A man with a maroon hoodie speaking in front of a yellow background with a grid pattern. [4-13, 22-46, 52-63, 70-76, 79-88, 90-96, 98-101, 103-113, 116-119, 121-126, 128-139, 141-142, 152-163, 165-168, 170-176, 178-184, 186-189, 191-198, 201-212, 221-240, 242-256, 258-270, 272-280, 282-288, 290-298, 300-305, 329-344, 346-356, 369-384, 386-392, 394-398, 401-414, 429-444, 446-456, 466-491]
+Healthcare Workers Testing Patients: Description: Healthcare workers in protective gear testing patients in a medical facility. [14-21]
+Scientists Working in Laboratory: Description: Scientists wearing lab coats and safety goggles working in a modern laboratory. [47-51]
+CDC 2019-nCoV RT-PCR Test Kit: Description: Images of the CDC 2019-nCoV RT-PCR Diagnostic Panel Kit. [64-69]
+RT-LAMP Method Diagram: Description: Diagrams illustrating the RT-LAMP method, a molecular biology technique. [143-151]
+Cas9 Molecular Tool Diagram: Description: Diagrams illustrating the Cas9 molecular tool used in gene editing. [213-220]
+Antibody Molecules: Description: Illustrations of antibody molecules in a jar. [306-320]
+ELISA: Description: A graphic representation of ELISA. [415-428]
+Pregnancy Test and Blood Sample: Description: Images of a pregnancy test and a finger being pricked for a blood sample. [356-368]
+Quote About COVID-19: Description: A quote about COVID-19 diagnosis on a dark brown background. [457-465]
+Patreon and SciShow Logo: Description: A man speaking in front of a yellow background with a Patreon link and SciShow logo. [493-505]
+Outro: Description: Credits and logos for SciShow and Complexly. [506-515]
+
+EVENTS:
+Man Holding Solar Panel: Description: The man with a maroon hoodie holding a blue solar panel. [4]
+Man Gesturing While Speaking: Description: The man with a maroon hoodie gesturing with his hands as if speaking or explaining something. [5-13, 22-46, 52-63, 70-76, 79-88, 90-96, 98-101, 103-113, 116-119, 121-126, 128-139, 141-142, 152-163, 165-168, 170-176, 178-184, 186-189, 191-198, 201-212, 221-240, 242-256, 258-270, 272-280, 282-288, 290-298, 300-305, 329-344, 346-356, 369-384, 386-392, 394-398, 401-414, 429-444, 446-456, 466-491]
+Healthcare Workers Administering Tests: Description: Healthcare workers administering COVID-19 tests to patients. [14-21]
+Scientists Working: Description: Scientists working intently in a laboratory. [47-51]
+Discussion of LAMP, CRISPR, and Immunoassays: Description: The man discussing the concepts of LAMP, CRISPR, and Immunoassays. [70-76, 79-88, 90-96, 98-101, 103-113, 116-119, 121-126, 128-139, 141-142, 152-163, 165-168, 170-176, 178-184, 186-189, 191-198, 201-212, 221-240, 242-256, 258-270, 272-280, 282-288, 290-298, 300-305, 329-344, 346-356, 369-384, 386-392, 394-398, 401-414, 429-444, 446-456, 466-491]
+Explanation of RT-PCR and Isothermal Amplification: Description: The man explaining RT-PCR and isothermal amplification. [83-88, 90-96, 98, 122-133]
+Discussion of CRISPR and Immunoassays: Description: The man discussing CRISPR and immunoassays. [224-227, 289-298]
+Explanation of Antibodies and Immunoassays: Description: The man explaining antibodies and immunoassays. [289-298, 329-344, 346-356]
+Quote About Future COVID-19 Diagnosis: Description: A quote about future COVID-19 diagnosis capabilities. [457-465]
+
+================================================================================
+Generated at: 2025-12-05 09:23:00
+================================================================================

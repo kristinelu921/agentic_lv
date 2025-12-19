@@ -1,0 +1,20 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Yogesh Singh Rawat (Middle-aged Man with Dark Hair and Goatee): Description: A man with dark hair and a goatee, wearing a gray blazer over a black shirt and dark-framed glasses.
+
+SCENES:
+Scene 1 (Library/Study Setting) : Description: A large white bookshelf filled with books of various colors and sizes. [1-15]
+Scene 2 (Presentation Setting) : Description: A man standing in front of a white background, giving a presentation. [16-1766]
+
+EVENTS:
+Event 1 (Presentation of Title Slide): Description: The title slide of a presentation titled "Spatio-temporal learning with limited labels" by Yogesh S Rawat is displayed. [16]
+Event 2 (Introduction to Presentation): Description: The presentation slide titled "Outline" is displayed, featuring the logos of "UCF Center for Research in Computer Vision" and "ECCV Tel Aviv 2022". [17-40]
+Event 3 (Discussion of Spatio-Temporal Learning): Description: The man is giving a presentation on spatio-temporal learning, discussing various concepts and showing images and diagrams. [41-1766]
+Event 4 (Conclusion and Q&A): Description: The presentation concludes with a "Thank You!" message and a "Questions?" section. [1758-1766]
+
+================================================================================
+Generated at: 2025-12-05 09:27:03
+================================================================================

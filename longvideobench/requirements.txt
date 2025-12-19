@@ -1,0 +1,17 @@
+# LongVideoBench Pipeline Requirements
+# Install base requirements first: pip install -r ../scripts/requirements.txt
+
+# Additional packages for LongVideoBench (if any specific needs arise)
+# Currently uses the same dependencies as the base pipeline
+
+# Core dependencies (from ../scripts/requirements.txt):
+# - together
+# - openai
+# - anthropic
+# - numpy
+# - Pillow
+# - requests
+
+# System requirements:
+# - ffmpeg (for frame extraction): sudo apt-get install ffmpeg
+# - Python 3.8+

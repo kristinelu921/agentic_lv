@@ -1,0 +1,28 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Young Woman 1 (Yunah): Description: Young woman with long black hair and pale skin
+Young Woman 2 (Minju): Description: Young woman with long dark hair and a white top
+Young Woman 3 (WONHEE): Description: Young woman with short dark hair and bangs, wearing various outfits
+Young Woman 4 (IROHA): Description: Young woman with long black hair and bangs, wearing a white top and a delicate necklace
+K-pop Group Members: Description: Five young women with long black hair, dressed in various pink and white outfits, performing choreographed dance routines
+
+SCENES:
+Scene 1 (Introduction): Description: Pink background with a small video of a woman in the center, a microphone graphic, and Korean text in the top-right corner [1-10]
+Scene 2 (Individual Shots): Description: Close-up shots of individual K-pop group members [2-8]
+Scene 3 (Group Performance): Description: Five young women performing a choreographed dance routine on a stage with a pink and purple background [11-30]
+Scene 4 (Stage Performance with Screens): Description: K-pop group performing on a stage with large screens displaying animated graphics and colorful designs [26-48, 77-93, 121-130, 135-136]
+Scene 5 (Simple Background Performance): Description: Young women performing on a stage with a simple purple or pink background [17-25, 45-47, 53-58, 65-69, 103-106, 112-113, 117-120, 138-139, 172-181]
+Scene 6 (Circular Stage Performance): Description: K-pop group performing a choreographed dance routine on a circular stage with a pink and purple background [48-51, 59-64, 70-72, 99-102, 114-116, 121, 143-144]
+Scene 7 (Heart-Shaped Background): Description: K-pop group performing on a stage with a large heart-shaped screen or background [49, 51, 110, 141]
+
+EVENTS:
+Event 1 (Introduction to K-pop Group): Description: Introduction to the K-pop group with individual shots and a group performance [1-30]
+Event 2 (Choreographed Dance Routine): Description: K-pop group performing a choreographed dance routine on a stage with various backgrounds [31-181]
+Event 3 (Individual Performances): Description: Individual K-pop group members performing solo or in small groups on a stage [17-25, 45-47, 53-58, 65-69, 103-106, 112-113, 117-120, 138-139, 172-181]
+
+================================================================================
+Generated at: 2025-12-05 09:24:46
+================================================================================

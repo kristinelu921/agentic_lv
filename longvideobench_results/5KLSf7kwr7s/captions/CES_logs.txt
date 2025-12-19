@@ -1,0 +1,32 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Man with dark hair and green shirt: Description: A young man with short, dark hair, wearing a dark green shirt, appearing in various scenes throughout the video.
+Man with red shirt and black cap: Description: A young man wearing a red T-shirt and a black cap, seen skateboarding and walking in different locations.
+Man with white shirt: Description: A man wearing a white shirt, appearing in various scenes, sometimes with a red backpack.
+Woman with blonde hair: Description: A young woman with long blonde hair, seen in a cafe working on a laptop and walking in a town.
+Man with blue shirt and lanyard: Description: A man wearing a light blue shirt and a blue lanyard, seen talking and gesturing in front of various backgrounds.
+
+SCENES:
+Mountainous Landscape: Description: A breathtaking mountainous landscape with lush greenery and clouds. [1-15, 197-215, 348-364]
+City Street: Description: A busy city street with trees, buildings, and cars. [29-91]
+Coffee Shop: Description: A cozy outdoor cafe with green chairs and tables. [92-105, 244-254]
+Coffee Farm: Description: A coffee farm or processing facility with large wooden bins filled with coffee beans. [304-316]
+Warehouse: Description: A dimly lit warehouse filled with stacked bags, possibly containing grains or other commodities. [324-334]
+Airport: Description: An airport terminal with people walking and airplanes on the tarmac. [415-423, 475-480]
+Airplane: Description: The interior of a commercial airliner with passengers seated and standing. [421-423, 474-476]
+Rock Formation: Description: A large rock formation with a winding staircase and a tower at the top. [442-446, 454-455]
+Lake and Town: Description: A serene lake surrounded by lush greenery and mountains, with a town or village on its shore. [447-453, 458-460]
+Guatape Town: Description: A colorful town with cobblestone streets, multi-story houses, and hanging flower pots. [168-185]
+
+EVENTS:
+Skateboarding: Description: The man with dark hair and green shirt is seen skateboarding on various streets and sidewalks. [35-75]
+Coffee Tasting: Description: People are seen examining and touching coffee beans in large wooden trays at a coffee farm. [304-316]
+Airport Procedures: Description: Women in Avianca uniforms are seen working at an airport, handling boarding passes and passports. [415-419]
+Plane Departure: Description: Passengers are seen walking down the aisle of an airplane and exiting onto the tarmac. [421-423, 475-480]
+
+================================================================================
+Generated at: 2025-12-05 09:21:12
+================================================================================

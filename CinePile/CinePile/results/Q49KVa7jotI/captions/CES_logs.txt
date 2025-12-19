@@ -1,0 +1,29 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Man with Short Brown Hair: Description: Wearing a black jacket or coat, sometimes over a blue shirt.
+Woman with Blonde Hair: Description: Wearing a white or light-colored top or jacket, sometimes with a beige or tan jacket.
+
+SCENES:
+Scene 1 (Dark Studio or Room) : Description: A dimly lit room or studio with various lighting setups and backgrounds. [frames/frame_0003 - frame_0004]
+Scene 2 (Large White House) : Description: A large, white, two-story house with many windows, surrounded by bushes and a green lawn. [frames/frame_0005 - frame_0006]
+Scene 3 (Outdoor Night Scene) : Description: Outdoor setting at night with a starry sky, possibly near a house or building. [frames/frame_0030 - frame_0033]
+Scene 4 (Dimly Lit Room or Building) : Description: A dark or dimly lit room or building, sometimes with a curtain or drapes. [frames/frame_0007 - frame_0029]
+Scene 5 (House or Building Exterior) : Description: Exterior of a house or building, sometimes with a porch or steps. [frames/frame_0059 - frame_0061]
+Scene 6 (Brick House or Patio) : Description: A brick house or patio with a couch or steps, sometimes with large windows. [frames/frame_0068 - frame_0071]
+Scene 7 (Indoor Setting with Large Windows) : Description: An indoor setting with large windows, sometimes with yellow curtains or lighting. [frames/frame_0075 - frame_0087]
+Scene 8 (Outdoor Setting at Night) : Description: An outdoor setting at night, sometimes near a house or building. [frames/frame_0099- frame/0105]
+Scene 9 (Fandango MovieClips Advertisement) : Description: A graphic advertisement for Fandango MovieClips, featuring a split design with a dark and blue background. [frames/frame_0156 - frame_0165]
+
+EVENTS:
+Event 1 (Man and Woman Conversing) : Description: The man and woman are having a conversation, sometimes with concerned or shocked expressions. [frames/frame_0046 - frame_0055]
+Event 2 (Man and Woman Kissing) : Description: The man and woman are kissing or embracing each other, sometimes passionately. [frames/frame_0113 - frame_0135]
+Event 3 (Man and Woman Standing Together) : Description: The man and woman are standing together, sometimes looking at each other or something else. [frames/frame_0073 - frame_0074]
+Event 4 (Man Looking Up or Reacting) : Description: The man is looking up or reacting to something, sometimes with a shocked or concerned expression. [frames/frame_0007 - frame_0029]
+Event 5 (Woman Walking or Standing Outside) : Description: The woman is walking or standing outside, sometimes near a house or building. [frames/frame_0035 - frame_0044]
+
+================================================================================
+Generated at: 2025-11-26 10:20:37
+================================================================================

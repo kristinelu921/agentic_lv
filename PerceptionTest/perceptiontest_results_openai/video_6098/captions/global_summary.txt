@@ -1,0 +1,19 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+There’s no actual caption content included in your message—just an empty set (`[]`). I don’t have any frame-by-frame data to base a summary on.
+
+Paste or upload the caption text (even if it’s long), and I can then:
+
+- Identify the main characters  
+- Describe the setting(s)  
+- Outline the plot and structure  
+- Capture the tone/vibe  
+- Add any notable recurring details or themes  
+
+You can send it in chunks if it’s very long (e.g., multiple messages labeled “Part 1”, “Part 2”, etc.), and I’ll keep track across them and then give you a single global summary at the end.
+
+================================================================================
+Generated at: 2025-12-05 13:50:28
+================================================================================

@@ -1,0 +1,22 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+I don’t see any actual frame-by-frame captions or text content in what you provided—only an empty set: `[]`.
+
+To generate a global summary (characters, setting, plot, vibes, etc.), I need the caption data itself. You can:
+
+- Paste the caption text directly (even if it’s long), or  
+- Provide a substantial excerpt if the full file is too big, or  
+- Upload/attach the caption file if your interface allows that.
+
+Once I have the captions, I’ll read through them and produce a concise global summary covering:
+- Main characters (who appears, how they’re described/behave)  
+- Setting (time, place, context)  
+- Plot line (major events, conflicts, resolutions)  
+- Vibes/tone (e.g., comedic, tense, melancholy, documentary-like)  
+- Any notable recurring details or themes.
+
+================================================================================
+Generated at: 2025-12-05 13:50:33
+================================================================================

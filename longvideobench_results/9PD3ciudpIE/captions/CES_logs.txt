@@ -1,0 +1,31 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Tracey Rackliffe (Owner, Samanvaya Resort): A middle-aged woman with shoulder-length brown hair, wearing a gray shirt and a gold necklace.
+Diah Wahyuni (Customer Relations Officer at Samavaya Resort): A young woman with long dark hair, wearing a dark blue top and a name tag.
+Man in a yellow shirt: A man wearing a yellow shirt and a black baseball cap, seen standing at the entrance of a temple complex.
+
+SCENES:
+Sidemen Valley, East Bali: A serene landscape featuring lush greenery, majestic mountains, and rice fields. [Frames 40-44]
+Samanvaya Resort: A luxurious resort with thatched-roof buildings, a large pool, and lush greenery, surrounded by rolling hills and mountains. [Frames 35-39, 152-155, 221-222, 455-456]
+Rice Paddy Field: A serene landscape featuring rice paddies in various stages of growth, surrounded by trees and small houses. [Frames 33-34, 181-184, 231-235, 313]
+Temple Complex: A serene and ancient temple complex, adorned with intricate carvings and weathered stone structures, surrounded by lush greenery. [Frames 121-129, 138-142]
+Tropical Garden: A lush tropical garden with vibrant orange flowers, dense greenery, and thatched-roof buildings. [Frames 100, 158-160]
+Village Street: A serene tropical street scene with villagers walking and interacting. [Frames 71-73, 187-192, 337-338]
+Workshop/Studio: A dimly lit workshop or studio where artisans are working on crafts. [Frames 396-399, 402, 404-407]
+Market/Shop: A boutique or market featuring various decorative items and local crafts. [Frames 401, 413-414, 418-423]
+Massage/Spa Room: A serene spa room with a massage table and various spa equipment. [Frames 434-438]
+
+EVENTS:
+Interview with Tracey Rackliffe: Tracey is sitting in a chair on a deck with a pool and a mountainous background, discussing the resort and its surroundings. [Frames 63-65, 161-162, 214-216, 261-263, 276-283, 385-389, 443-444, 450-452]
+Tour of Samanvaya Resort: The camera showcases the resort's luxurious amenities and surroundings. [Frames 152-155, 221-222, 455-456]
+Community Outreach Program: A young woman, Diah, is leading a community outreach program, providing food and healthcare to the underprivileged. [Frames 314-323]
+Plastic for Rice Initiative: Villagers are collecting plastic waste and exchanging it for rice. [Frames 330-351, 359-370]
+Local Artisans at Work: Artisans are working on various crafts, including silversmithing and weaving. [Frames 396-399, 402, 404-407]
+Visit to Kolektif Shop: The camera showcases the Kolektif shop, featuring local crafts and artisans' work. [Frames 418-423]
+
+================================================================================
+Generated at: 2025-12-05 09:16:41
+================================================================================

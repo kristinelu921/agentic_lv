@@ -1,0 +1,45 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Woman in White Robe: Description: A shocked woman with a white robe.
+Young Boy in Tan Shirt: Description: A young boy wearing a tan shirt and red pants.
+Young Boy in Grey Shirt: Description: A young boy wearing a grey long-sleeved shirt and red shorts.
+Blonde Girl in White Dress: Description: A young blonde girl wearing a white dress.
+Woman in Blue Nightgown: Description: A woman wearing a light-blue nightgown.
+Woman with Red Hair: Description: A middle-aged woman with red hair.
+Man in Black Uniform: Description: A man wearing a black uniform and hat.
+Woman in Black Top: Description: A woman wearing a black top and white skirt.
+Young Boy in Green Plaid Shirt: Description: A young boy wearing a green plaid shirt.
+Man in Black Suit: Description: A man dressed in a black suit.
+
+SCENES:
+Dimly Lit Room: Description: A dimly lit room with a dark door. [frames/frame_0001]
+Staircase: Description: A staircase with ornate wallpaper and wooden banisters. [frames/frame_0002]
+Bedroom: Description: A bedroom with a dark wood dresser and green and white wallpaper. [frames/frame_0005]
+Hallway: Description: A hallway with floral wallpaper. [frames/frame_0009]
+Large Stone Building: Description: A large stone building with multiple windows. [frames/frame_0023]
+Garden: Description: A garden surrounded by a stone wall and large trees. [frames/frame_0032]
+Wooden Bridge: Description: A wooden bridge. [frames/frame_0044]
+Car: Description: A vintage car with a woman and a young boy inside. [frames/frame_0051]
+Waterfall: Description: A large waterfall in the background. [frames/frame_0054]
+Wooded Area: Description: A wooded area with a narrow paved road. [frames/frame_0081]
+Grassy Field: Description: A grassy field with tall grass. [frames/frame_0097]
+Movie Clips Website: Description: A website displaying movie clips. [frames/frame_0102]
+
+EVENTS:
+Woman Standing in Dimly Lit Room: Description: A shocked woman standing in a dimly lit room. [frames/frame_0001]
+Boy Climbing Staircase: Description: A young boy climbing a wooden staircase. [frames/frame_0004]
+Woman Looking at Lamp: Description: A woman looking at a lamp on a dresser. [frames/frame_0006]
+Man Standing at Doorway: Description: A man standing at the doorway of a large stone building. [frames/frame_0023]
+Woman Walking in Garden: Description: A woman walking in a garden. [frames/frame_0032]
+Woman Walking on Wooden Bridge: Description: A woman walking on a wooden bridge. [frames/frame_0044]
+Boy Sitting in Car: Description: A young boy sitting in a car. [frames/frame_0051]
+Woman and Boy in Car: Description: A woman and a young boy sitting in a vintage car. [frames/frame_0061]
+Man Running Alongside Car: Description: A man running alongside a vintage car. [frames/frame_0082]
+Man Leaning into Car: Description: A man leaning into a car. [frames/frame_0086]
+
+================================================================================
+Generated at: 2025-11-25 21:48:42
+================================================================================

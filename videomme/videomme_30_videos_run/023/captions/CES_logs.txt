@@ -1,0 +1,32 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Macrophage: Description: A type of white blood cell that engulfs and eliminates foreign entities.
+Bacterium: Description: A green, rod-shaped microorganism that invades the body.
+
+SCENES:
+Scene 1 (Microscopic Immune Response Scene): Description: A microscopic view of macrophages engulfing foreign particles in a reddish-brown environment. [frames/0016-0018]
+Scene 2 (Close-up Immune Response Scene): Description: A close-up view of a white cell engulfing a green foreign entity. [frames/0020-0022]
+Scene 3 (Phagocytosis Scene): Description: A microscopic view of cells in the process of phagocytosis. [frames/0030-0032]
+Scene 4 (Bacterium Releasing Proteins Scene): Description: A microscopic view of a bacterium releasing yellow protein particles. [frames/0033-0039]
+Scene 5 (Macrophage Attachment Scene): Description: A microscopic view of macrophages attaching themselves to a bacterium. [frames/0040-0045]
+Scene 6 (Cell Surface Protein Interaction Scene): Description: A 3D rendering of a cell surface with special proteins interacting with objects. [frames/0047-0051]
+Scene 7 (Phagosome Formation Scene): Description: A 3D animation of a cell engulfing and locking a bacterium inside a phagosome. [frames/0052-0061]
+Scene 8 (Digestive Enzyme Scene): Description: A microscopic view of special digestive enzymes shredding a bacterium into pieces inside a cell. [frames/0064-0069]
+Scene 9 (Harmless Particles Scene): Description: A microscopic view of harmless particles being used by cells or released out of a cell. [frames/0070-0080]
+Scene 10 (Credits Scene): Description: A darkened background with white text listing credits for a project or video. [frames/0081-0084]
+
+EVENTS:
+Event 1 (Macrophage Engulfing Foreign Entity): Description: Macrophages engulfing foreign particles in a microscopic scene. [frames/0016-0018]
+Event 2 (Phagocytosis Process): Description: Cells in the process of phagocytosis, engulfing other cells or objects. [frames/0030-0032]
+Event 3 (Bacterium Releasing Proteins): Description: A bacterium releasing yellow protein particles that alert macrophages to its location. [frames/0033-0039]
+Event 4 (Macrophage Attachment): Description: Macrophages attaching themselves to a bacterium. [frames/0040-0045]
+Event 5 (Phagosome Formation): Description: A cell engulfing and locking a bacterium inside a phagosome. [frames/0052-0061]
+Event 6 (Digestive Enzyme Action): Description: Special digestive enzymes shredding a bacterium into pieces inside a cell. [frames/0064-0069]
+Event 7 (Harmless Particles Release): Description: Harmless particles being used by cells or released out of a cell. [frames/0070-0080]
+
+================================================================================
+Generated at: 2025-11-19 11:45:53
+================================================================================

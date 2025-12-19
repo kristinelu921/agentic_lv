@@ -1,0 +1,48 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Light-brown-skinned Woman in White Top): Description: Light-brown-skinned woman wearing a white top/tank and white shorts, seen from torso/arms, working at a white/beige kitchen countertop and gas stove, handling a red kettle, blue mug, glass containers, eggs, pasta, olive oil, tea/coffee items, and various packets. [frames 0001–0035]
+
+SCENES:
+Scene 1 (Bright Home Kitchen Counter and Stove): Description: Indoor kitchen with a white/beige countertop and a gas stove. A red kettle is frequently on or near the stove. The counter is cluttered with items like a glass cup, blue plastic cup/mug, bottle of extra virgin olive oil, bags of tea (e.g., “Glee/Glico”), instant noodles/pasta, carton/bag of eggs, shredded cheese, metal thermos/container, spoon, trash can/blue container. Same general camera angle around the counter/stove. [frames 0001–0035]
+
+EVENTS:
+Event 1 (Initial Kitchen Setup / Standing by Stove): Description: Person 1 stands near the gas stove and white countertop, with red kettle on stove and various food and drink items laid out, including eggs, pasta, olive oil, tea, glass cup with yellow items, blue trash can/container. General setup/establishing shots. [frames 0001, 0017, 0019, 0026, 0028]
+
+Event 2 (Card/Letter Tile Categorizing): Description: Person 1’s hand moves and categorizes small cards or tiles labeled with letters/symbols on the kitchen counter near the red kettle, glass, olive oil, bag of tea, blue container. [frames 0002, 0016]
+
+Event 3 (Opening Noodle Packet): Description: Person 1 opens a red packet of noodles (“Great”/similar) with both hands on the countertop among kettle, olive oil, SASKO pasta container, pot, blue container, spoon. [frame 0004]
+
+Event 4 (Breaking Eggs into Bowl / Egg Mixture): Description: Person 1 breaks eggs into a red bowl and later stirs an egg mixture in a glass on the counter, with kettle, pasta, eggs, spoon and other items nearby. [frames 0005, 0027]
+
+Event 5 (Pouring Hot Water from Red Kettle into Vessels): Description: Person 1 lifts and pours hot water from red kettle into various containers (clear glass, blue plastic cup) on the counter or near the stove, with olive oil, noodles, eggs, blue container, thermos, spoon, packets and letter tiles visible. [frames 0006, 0007, 0008, 0009, 0010, 0011, 0012, 0013]
+
+Event 6 (Handling / Drinking Glass of Yellow Liquid): Description: Person 1 holds or handles a glass containing a yellow liquid on the cluttered white countertop near red kettle, olive oil, eggs, blue cup. [frames 0014, 0030, 0031]
+
+Event 7 (Pouring Liquid Between Glass Containers): Description: Person 1 pours a liquid from a small glass container into a larger glass container on the counter beside red kettle, olive oil, pasta, blue container and other ingredients. [frames 0015, 0030]
+
+Event 8 (Wiping/Cleaning Counter): Description: Person 1 wipes down the kitchen countertop with a cloth while many items (red kettle, tea bag bag, glass of tea, oil, eggs, pasta, metal container, spoon, blue container) remain on the surface. [frame 0018]
+
+Event 9 (Pouring Macaroni into Electric Kettle): Description: Person 1 pours macaroni/pasta into a silver electric kettle on the countertop, next to a red tea-bag package (“Glico”), a bottle of water, and a blue mug. [frame 0020]
+
+Event 10 (Transferring Contents Between Plastic Containers): Description: Person 1 pours contents from a small clear plastic container with white lid into a larger clear plastic container labeled “Glee” on the counter among kettle, olive oil, shredded cheese, etc. [frame 0021]
+
+Event 11 (Reaching for / Using Spice Jar): Description: Person 1 reaches for or opens a plastic spice jar while standing at the counter cluttered with kettle, olive oil, pasta, eggs, blue container with plastic bag. [frames 0022, 0023]
+
+Event 12 (Pouring Dark Liquid into Blue Mug): Description: Person 1 pours a dark liquid from a metal container into a blue mug on the white countertop. [frame 0024]
+
+Event 13 (Pouring Small White Objects from Blue Cup): Description: Person 1 pours small white objects (possibly sugar/salt/beans) from a blue plastic cup onto the countertop near the red kettle and bagged food items. [frame 0025]
+
+Event 14 (Using Cloth with Blue Mug): Description: Person 1 holds a blue mug and white cloth (possibly drying/cleaning) while standing in front of stove with red kettle and ingredients (eggs, pasta, tea) on the counter. [frame 0026]
+
+Event 15 (Pouring from Bag into Glass Jar): Description: Person 1 pours a liquid or small contents from a plastic bag into a small glass jar, surrounded by kettle, olive oil, eggs, shredded cheese, blue cup holding a plastic bag. [frame 0029]
+
+Event 16 (Pouring Creamy/Beige Packet Contents into Glass): Description: Person 1 pours a creamy/beige liquid or powder from a red packet into a clear glass/beaker on the countertop, with kettle on stove, olive oil, eggs, shredded cheese, metal container, blue cup nearby. [frames 0032, 0033, 0034]
+
+Event 17 (Stirring Light-Brown Liquid in Glass): Description: Person 1 stirs a light-brown liquid in a clear glass container with a spoon on the countertop, with red kettle, olive oil, shredded cheese, blue cup and other items in front. [frames 0031, 0035]
+
+================================================================================
+Generated at: 2025-12-05 11:41:24
+================================================================================

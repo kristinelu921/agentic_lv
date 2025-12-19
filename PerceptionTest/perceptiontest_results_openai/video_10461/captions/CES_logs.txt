@@ -1,0 +1,84 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Woman in gray t-shirt making a drink): Description: Fair-skinned woman wearing a gray short-sleeved or V-neck t-shirt, seen standing and sitting at a kitchen counter/table, handling an electric kettle, green mug, packets of drink mix, sugar, milk, and stirring a beverage across multiple frames.
+
+SCENES:
+Scene 1 (Cozy brick-wall kitchen with granite counter and tablecloth): Description: Indoor kitchen with red brick wall, window, dark granite countertop, and a table or counter often covered with a white floral/embroidered tablecloth. Contains a stainless-steel electric kettle with black lid/base, a lime-green mug, cartons/boxes of drink mixes (e.g., Milo, Maxo, mate tea), a white container with a red lid, and dark brown wooden cabinets. [Frames 0001–0035]
+
+EVENTS:
+Event 1 (Kettle on counter / establishing kitchen): Description: Stainless-steel electric kettle with black lid on a dark granite countertop near a white metal chair, establishing the kitchen environment. [Frame 0001]
+
+Event 2 (Kettle on table with drink items): Description: Electric kettle placed on a white tablecloth on a granite-topped table alongside a green mug, juice carton, white container with red lid, and colorful caps, further establishing the workspace. [Frame 0002]
+
+Event 3 (Woman reaches for kettle): Description: Woman in gray t-shirt reaches toward the silver electric kettle on the dark granite countertop, beginning drink preparation. [Frame 0003]
+
+Event 4 (Preparing drink with kettle, mug, juice): Description: Woman stands at table with white marble/floral tablecloth using stainless-steel kettle, green mug, and orange juice carton as part of drink preparation. [Frame 0004]
+
+Event 5 (Opening instant coffee packet): Description: Woman in gray t-shirt opens a packet of instant coffee on a floral white tablecloth in the kitchen. [Frame 0005]
+
+Event 6 (Placing Milo box on table): Description: Woman places a red-and-green “Milo” drink mix box on the table next to the silver electric kettle. [Frame 0006]
+
+Event 7 (Reaching for creamer carton): Description: Woman reaches for a red carton of creamer near the kettle on the granite countertop with floral table runner. [Frame 0007]
+
+Event 8 (Pouring milk into white container): Description: Woman pours milk from a carton into a white cylindrical container behind the kitchen counter. [Frame 0008]
+
+Event 9 (Adding powder from orange packet to mug): Description: Woman adds white powder from an orange packet into a green mug on the kitchen counter. [Frame 0009]
+
+Event 10 (Arranging items / general prep): Description: Woman prepares a beverage at the floral-tablecloth table surrounded by kettle, green mug, and mate tea box. [Frame 0010]
+
+Event 11 (Sitting and handling red item): Description: Woman sits at table with granite surface, manipulating or unwrapping a red object in her hands. [Frame 0011]
+
+Event 12 (Seated with kettle in front): Description: Woman sits at kitchen table with kettle in front of her, in a pause between preparation steps. [Frame 0012]
+
+Event 13 (Standing at counter making hot drink): Description: Woman in gray t-shirt makes tea or another hot beverage at the kitchen counter where the electric kettle is placed. [Frame 0013]
+
+Event 14 (Seated, hands clasped among drink items): Description: Woman sits at table with white tablecloth and granite countertop, hands clasped, surrounded by kettle, green mug, white container with red lid, and Mate tea box. [Frame 0014]
+
+Event 15 (Tearing open packet while seated): Description: Woman intently tears open a packet next to the silver kettle and green mug on the floral tablecloth. [Frame 0015]
+
+Event 16 (Standing drink preparation at island): Description: Woman in gray short-sleeved shirt continues drink preparation at granite kitchen island with white floral tablecloth. [Frame 0016]
+
+Event 17 (Pouring hot water into mug – start): Description: Seated woman pours water from the silver electric kettle into the lime-green mug on the floral white tablecloth. [Frame 0017]
+
+Event 18 (Pouring hot water into mug – close view): Description: Close view of woman pouring hot water from kettle into lime-green mug on floral tablecloth. [Frame 0018]
+
+Event 19 (Pouring hot water into mug – kitchen background): Description: Woman pours hot water from stainless steel kettle into green mug on floral tablecloth, cabinets and countertop visible. [Frame 0019]
+
+Event 20 (Pouring hot water into mug – extended sequence): Description: Continued pouring of hot water from large silver electric kettle into green mug on white floral tablecloth covering granite counter. [Frame 0020]
+
+Event 21 (Pouring hot water into mug – final angle): Description: Woman in grey t-shirt pours hot water from stainless-steel kettle into green mug on kitchen counter. [Frame 0021]
+
+Event 22 (Pouring hot water near window): Description: Woman pours hot water from silver-and-black electric kettle into lime-green mug on granite countertop by window with red brick sill. [Frame 0022]
+
+Event 23 (Holding container over mug – sweetener/sugar): Description: Woman holds container of white powder (likely sugar or creamer) over mug of tea at kitchen table. [Frame 0023]
+
+Event 24 (Pouring Maxo fruit powder): Description: Woman pours red and white Maxo fruit-flavored powder packet into green cup while standing behind white table. [Frame 0024]
+
+Event 25 (Pouring white powder from cup into mug): Description: Woman pours white powder from white cup into green mug on white tablecloth. [Frame 0025]
+
+Event 26 (Pouring milk into mug): Description: Woman pours milk from white cup with red lid into green mug on white tablecloth in kitchen. [Frame 0026]
+
+Event 27 (Seated with white container): Description: Woman sits at table with kettle and white tablecloth, holding white container with red lid in her hand, likely after adding milk. [Frame 0027]
+
+Event 28 (Stirring mug while seated): Description: Woman sits at table covered with white embroidered tablecloth, stirring drink in green mug with a spoon. [Frame 0028]
+
+Event 29 (Stirring with toothpick/implement while standing): Description: Woman stands at counter stirring green mug with a small implement (toothpick) next to stainless-steel electric kettle on floral tablecloth. [Frame 0029]
+
+Event 30 (Stirring coffee at counter): Description: Woman stirs green cup of coffee with spoon at kitchen counter with floral tablecloth and silver electric kettle. [Frame 0030]
+
+Event 31 (Stirring while handling thread): Description: Woman sits at kitchen table stirring green cup with spoon while holding a thread in other hand, with kettle, orange-flavored mate mix box, and red/green object nearby. [Frame 0031]
+
+Event 32 (Stirring beside kettle and containers): Description: Woman in gray short-sleeve shirt stirs drink in green mug with spoon next to silver kettle, red-and-white container, and mate tea box on floral tablecloth. [Frame 0032]
+
+Event 33 (Stirring with various items on table): Description: Woman stirs contents of light-green mug on table with kettle, red-and-white plastic bottle, orange juice box, and three colorful gummy bears, in brick-wall kitchen. [Frame 0033]
+
+Event 34 (Stirring tea with sugar container present): Description: Woman stirs cup of tea with spoon at table with floral tablecloth, kettle, and sugar container. [Frame 0034]
+
+Event 35 (Final stirring of green mug): Description: Woman in gray t-shirt stirs green coffee mug with spoon on floral white tablecloth; kettle, red-and-white container, and orange “MAXO” box visible. [Frame 0035]
+
+================================================================================
+Generated at: 2025-12-05 12:23:04
+================================================================================

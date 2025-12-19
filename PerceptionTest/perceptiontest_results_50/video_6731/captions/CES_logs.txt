@@ -1,0 +1,17 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Dark-skinned Man in Yellow Shirt): Description: A man with dark skin wearing a yellow shirt, preparing food in a kitchen.
+
+SCENES:
+Scene 1 (Kitchen with Gray Walls and a Window): Description: A kitchen with gray walls and a window on the right side, where a red table is placed. [Frame 1-35]
+
+EVENTS:
+Event 1 (Preparing Salad): Description: A person is preparing a salad with various ingredients, including cucumber, onion, lettuce, and avocado oil, on a red table. [Frame 1-35]
+Event 2 (Pouring Liquid into Bowl): Description: A person pours a dark liquid from a green-capped bottle into a white bowl containing salad. [Frame 24-26]
+
+================================================================================
+Generated at: 2025-12-04 20:42:07
+================================================================================

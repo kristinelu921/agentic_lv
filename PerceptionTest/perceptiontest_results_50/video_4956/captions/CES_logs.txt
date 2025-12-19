@@ -1,0 +1,19 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1: Description: A person wearing different shades of pink or purple clothing, sometimes described as light pink long-sleeved shirt or light purple sweater.
+
+SCENES:
+Scene 1: Description: A kitchen with a white table, white countertop, and brown cabinets. [frame_0001 - frame_0022]
+
+EVENTS:
+Event 1: Description: Pouring water from a silver and black Tefal electric kettle into a white bowl or mug. [frame_0003, frame_0007, frame_0008, frame_0009, frame_0010, frame_0011, frame_0012]
+Event 2: Description: Interacting with objects on the white table, including a red apple, a white bowl, and a carton of milk or eggs. [frame_0001 - frame_0022]
+Event 3: Description: Handling or holding a white mug with a red apple or tomato inside or attached to it. [frame_0006, frame_0011, frame_0021, frame_0022]
+Event 4: Description: Sitting or standing at the white table, sometimes with hands resting on the table or interacting with small pieces of paper or letters. [frame_0001, frame_0006, frame_0013, frame_0015, frame_0016, frame_0017, frame_0018, frame_0019, frame_0020]
+
+================================================================================
+Generated at: 2025-12-04 10:23:56
+================================================================================

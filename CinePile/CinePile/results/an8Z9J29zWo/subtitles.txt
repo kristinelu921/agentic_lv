@@ -1,0 +1,52 @@
+<subtitle> Good morning, sir.
+<subtitle> Ah, good morning, Fairchild.
+<subtitle> Morning, Mr. Mark.
+<subtitle> Morning, Ted.
+<subtitle> Here is your tea, sir, your fresh orange juice, your dish of aspirin, and, of course, your newspaper.
+<subtitle> Fairchild, what happened to your hands?
+<subtitle> The soap in my bathroom, sir.
+<subtitle> The soap in your bathroom, Fairchild?
+<subtitle> Yes, it seems to be malfunctioning.
+<subtitle> Fairchild, it's a joke.
+<subtitle> It's trick soap.
+<subtitle> I see.
+<subtitle> Thank you, sir.
+<subtitle> You're welcome, Fairchild.
+<subtitle> Shall I throw the soap out, or will you be tricking me again with it later?
+<subtitle> Blimey, questions this early in the morning.
+<subtitle> Trick soap out or in?
+<subtitle> Forget it, Fairchild.
+<subtitle> Yes, sir.
+<subtitle> Where's Mrs Bark?
+<subtitle> Madam awoke early.
+<subtitle> She had some phone calls to make.
+<subtitle> Ah, well, in that case, put on one of her nightgowns and come in here, would you?
+<subtitle> Sir.
+<subtitle> Oh, come on, Fairchild.
+<subtitle> I know you want it.
+<subtitle> I've seen the way you look at me.
+<subtitle> He looks a bit confused.
+<subtitle> I'm kidding, I'm kidding!
+<subtitle> Don't they ever kid each other on your planet?
+<subtitle> On my planet, sir?
+<subtitle> Yeah, I mean, don't I drive you nuts?
+<subtitle> Don't you want to pick up one of these chairs here and whack me over the head with it?
+<subtitle> Whack you, sir?
+<subtitle> I could never.
+<subtitle> I give you permission.
+<subtitle> Listen, I used to have a butler who would take my hat off all the time and hit me over the head with it.
+<subtitle> We must have gone to different butlering schools.
+<subtitle> Yeah, well, maybe.
+<subtitle> He was more than a butler, actually.
+<subtitle> He was my friend, you know?
+<subtitle> No, he was more than that, really.
+<subtitle> Yes, Hobson, I've heard you two were very close.
+<subtitle> Yeah, yeah, we were.
+<subtitle> Yeah.
+<subtitle> And you know what, Fairchild?
+<subtitle> You remind me of him.
+<subtitle> in absolutely no way whatsoever.
+<subtitle> Oh, loosen up, Virgil.
+<subtitle> I'll give you permission to enjoy your life.
+<subtitle> Thank you, sir.
+<subtitle> I shall try.

@@ -1,0 +1,11 @@
+<subtitle> If you won't speak, I can't treat you.
+<subtitle> Do you want to stay in solitary forever?
+<subtitle> Talk.
+<subtitle> Say something!
+<subtitle> Express your contempt.
+<subtitle> She's here.
+<subtitle> She's been here six weeks.
+<subtitle> She's my patient.
+<subtitle> Why?
+<subtitle> Something terrible?
+<subtitle> The boy drowned?

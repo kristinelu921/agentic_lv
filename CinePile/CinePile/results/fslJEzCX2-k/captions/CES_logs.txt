@@ -1,0 +1,27 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Man with White Shirt: Description: A man wearing a white shirt, appears in multiple scenes, sometimes seated or standing, with varying hairstyles and facial hair.
+Man with Red Shirt: Description: A man wearing a red or dark red shirt, appears in multiple scenes, sometimes holding a drink or tray, with varying hairstyles.
+Man with Dark Shirt: Description: A man wearing a dark-colored shirt, appears in multiple scenes, sometimes seated or standing, with varying hairstyles and facial hair.
+
+SCENES:
+Scene 1 (Dimly Lit Room): Description: A dimly lit room with a couch, coffee table, and fireplace, where men are gathered, socializing and playing cards. [Frame 1-13]
+Scene 2 (Kitchen): Description: A kitchen with various appliances, where a person is preparing drinks. [Frame 14-17, 21-22]
+Scene 3 (Bathroom): Description: A bathroom with a sink and faucet, where a man is standing and screaming. [Frame 20]
+Scene 4 (Living Room with Fireplace): Description: A living room with a fireplace, where men are gathered, socializing and playing cards. [Frame 39-53, 62-65]
+Scene 5 (Bar): Description: A bar with a counter, where a man is sitting and holding a drink. [Frame 67-68, 72]
+Scene 6 (Fandango MovieClips Advertisement): Description: A digital advertisement for Fandango MovieClips, featuring a split-screen design. [Frame 102-111]
+
+EVENTS:
+Event 1 (Men Socializing): Description: Men are gathered in a dimly lit living room, socializing and playing cards. [Frame 1-13, 39-53]
+Event 2 (Drink Preparation): Description: A person is preparing drinks in a kitchen. [Frame 14-17, 21-22]
+Event 3 (Man Screaming): Description: A man is standing in a bathroom, screaming. [Frame 20]
+Event 4 (Card Game): Description: Men are playing cards in a living room with a fireplace. [Frame 39-53, 62-65]
+Event 5 (Man Holding Tray): Description: A man is carrying a tray with drinks in a dimly lit living room. [Frame 44-47, 55-58]
+
+================================================================================
+Generated at: 2025-11-27 04:48:37
+================================================================================

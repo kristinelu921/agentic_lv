@@ -1,0 +1,16 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Adult in pink/black shirt and jeans): Description: Person wearing a pink long-sleeved shirt (sometimes under a black short-sleeved top) and blue jeans, seen crouching or sitting on a tiled/concrete floor, manipulating various small objects (toy truck, green/yellow object, items in mortar/ashtray, wooden board) around a cluttered setup with books, food in plastic bags, a SAPPORO-labeled box, a yellow rubber duck, and other household items.
+
+SCENES:
+Scene 1 (Cluttered tiled floor with household objects): Description: Brown tiled or concrete floor area with a low wooden board/table surrounded by assorted items: stack of books, plastic bags containing food/bread, cardboard box labeled “SAPPORO,” green fruit (lime/avocado), cement ashtray with cigarette butts, spoon, yellow rubber duck, small concrete/mortar structure, wooden box, and a large cylindrical concrete structure visible in some frames, giving an outdoor or semi-outdoor, slightly construction-like environment. [~frames 0001–0010]
+
+EVENTS:
+Event 1 (Arranging and manipulating miscellaneous objects): Description: Person 1 repeatedly interacts with the cluttered set of objects: crouching near a plywood board and toy truck, sitting among books and food bags, reaching into a stone mortar, holding up a small yellow object above the table, rubbing or moving a wooden board on the floor, placing a green/yellow object into a wooden box, positioning a yellow toy truck on a wooden board, and standing or sitting near the setup as items (books, SAPPORO box, ashtray, duck, spoon, fruit) remain central to the scene. [~frames 0001–0010]
+
+================================================================================
+Generated at: 2025-12-05 10:19:36
+================================================================================

@@ -1,0 +1,8 @@
+*.jsonl
+*.json
+*.jpg
+*.parquet
+*.mp4
+*.log
+*.tar.*
+*.csv

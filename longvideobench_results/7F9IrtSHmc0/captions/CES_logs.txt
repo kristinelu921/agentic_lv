@@ -1,0 +1,49 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Middle-aged Man with Short Brown Hair): Description: A fair-skinned, middle-aged man with short brown hair, often wearing a white button-down shirt, standing in front of a green wall adorned with various decorations, including a wooden California cutout, a blue lizard decoration, a South Carolina license plate reading "375 KEB", and a large world map.
+Person 2 (Boxers): Description: Two shirtless men with short brown hair, wearing red boxing gloves with "WINNERSIDE" or "WINNER SIDE" written on them.
+
+SCENES:
+Scene 1 (Intro Animation): Description: An animated sequence featuring a globe and the title "Geography King" in large, dark brown, italicized font with a white outline. [1-6]
+Scene 2 (Man's Office/Home): Description: A room with a green wall, featuring a large world map, a wooden California cutout, a blue lizard decoration, a South Carolina license plate, and a poster with an American flag and the words "EARTH CRISIS". [7-38, 384-410]
+Scene 3 (Map of Europe): Description: A colorful map of Europe, displaying various countries and their geographical boundaries. [39-53]
+Scene 4 (Ethnic Composition Chart): Description: A chart illustrating the ethnic composition of Ukraine, with Ukrainians making up 77.8% and Russians comprising 17.3%. [54-61]
+Scene 5 (Travel Advisory Map of Ukraine): Description: A map of Ukraine with various regions highlighted in yellow and red, indicating different travel advisories. [62-91]
+Scene 6 (Ukrainian Parliament): Description: A large, ornate parliamentary chamber with numerous formally dressed individuals, mostly men in suits, seated at curved rows of wooden desks. [92-106]
+Scene 7 (Protest/Rally): Description: A crowd of people, many waving Ukrainian flags, gathered in a city square or street. [107-112]
+Scene 8 (Traditional Ukrainian Dance): Description: A group of people dressed in traditional Ukrainian clothing performing a lively dance on a stage. [113-118]
+Scene 9 (Map of Ukrainian Dialects): Description: A map illustrating the geographical distribution of various Ukrainian dialects across different regions. [119-139]
+Scene 10 (Cityscapes of Ukraine): Description: Aerial views and cityscapes of various Ukrainian cities, including Kyiv, Kharkiv, Odesa, Dnipro, Donetsk, and Lviv. [140-189, 190-194]
+Scene 11 (Table of Largest Cities in Ukraine): Description: A table presenting a list of the largest cities or towns in Ukraine in 2021, with their corresponding rank, name, region, and population. [195-203]
+Scene 12 (Damaged Building): Description: A severely damaged, multi-story apartment building with broken windows and debris scattered around. [204-212]
+Scene 13 (Rural Cottage): Description: A rustic wooden cottage with a thatched roof, surrounded by lush greenery and vibrant red poppies. [213-221, 222-230]
+Scene 14 (Rural Landscape with Horse-Drawn Cart): Description: A man pulling a horse-drawn cart through a lush green field or a plowed field in a rural area. [231-239]
+Scene 15 (Rural Houses with Hop Plants): Description: Rustic houses with red roofs and brick or white exterior walls, surrounded by a field of tall green hop plants. [240-254]
+Scene 16 (Trade Show/Exhibition): Description: A bustling trade show or exhibition with various booths, including a prominent white and red booth with the "METINVEST" logo. [255-260]
+Scene 17 (Industrial Factory): Description: A large industrial facility with molten metal being poured into molds or vats. [261-266]
+Scene 18 (Jet Engine Display): Description: A large jet engine on display at an exhibition, with a blue wall and red carpeting. [267-271]
+Scene 19 (Industrial Complex): Description: A large industrial complex with a complex network of pipes, tanks, and structures. [272-276]
+Scene 20 (Circuit Board Examination): Description: A young man with short brown hair, wearing a red t-shirt, intently examining a small circuit board. [277-284]
+Scene 21 (Woman Presenting a Poster): Description: A young woman with long dark hair, wearing a light blue jacket, standing next to a poster board in an office or conference setting. [285-291]
+Scene 22 (Combine Harvester): Description: A large green combine harvester harvesting a vast field of golden wheat. [292-298]
+Scene 23 (Sunflower Oil): Description: A hand holding a transparent plastic bottle filled with yellow sunflower oil in a vibrant field of sunflowers. [299-306]
+Scene 24 (Bottles of Sunflower Oil): Description: Five bottles of sunflower oil arranged in a row on a white surface against a white background. [307-315]
+Scene 25 (Grassland/Landscape): Description: A vast, open grassland or landscape with patches of green and brown grass, dotted with small shrubs and trees. [316-320, 321-326, 335-343]
+Scene 26 (Mount Hoverla): Description: A majestic green mountain, Mt. Hoverla, standing tall at 2,061 meters, with a rugged rocky foreground and a serene blue sky. [327-334]
+Scene 27 (Wetland/Landscape with Autumn Foliage): Description: A serene and vibrant wetland landscape with trees displaying autumnal colors, surrounded by lush greenery and a cloudy sky. [351-359, 360-366]
+Scene 28 (River/Landscape): Description: A river winding its way through a rocky landscape, surrounded by trees and lush greenery. [367-375]
+Scene 29 (Solitary Tree on Hillside): Description: A single, vibrant green tree standing on a lush, grassy hillside, surrounded by a rustic wooden fence. [376-383]
+Scene 30 (Boxing Gym): Description: A gym or training facility with two shirtless men, likely professional boxers, standing side by side, wearing red boxing gloves. [411-423]
+
+EVENTS:
+Event 1 (Man Speaking): Description: The middle-aged man with short brown hair speaking or presenting in front of a green wall with various decorations. [7-38, 384-410]
+Event 2 (Traditional Ukrainian Dance Performance): Description: A group of people dressed in traditional Ukrainian clothing performing a lively dance on a stage. [113-118]
+Event 3 (Protest/Rally): Description: A crowd of people gathered in a city square or street, waving Ukrainian flags. [107-112]
+Event 4 (Boxers Posing): Description: Two shirtless men, likely professional boxers, standing side by side, wearing red boxing gloves, and posing for a photo. [411-423]
+
+================================================================================
+Generated at: 2025-12-05 09:17:56
+================================================================================

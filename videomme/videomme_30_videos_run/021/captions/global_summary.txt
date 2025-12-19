@@ -1,0 +1,9 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+There is no data provided. The frame-by-frame captions data is an empty list: `[]`. Therefore, it is not possible to generate a global summary as there is no content to summarize. If you provide the actual data, I can assist you with generating a summary.
+
+================================================================================
+Generated at: 2025-11-19 11:18:52
+================================================================================

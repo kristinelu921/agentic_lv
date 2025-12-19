@@ -1,0 +1,940 @@
+1
+00:00:00,000 --> 00:00:05,560
+[Music]
+
+2
+00:00:02,520 --> 00:00:08,170
+this episode was filmed on April 21st
+
+3
+00:00:05,560 --> 00:00:08,980
+2020 if we have any updates on testing
+
+4
+00:00:08,170 --> 00:00:11,260
+we will link to them in the description
+
+5
+00:00:08,980 --> 00:00:13,210
+it's always been helpful to be able to
+
+6
+00:00:11,260 --> 00:00:16,029
+test for specific ailments but during a
+
+7
+00:00:13,210 --> 00:00:17,949
+pandemic testing becomes essential
+
+8
+00:00:16,029 --> 00:00:20,109
+because it's much harder to fight a
+
+9
+00:00:17,949 --> 00:00:22,810
+disease when you don't know who has it
+
+10
+00:00:20,109 --> 00:00:25,000
+and detecting pathogens isn't as easy as
+
+11
+00:00:22,810 --> 00:00:26,890
+checking off a list of symptoms for
+
+12
+00:00:25,000 --> 00:00:29,439
+example as we noted a few weeks ago the
+
+13
+00:00:26,890 --> 00:00:32,140
+new corona virus behind kovat 19 may
+
+14
+00:00:29,439 --> 00:00:34,300
+have distinctive symptoms or it may look
+
+15
+00:00:32,140 --> 00:00:37,210
+a lot like seasonal allergies or the flu
+
+16
+00:00:34,300 --> 00:00:39,549
+or it may look like nothing at all so to
+
+17
+00:00:37,210 --> 00:00:41,679
+be sure of infections you have to run
+
+18
+00:00:39,549 --> 00:00:44,440
+some kind of tests until recently that
+
+19
+00:00:41,679 --> 00:00:46,629
+could take days in part because the test
+
+20
+00:00:44,440 --> 00:00:48,370
+itself takes several hours to run but
+
+21
+00:00:46,629 --> 00:00:50,199
+also because it is required getting
+
+22
+00:00:48,370 --> 00:00:51,789
+samples to specialized labs with
+
+23
+00:00:50,199 --> 00:00:54,549
+expensive equipment so the new wave of
+
+24
+00:00:51,789 --> 00:00:57,069
+kovat tests can be run by hospitals and
+
+25
+00:00:54,549 --> 00:00:59,319
+doctors on site and many turnaround
+
+26
+00:00:57,069 --> 00:01:00,969
+results in an hour or less and that's
+
+27
+00:00:59,319 --> 00:01:03,010
+because they take advantage of some
+
+28
+00:01:00,969 --> 00:01:05,379
+really cool molecular biology the
+
+29
+00:01:03,010 --> 00:01:07,450
+tried-and-true and somewhat slow method
+
+30
+00:01:05,379 --> 00:01:10,180
+for detecting Karuna virus is something
+
+31
+00:01:07,450 --> 00:01:13,119
+called rt-pcr if you got a covent test
+
+32
+00:01:10,180 --> 00:01:15,340
+anytime before like right now so late
+
+33
+00:01:13,119 --> 00:01:16,869
+April it was almost definitely tested
+
+34
+00:01:15,340 --> 00:01:19,780
+this way the short version is that
+
+35
+00:01:16,869 --> 00:01:21,939
+rt-pcr uses molecular tools to spot the
+
+36
+00:01:19,780 --> 00:01:24,600
+virus's genetic material lurking in your
+
+37
+00:01:21,939 --> 00:01:27,009
+bodily fluids CRT stands for reverse
+
+38
+00:01:24,600 --> 00:01:30,340
+transcriptase an enzyme that lets us
+
+39
+00:01:27,009 --> 00:01:32,409
+turn the viruses RNA genes into DNA and
+
+40
+00:01:30,340 --> 00:01:34,659
+then PCR stands for polymerase chain
+
+41
+00:01:32,409 --> 00:01:37,329
+reaction a technique that makes billions
+
+42
+00:01:34,659 --> 00:01:39,880
+of copies of that DNA so it's easier to
+
+43
+00:01:37,329 --> 00:01:41,950
+see because you know DNA molecules are
+
+44
+00:01:39,880 --> 00:01:44,259
+pretty small this whole process takes a
+
+45
+00:01:41,950 --> 00:01:46,119
+few hours because the PCR bit requires
+
+46
+00:01:44,259 --> 00:01:47,710
+lots of temperature cycles that take
+
+47
+00:01:46,119 --> 00:01:49,329
+several minutes each so you could detect
+
+48
+00:01:47,710 --> 00:01:51,670
+the virus a whole lot faster if you
+
+49
+00:01:49,329 --> 00:01:53,700
+could somehow speed up this DNA copying
+
+50
+00:01:51,670 --> 00:01:56,469
+and it turns out you can if you use
+
+51
+00:01:53,700 --> 00:01:58,719
+isothermal amplification instead you see
+
+52
+00:01:56,469 --> 00:02:01,090
+the reason PCR involves a lot of heating
+
+53
+00:01:58,719 --> 00:02:03,429
+and cooling is that it uses heat to
+
+54
+00:02:01,090 --> 00:02:05,889
+separate DNA into individual strands
+
+55
+00:02:03,429 --> 00:02:08,080
+isothermal means same temperature so
+
+56
+00:02:05,889 --> 00:02:10,479
+isothermal amplification uses DNA
+
+57
+00:02:08,080 --> 00:02:12,220
+copying enzymes that can unwind and
+
+58
+00:02:10,479 --> 00:02:14,610
+separate DNA strands all by themselves
+
+59
+00:02:12,220 --> 00:02:16,560
+no heat cycling
+
+60
+00:02:14,610 --> 00:02:19,050
+so the most common variety of this
+
+61
+00:02:16,560 --> 00:02:21,600
+method called lamp also adds several
+
+62
+00:02:19,050 --> 00:02:24,360
+special primers which stick to each
+
+63
+00:02:21,600 --> 00:02:26,790
+other these warp the DNA into weird
+
+64
+00:02:24,360 --> 00:02:28,950
+dumbbell shapes and that creates open
+
+65
+00:02:26,790 --> 00:02:30,780
+starting points for the enzymes that
+
+66
+00:02:28,950 --> 00:02:32,310
+actually do the copying to latch on to
+
+67
+00:02:30,780 --> 00:02:33,900
+tests relying on this kind of
+
+68
+00:02:32,310 --> 00:02:36,930
+amplification weren't rolled out as
+
+69
+00:02:33,900 --> 00:02:38,910
+quickly as the RT PCR tests possibly
+
+70
+00:02:36,930 --> 00:02:41,040
+because it can be challenging to design
+
+71
+00:02:38,910 --> 00:02:42,870
+those special primers these are the
+
+72
+00:02:41,040 --> 00:02:44,700
+basics it's actually a little bit more
+
+73
+00:02:42,870 --> 00:02:47,220
+complicated than this but the benefits
+
+74
+00:02:44,700 --> 00:02:49,350
+is that the machines only need to hold
+
+75
+00:02:47,220 --> 00:02:51,630
+at one temperature so they can be much
+
+76
+00:02:49,350 --> 00:02:53,790
+smaller much cheaper and much more
+
+77
+00:02:51,630 --> 00:02:56,580
+portable the copies of the DNA are made
+
+78
+00:02:53,790 --> 00:02:59,459
+much faster - so much faster that one
+
+79
+00:02:56,580 --> 00:03:01,500
+company's us fda-approved test can
+
+80
+00:02:59,459 --> 00:03:03,180
+deliver results within 15 minutes so
+
+81
+00:03:01,500 --> 00:03:05,280
+that's with they're not so cheap
+
+82
+00:03:03,180 --> 00:03:07,170
+all in one machine and one time used
+
+83
+00:03:05,280 --> 00:03:08,970
+cartridges which not all doctors or
+
+84
+00:03:07,170 --> 00:03:11,820
+hospitals have on hand and each of these
+
+85
+00:03:08,970 --> 00:03:14,040
+machines can only run one test at a time
+
+86
+00:03:11,820 --> 00:03:15,780
+so you need lots of them if you want to
+
+87
+00:03:14,040 --> 00:03:17,910
+run a lot of tests in one day other
+
+88
+00:03:15,780 --> 00:03:19,530
+groups developing kovat 19 tests say
+
+89
+00:03:17,910 --> 00:03:21,810
+they're isothermal amplification can
+
+90
+00:03:19,530 --> 00:03:24,300
+take 20 to 30 minutes they then spruce
+
+91
+00:03:21,810 --> 00:03:26,519
+up the detection side of things too by
+
+92
+00:03:24,300 --> 00:03:28,350
+using a super precise CRISPR system
+
+93
+00:03:26,519 --> 00:03:30,540
+usually when we're talking about CRISPR
+
+94
+00:03:28,350 --> 00:03:33,209
+we're talking about editing DNA using
+
+95
+00:03:30,540 --> 00:03:35,100
+CRISPR casts 9 the cast 9 is an enzyme
+
+96
+00:03:33,209 --> 00:03:37,650
+designed to recognize specific genetic
+
+97
+00:03:35,100 --> 00:03:40,019
+sequences and when it does it snips the
+
+98
+00:03:37,650 --> 00:03:42,330
+map like laser-guided scissors the
+
+99
+00:03:40,019 --> 00:03:44,640
+enzymes and CRISPR based virus tests on
+
+100
+00:03:42,330 --> 00:03:47,459
+the other hand are cast 12 are cast 13
+
+101
+00:03:44,640 --> 00:03:49,140
+which are more like paper shredders so
+
+102
+00:03:47,459 --> 00:03:51,540
+now find genetic material they recognize
+
+103
+00:03:49,140 --> 00:03:54,360
+they cut that sequence as well as any
+
+104
+00:03:51,540 --> 00:03:56,760
+other DNA or RNA around it the tests
+
+105
+00:03:54,360 --> 00:03:59,430
+also include reporter molecules that do
+
+106
+00:03:56,760 --> 00:04:01,560
+things like glow or change color when
+
+107
+00:03:59,430 --> 00:04:03,150
+this shredding happens so basically if
+
+108
+00:04:01,560 --> 00:04:05,519
+you see something change then the enzyme
+
+109
+00:04:03,150 --> 00:04:07,470
+has found the viral genes and the test
+
+110
+00:04:05,519 --> 00:04:10,350
+is positive these can take less than an
+
+111
+00:04:07,470 --> 00:04:12,120
+hour to run from swab to result and they
+
+112
+00:04:10,350 --> 00:04:13,890
+don't need a lot of fancy equipment so
+
+113
+00:04:12,120 --> 00:04:16,109
+they can be performed on site at a
+
+114
+00:04:13,890 --> 00:04:17,910
+doctor's office or in a hospital initial
+
+115
+00:04:16,109 --> 00:04:20,790
+results from one suggest that they're
+
+116
+00:04:17,910 --> 00:04:23,580
+about as accurate as standard PCR tests
+
+117
+00:04:20,790 --> 00:04:25,890
+they might also be super precise able to
+
+118
+00:04:23,580 --> 00:04:27,840
+detect even a single letter change in a
+
+119
+00:04:25,890 --> 00:04:28,470
+viruses genome but you won't see these
+
+120
+00:04:27,840 --> 00:04:30,450
+CRISPR
+
+121
+00:04:28,470 --> 00:04:31,920
+it's in your doctor's office quite yet
+
+122
+00:04:30,450 --> 00:04:34,230
+they're taking a little while to develop
+
+123
+00:04:31,920 --> 00:04:36,090
+and test as with any newest technology
+
+124
+00:04:34,230 --> 00:04:38,370
+researchers want to be extra sure they
+
+125
+00:04:36,090 --> 00:04:40,050
+are reliable and accurate before rolling
+
+126
+00:04:38,370 --> 00:04:42,060
+them out meanwhile some companies are
+
+127
+00:04:40,050 --> 00:04:44,880
+working on even faster tests that are
+
+128
+00:04:42,060 --> 00:04:47,270
+also easier to use these tests don't
+
+129
+00:04:44,880 --> 00:04:49,290
+search for viral genes they're called
+
+130
+00:04:47,270 --> 00:04:52,050
+immunoassays because they detect
+
+131
+00:04:49,290 --> 00:04:54,480
+pathogens using antibodies Y shaped
+
+132
+00:04:52,050 --> 00:04:56,370
+molecules created by our immune system
+
+133
+00:04:54,480 --> 00:04:57,900
+in response to infection the immune
+
+134
+00:04:56,370 --> 00:05:00,750
+system is complicated but basically
+
+135
+00:04:57,900 --> 00:05:02,700
+antibodies work by sticking to specific
+
+136
+00:05:00,750 --> 00:05:04,350
+things and amino acids used this
+
+137
+00:05:02,700 --> 00:05:07,200
+stickiness to their advantage
+
+138
+00:05:04,350 --> 00:05:08,750
+essentially they take a patient's sample
+
+139
+00:05:07,200 --> 00:05:11,130
+and incubate it with lab-grown
+
+140
+00:05:08,750 --> 00:05:12,780
+antibodies specifically tailored to
+
+141
+00:05:11,130 --> 00:05:14,760
+target the pathogen additional
+
+142
+00:05:12,780 --> 00:05:16,650
+ingredients like enzymes that all change
+
+143
+00:05:14,760 --> 00:05:18,960
+color if the antibodies hit their mark
+
+144
+00:05:16,650 --> 00:05:20,910
+then let the doctor see if this sample
+
+145
+00:05:18,960 --> 00:05:23,040
+is positive the antibodies can be grown
+
+146
+00:05:20,910 --> 00:05:25,770
+in lab animals that have been exposed to
+
+147
+00:05:23,040 --> 00:05:27,360
+the virus or parts of it or even from
+
+148
+00:05:25,770 --> 00:05:29,460
+the blood cells of people who have
+
+149
+00:05:27,360 --> 00:05:32,220
+recovered or the gene for a desired
+
+150
+00:05:29,460 --> 00:05:35,310
+antibody may be inserted into the genome
+
+151
+00:05:32,220 --> 00:05:37,560
+of a bacterium or yeast to coax it to
+
+152
+00:05:35,310 --> 00:05:40,320
+mass-produce them the trick is finding
+
+153
+00:05:37,560 --> 00:05:42,900
+the right antibody one that reliably
+
+154
+00:05:40,320 --> 00:05:43,770
+sticks to what you want and not to
+
+155
+00:05:42,900 --> 00:05:45,750
+anything else
+
+156
+00:05:43,770 --> 00:05:48,570
+that's why immunoassays take longer to
+
+157
+00:05:45,750 --> 00:05:50,400
+develop than RNA or DNA finding tests it
+
+158
+00:05:48,570 --> 00:05:52,110
+could also be a bit less accurate but
+
+159
+00:05:50,400 --> 00:05:55,290
+once they're ready they are generally
+
+160
+00:05:52,110 --> 00:05:57,000
+much easier to use and lightning quick
+
+161
+00:05:55,290 --> 00:05:59,010
+they can even be put into dip sticks
+
+162
+00:05:57,000 --> 00:06:01,140
+like a home pregnancy test that required
+
+163
+00:05:59,010 --> 00:06:02,760
+no fancy equipment at all so one could
+
+164
+00:06:01,140 --> 00:06:04,290
+imagine something similar coming under
+
+165
+00:06:02,760 --> 00:06:07,200
+the market that uses a drop of blood
+
+166
+00:06:04,290 --> 00:06:09,570
+from a finger prick to spot the SAR Co
+
+167
+00:06:07,200 --> 00:06:11,280
+v2 virus and at least one antibody has
+
+168
+00:06:09,570 --> 00:06:13,080
+been created for the new corona virus so
+
+169
+00:06:11,280 --> 00:06:15,180
+this kind of test is probably on the
+
+170
+00:06:13,080 --> 00:06:17,640
+horizon now all these tests are useful
+
+171
+00:06:15,180 --> 00:06:19,680
+even essential but they have a blind
+
+172
+00:06:17,640 --> 00:06:22,160
+spot they can only detect if a person
+
+173
+00:06:19,680 --> 00:06:25,050
+has the virus inside of them right now
+
+174
+00:06:22,160 --> 00:06:27,270
+not if they've been exposed and fought
+
+175
+00:06:25,050 --> 00:06:29,430
+it off luckily the antibodies a person
+
+176
+00:06:27,270 --> 00:06:31,680
+generates to fend off a pathogen tend to
+
+177
+00:06:29,430 --> 00:06:34,050
+stick around in their body for at least
+
+178
+00:06:31,680 --> 00:06:36,390
+a little while afterwards forming a kind
+
+179
+00:06:34,050 --> 00:06:38,400
+of immune memory and helping ward off
+
+180
+00:06:36,390 --> 00:06:40,860
+future infections and researchers have
+
+181
+00:06:38,400 --> 00:06:42,210
+also been designing tests to look for
+
+182
+00:06:40,860 --> 00:06:44,100
+those antibodies in
+
+183
+00:06:42,210 --> 00:06:46,020
+our bodies so essentially this is the
+
+184
+00:06:44,100 --> 00:06:48,210
+reverse of the test we just talked about
+
+185
+00:06:46,020 --> 00:06:51,150
+instead of using antibodies to detect
+
+186
+00:06:48,210 --> 00:06:54,360
+the virus these tests generally use bits
+
+187
+00:06:51,150 --> 00:06:56,370
+of the virus to detect antibodies for
+
+188
+00:06:54,360 --> 00:06:58,919
+one technique called an Eliza you add a
+
+189
+00:06:56,370 --> 00:07:01,560
+patient's serum to a special plate
+
+190
+00:06:58,919 --> 00:07:03,780
+coated in viral proteins you also add a
+
+191
+00:07:01,560 --> 00:07:05,550
+protein or a compound that produces some
+
+192
+00:07:03,780 --> 00:07:08,220
+kind of signal if antibodies in the
+
+193
+00:07:05,550 --> 00:07:10,319
+serum bind to the bits of virus so if
+
+194
+00:07:08,220 --> 00:07:12,780
+you see a signal you know that person
+
+195
+00:07:10,319 --> 00:07:14,099
+has had Co vyd because it takes a little
+
+196
+00:07:12,780 --> 00:07:16,349
+bit for your body to make these kind of
+
+197
+00:07:14,099 --> 00:07:18,270
+antibodies this kind of test isn't
+
+198
+00:07:16,349 --> 00:07:20,400
+really useful for figuring out if
+
+199
+00:07:18,270 --> 00:07:21,660
+someone has been infected it might tell
+
+200
+00:07:20,400 --> 00:07:23,639
+you they have the antibodies in which
+
+201
+00:07:21,660 --> 00:07:25,830
+case they probably have been infected
+
+202
+00:07:23,639 --> 00:07:27,509
+but might not be currently or they might
+
+203
+00:07:25,830 --> 00:07:29,400
+be infected and not have the antibodies
+
+204
+00:07:27,509 --> 00:07:31,289
+yet but these tests can be really
+
+205
+00:07:29,400 --> 00:07:34,080
+important for helping health authorities
+
+206
+00:07:31,289 --> 00:07:36,300
+track chains of infection and understand
+
+207
+00:07:34,080 --> 00:07:38,610
+how the virus is spreading so soon
+
+208
+00:07:36,300 --> 00:07:40,380
+hopefully doctors will not only be able
+
+209
+00:07:38,610 --> 00:07:43,050
+to quickly determine whether a patient
+
+210
+00:07:40,380 --> 00:07:45,569
+has Co vyd they'll be able to see if
+
+211
+00:07:43,050 --> 00:07:47,280
+they had it in the past these data will
+
+212
+00:07:45,569 --> 00:07:49,199
+help health professionals track the
+
+213
+00:07:47,280 --> 00:07:51,300
+pandemic and determine the most
+
+214
+00:07:49,199 --> 00:07:53,490
+effective actions to take so all these
+
+215
+00:07:51,300 --> 00:07:55,740
+new tests aren't just improving on
+
+216
+00:07:53,490 --> 00:07:58,020
+tried-and-true methods they're helping
+
+217
+00:07:55,740 --> 00:07:59,460
+us fight diseases faster and more
+
+218
+00:07:58,020 --> 00:08:01,199
+efficiently thanks for watching this
+
+219
+00:07:59,460 --> 00:08:03,270
+episode of scishow news to find more of
+
+220
+00:08:01,199 --> 00:08:04,889
+our coverage on the kovat 19 pandemic
+
+221
+00:08:03,270 --> 00:08:06,930
+you could check out the playlist in the
+
+222
+00:08:04,889 --> 00:08:08,070
+description before I go I'd like to give
+
+223
+00:08:06,930 --> 00:08:10,590
+a special thank you to everyone who
+
+224
+00:08:08,070 --> 00:08:12,570
+watches and supports scishow especially
+
+225
+00:08:10,590 --> 00:08:14,669
+our patrons on patreon we're not
+
+226
+00:08:12,570 --> 00:08:16,110
+exaggerating when we say we couldn't
+
+227
+00:08:14,669 --> 00:08:18,030
+make episodes like this without our
+
+228
+00:08:16,110 --> 00:08:19,620
+patrons so thank you to all of you who
+
+229
+00:08:18,030 --> 00:08:20,580
+are members of that wonderful community
+
+230
+00:08:19,620 --> 00:08:22,409
+and if you want to learn more about
+
+231
+00:08:20,580 --> 00:08:25,200
+joining that awesome group of people you
+
+232
+00:08:22,409 --> 00:08:33,089
+can head over to patreon.com/scishow
+
+233
+00:08:25,200 --> 00:08:33,299
+[Music]
+
+234
+00:08:33,089 --> 00:08:36,558
+you
+
+235
+00:08:33,299 --> 00:08:36,558
+[Music]
+

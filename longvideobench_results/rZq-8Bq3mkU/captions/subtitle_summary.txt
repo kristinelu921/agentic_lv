@@ -1,0 +1,237 @@
+=== SUBTITLE TRANSCRIPT ===
+
+[0s-5s]: [Music]
+[2s-8s]: this episode was filmed on April 21st
+[5s-8s]: 2020 if we have any updates on testing
+[8s-11s]: we will link to them in the description
+[8s-13s]: it's always been helpful to be able to
+[11s-16s]: test for specific ailments but during a
+[13s-17s]: pandemic testing becomes essential
+[16s-20s]: because it's much harder to fight a
+[17s-22s]: disease when you don't know who has it
+[20s-25s]: and detecting pathogens isn't as easy as
+[22s-26s]: checking off a list of symptoms for
+[25s-29s]: example as we noted a few weeks ago the
+[26s-32s]: new corona virus behind kovat 19 may
+[29s-34s]: have distinctive symptoms or it may look
+[32s-37s]: a lot like seasonal allergies or the flu
+[34s-39s]: or it may look like nothing at all so to
+[37s-41s]: be sure of infections you have to run
+[39s-44s]: some kind of tests until recently that
+[41s-46s]: could take days in part because the test
+[44s-48s]: itself takes several hours to run but
+[46s-50s]: also because it is required getting
+[48s-51s]: samples to specialized labs with
+[50s-54s]: expensive equipment so the new wave of
+[51s-57s]: kovat tests can be run by hospitals and
+[54s-59s]: doctors on site and many turnaround
+[57s-60s]: results in an hour or less and that's
+[59s-63s]: because they take advantage of some
+[60s-65s]: really cool molecular biology the
+[63s-67s]: tried-and-true and somewhat slow method
+[65s-70s]: for detecting Karuna virus is something
+[67s-73s]: called rt-pcr if you got a covent test
+[70s-75s]: anytime before like right now so late
+[73s-76s]: April it was almost definitely tested
+[75s-79s]: this way the short version is that
+[76s-81s]: rt-pcr uses molecular tools to spot the
+[79s-84s]: virus's genetic material lurking in your
+[81s-87s]: bodily fluids CRT stands for reverse
+[84s-90s]: transcriptase an enzyme that lets us
+[87s-92s]: turn the viruses RNA genes into DNA and
+[90s-94s]: then PCR stands for polymerase chain
+[92s-97s]: reaction a technique that makes billions
+[94s-99s]: of copies of that DNA so it's easier to
+[97s-101s]: see because you know DNA molecules are
+[99s-104s]: pretty small this whole process takes a
+[101s-106s]: few hours because the PCR bit requires
+[104s-107s]: lots of temperature cycles that take
+[106s-109s]: several minutes each so you could detect
+[107s-111s]: the virus a whole lot faster if you
+[109s-113s]: could somehow speed up this DNA copying
+[111s-116s]: and it turns out you can if you use
+[113s-118s]: isothermal amplification instead you see
+[116s-121s]: the reason PCR involves a lot of heating
+[118s-123s]: and cooling is that it uses heat to
+[121s-125s]: separate DNA into individual strands
+[123s-128s]: isothermal means same temperature so
+[125s-130s]: isothermal amplification uses DNA
+[128s-132s]: copying enzymes that can unwind and
+[130s-134s]: separate DNA strands all by themselves
+[132s-136s]: no heat cycling
+[134s-139s]: so the most common variety of this
+[136s-141s]: method called lamp also adds several
+[139s-144s]: special primers which stick to each
+[141s-146s]: other these warp the DNA into weird
+[144s-148s]: dumbbell shapes and that creates open
+[146s-150s]: starting points for the enzymes that
+[148s-152s]: actually do the copying to latch on to
+[150s-153s]: tests relying on this kind of
+[152s-156s]: amplification weren't rolled out as
+[153s-158s]: quickly as the RT PCR tests possibly
+[156s-161s]: because it can be challenging to design
+[158s-162s]: those special primers these are the
+[161s-164s]: basics it's actually a little bit more
+[162s-167s]: complicated than this but the benefits
+[164s-169s]: is that the machines only need to hold
+[167s-171s]: at one temperature so they can be much
+[169s-173s]: smaller much cheaper and much more
+[171s-176s]: portable the copies of the DNA are made
+[173s-179s]: much faster - so much faster that one
+[176s-181s]: company's us fda-approved test can
+[179s-183s]: deliver results within 15 minutes so
+[181s-185s]: that's with they're not so cheap
+[183s-187s]: all in one machine and one time used
+[185s-188s]: cartridges which not all doctors or
+[187s-191s]: hospitals have on hand and each of these
+[188s-194s]: machines can only run one test at a time
+[191s-195s]: so you need lots of them if you want to
+[194s-197s]: run a lot of tests in one day other
+[195s-199s]: groups developing kovat 19 tests say
+[197s-201s]: they're isothermal amplification can
+[199s-204s]: take 20 to 30 minutes they then spruce
+[201s-206s]: up the detection side of things too by
+[204s-208s]: using a super precise CRISPR system
+[206s-210s]: usually when we're talking about CRISPR
+[208s-213s]: we're talking about editing DNA using
+[210s-215s]: CRISPR casts 9 the cast 9 is an enzyme
+[213s-217s]: designed to recognize specific genetic
+[215s-220s]: sequences and when it does it snips the
+[217s-222s]: map like laser-guided scissors the
+[220s-224s]: enzymes and CRISPR based virus tests on
+[222s-227s]: the other hand are cast 12 are cast 13
+[224s-229s]: which are more like paper shredders so
+[227s-231s]: now find genetic material they recognize
+[229s-234s]: they cut that sequence as well as any
+[231s-236s]: other DNA or RNA around it the tests
+[234s-239s]: also include reporter molecules that do
+[236s-241s]: things like glow or change color when
+[239s-243s]: this shredding happens so basically if
+[241s-245s]: you see something change then the enzyme
+[243s-247s]: has found the viral genes and the test
+[245s-250s]: is positive these can take less than an
+[247s-252s]: hour to run from swab to result and they
+[250s-253s]: don't need a lot of fancy equipment so
+[252s-256s]: they can be performed on site at a
+[253s-257s]: doctor's office or in a hospital initial
+[256s-260s]: results from one suggest that they're
+[257s-263s]: about as accurate as standard PCR tests
+[260s-265s]: they might also be super precise able to
+[263s-267s]: detect even a single letter change in a
+[265s-268s]: viruses genome but you won't see these
+[267s-270s]: CRISPR
+[268s-271s]: it's in your doctor's office quite yet
+[270s-274s]: they're taking a little while to develop
+[271s-276s]: and test as with any newest technology
+[274s-278s]: researchers want to be extra sure they
+[276s-280s]: are reliable and accurate before rolling
+[278s-282s]: them out meanwhile some companies are
+[280s-284s]: working on even faster tests that are
+[282s-287s]: also easier to use these tests don't
+[284s-289s]: search for viral genes they're called
+[287s-292s]: immunoassays because they detect
+[289s-294s]: pathogens using antibodies Y shaped
+[292s-296s]: molecules created by our immune system
+[294s-297s]: in response to infection the immune
+[296s-300s]: system is complicated but basically
+[297s-302s]: antibodies work by sticking to specific
+[300s-304s]: things and amino acids used this
+[302s-307s]: stickiness to their advantage
+[304s-308s]: essentially they take a patient's sample
+[307s-311s]: and incubate it with lab-grown
+[308s-312s]: antibodies specifically tailored to
+[311s-314s]: target the pathogen additional
+[312s-316s]: ingredients like enzymes that all change
+[314s-318s]: color if the antibodies hit their mark
+[316s-320s]: then let the doctor see if this sample
+[318s-323s]: is positive the antibodies can be grown
+[320s-325s]: in lab animals that have been exposed to
+[323s-327s]: the virus or parts of it or even from
+[325s-329s]: the blood cells of people who have
+[327s-332s]: recovered or the gene for a desired
+[329s-335s]: antibody may be inserted into the genome
+[332s-337s]: of a bacterium or yeast to coax it to
+[335s-340s]: mass-produce them the trick is finding
+[337s-342s]: the right antibody one that reliably
+[340s-343s]: sticks to what you want and not to
+[342s-345s]: anything else
+[343s-348s]: that's why immunoassays take longer to
+[345s-350s]: develop than RNA or DNA finding tests it
+[348s-352s]: could also be a bit less accurate but
+[350s-355s]: once they're ready they are generally
+[352s-357s]: much easier to use and lightning quick
+[355s-359s]: they can even be put into dip sticks
+[357s-361s]: like a home pregnancy test that required
+[359s-362s]: no fancy equipment at all so one could
+[361s-364s]: imagine something similar coming under
+[362s-367s]: the market that uses a drop of blood
+[364s-369s]: from a finger prick to spot the SAR Co
+[367s-371s]: v2 virus and at least one antibody has
+[369s-373s]: been created for the new corona virus so
+[371s-375s]: this kind of test is probably on the
+[373s-377s]: horizon now all these tests are useful
+[375s-379s]: even essential but they have a blind
+[377s-382s]: spot they can only detect if a person
+[379s-385s]: has the virus inside of them right now
+[382s-387s]: not if they've been exposed and fought
+[385s-389s]: it off luckily the antibodies a person
+[387s-391s]: generates to fend off a pathogen tend to
+[389s-394s]: stick around in their body for at least
+[391s-396s]: a little while afterwards forming a kind
+[394s-398s]: of immune memory and helping ward off
+[396s-400s]: future infections and researchers have
+[398s-402s]: also been designing tests to look for
+[400s-404s]: those antibodies in
+[402s-406s]: our bodies so essentially this is the
+[404s-408s]: reverse of the test we just talked about
+[406s-411s]: instead of using antibodies to detect
+[408s-414s]: the virus these tests generally use bits
+[411s-416s]: of the virus to detect antibodies for
+[414s-418s]: one technique called an Eliza you add a
+[416s-421s]: patient's serum to a special plate
+[418s-423s]: coated in viral proteins you also add a
+[421s-425s]: protein or a compound that produces some
+[423s-428s]: kind of signal if antibodies in the
+[425s-430s]: serum bind to the bits of virus so if
+[428s-432s]: you see a signal you know that person
+[430s-434s]: has had Co vyd because it takes a little
+[432s-436s]: bit for your body to make these kind of
+[434s-438s]: antibodies this kind of test isn't
+[436s-440s]: really useful for figuring out if
+[438s-441s]: someone has been infected it might tell
+[440s-443s]: you they have the antibodies in which
+[441s-445s]: case they probably have been infected
+[443s-447s]: but might not be currently or they might
+[445s-449s]: be infected and not have the antibodies
+[447s-451s]: yet but these tests can be really
+[449s-454s]: important for helping health authorities
+[451s-456s]: track chains of infection and understand
+[454s-458s]: how the virus is spreading so soon
+[456s-460s]: hopefully doctors will not only be able
+[458s-463s]: to quickly determine whether a patient
+[460s-465s]: has Co vyd they'll be able to see if
+[463s-467s]: they had it in the past these data will
+[465s-469s]: help health professionals track the
+[467s-471s]: pandemic and determine the most
+[469s-473s]: effective actions to take so all these
+[471s-475s]: new tests aren't just improving on
+[473s-478s]: tried-and-true methods they're helping
+[475s-479s]: us fight diseases faster and more
+[478s-481s]: efficiently thanks for watching this
+[479s-483s]: episode of scishow news to find more of
+[481s-484s]: our coverage on the kovat 19 pandemic
+[483s-486s]: you could check out the playlist in the
+[484s-488s]: description before I go I'd like to give
+[486s-490s]: a special thank you to everyone who
+[488s-492s]: watches and supports scishow especially
+[490s-494s]: our patrons on patreon we're not
+[492s-496s]: exaggerating when we say we couldn't
+[494s-498s]: make episodes like this without our
+[496s-499s]: patrons so thank you to all of you who
+[498s-500s]: are members of that wonderful community
+[499s-502s]: and if you want to learn more about
+[500s-505s]: joining that awesome group of people you
+[502s-513s]: can head over to patreon.com/scishow
+[505s-513s]: [Music]
+[513s-516s]: you
+[513s-516s]: [Music]

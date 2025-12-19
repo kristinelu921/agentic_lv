@@ -1,0 +1,24 @@
+<subtitle> Come.
+<subtitle> Ah, welcome.
+<subtitle> Thank you, nurse.
+<subtitle> Would you like a drink?
+<subtitle> I usually have one about now.
+<subtitle> I'd love one.
+<subtitle> The usual.
+<subtitle> Your own usual, should I say.
+<subtitle> Yesterday I went to see Max.
+<subtitle> I made a suggestion with which he concurred.
+<subtitle> My contacts at the Home Office might well release you from here were I to guarantee your continued treatment and safety.
+<subtitle> What I mean to say is that were you to live with me in my house, these conditions would most likely be satisfied.
+<subtitle> I can offer you a fine home and a decent life.
+<subtitle> Travelling, art, gardening.
+<subtitle> I'm still married to Max.
+<subtitle> He wants to divorce you.
+<subtitle> Oh.
+<subtitle> You're a very dark horse.
+<subtitle> Well, I assure you, this is not my usual procedure with patients.
+<subtitle> It's something that rather crept up on me.
+<subtitle> It would be arrogant to suggest that you might love me.
+<subtitle> and perhaps in time this need might grow into love of some variety.
+<subtitle> Are you a passionate man, Peter?
+<subtitle> I think that's something you'd have to discover.

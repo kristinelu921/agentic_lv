@@ -1,0 +1,26 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Child in White Kitchen-Utensil Sweatshirt): Description: Young person/child wearing a white long-sleeved shirt/sweatshirt decorated with blue and yellow kitchen utensil graphics (mixers, pepper grinders, etc.), seen standing or sitting behind/at the white table, handling the kettle, cup, and alphabet letters. [Appears frames ~0003–0025]
+
+SCENES:
+Scene 1 (White Table with Drink-Making Items): Description: Indoor setting with a plain white background and a white tablecloth-covered table. On the table are a silver kettle, blue bottle with orange cap (ZYM-type drink), egg, white teacup and saucer with spoon, jar labeled “CAFE” or sugar/coffee jar, carton/box (juice, yogurt, kefir, flavored milk), green apple, and colorful wooden/plastic letters forming variants of “BAVH/ABHV.” The child in the white kitchen-utensil sweatshirt interacts with these items. [Frames ~0003–0025]
+
+EVENTS:
+Event 1 (Initial Table Layout): Description: Static or near-static shots of the neatly arranged white table with kettle, blue bottle, egg, cup and saucer, spoon, juice/creamer/tea box, coffee/sugar jar, apple, and colorful letters “BAVH/ABHV,” with the child standing behind the table. [Frames ~0003–0006]
+
+Event 2 (Pouring into Teacup): Description: The child in the white kitchen-utensil sweatshirt pours liquid (likely hot water) from the silver kettle into the white teacup on the table. [Frames ~0007, 0014]
+
+Event 3 (Playing with Alphabet Letters): Description: The child manipulates or plays with the colorful alphabet letters on the white table near the bottle of water/blue liquid, egg, apple, coffee jar, teacup, and carton. [Frame ~0010]
+
+Event 4 (Rearranged Table & Kettle Placement): Description: The child places or adjusts the stainless steel kettle on the white table where letters “ABHV,” juice carton (e.g., “BROOKVALE”), egg, apple, coffee jar, cup, blue bottle, and spoon are arranged. [Frame ~0015]
+
+Event 5 (Child Sitting with Table Items): Description: The child sits at the table with hands resting on or near the white tablecloth while the full set of items (kettle, blue bottle, egg, teacup and saucer, spoon, juice box, coffee jar, apple, letters “ABHV/BAVH”) are visible. [Frames ~0013, 0018, 0021, 0025]
+
+Event 6 (Stirring Cup with Spoon): Description: The child stirs the contents of the white teacup with a spoon while standing or sitting at the white table, surrounded by the kettle, juice bottle/box, egg, apple, sugar/coffee jar, kefir/yogurt box, and letters “ABHV.” [Frames ~0020–0024]
+
+================================================================================
+Generated at: 2025-12-05 12:37:40
+================================================================================

@@ -1,0 +1,23 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Adult in black long-sleeved shirt, likely woman): Description: Adult wearing a black long-sleeved top, often seen with a gold ring on the left middle or ring finger, preparing drinks (tea/infusions), handling jars, mugs, kettles, and playing with letter/word cards at a black countertop or table. [Frames 0001–0035]
+Person 2 (Second participant at table): Description: Another person dressed in black, briefly visible reaching for or handling letter/word cards and objects on the table alongside Person 1 during a game-like activity. [Frames 0016–0018]
+
+SCENES:
+Scene 1 (Kitchen Counter – Tea Preparation Area): Description: Indoor kitchen setting with a black countertop, white tiled wall or light background, glass mug(s), large glass jar (sometimes with ice, sometimes with white/frothy liquid or white powder), green tea-related packaging (e.g., “Chás Real / Chá Verde”, Lipton), kettle, knife, and other small containers. Used primarily for preparing tea or drinks. [Frames 0001–0014, 0020–0027, 0029–0035]
+Scene 2 (Black Table – Card/Word Game Area): Description: Dark/black table surface with glass mug, large glass jar, letter cards/tiles (e.g., with letters V, M, N, A, I, forming “MINA”), and packaged games (e.g., “Guess Who”). Two people in black occasionally interact with cards and objects, suggesting a word or letter game. [Frames 0015–0019, 0028–0032]
+
+EVENTS:
+Event 1 (Tea Ingredient Handling and Preparation – Early): Description: Person 1 stands at the kitchen counter handling tea-related items: dark brown liquid in a glass mug, green “Chás Real / Chá Verde” box, powdered/leaf ingredients, shaking or pouring green tea/plant material into a measuring cup or glass, removing/adding tea strainers and tea bags, and possibly grinding ingredients in a glass mug. [Frames 0001–0014]
+Event 2 (Card/Letter Game Initiation): Description: Person 1 (and briefly Person 2) sit or stand at the black table, drawing and sorting cards or tiles with letters, placing a small piece of paper into a glass mug, and arranging cards while a glass of water or mug and a large jar are nearby. [Frames 0015–0020]
+Event 3 (Tea Bag and Water Pouring Sequence): Description: At the kitchen counter, Person 1 drops tea bags into a glass mug, presses the tea bag, then pours hot water from a silver kettle or large metal pitcher into the mug containing the tea bag, with letter cards and tea packets on the counter. [Frames 0023–0027]
+Event 4 (Word “MINA” / Letter Tiles Arrangement): Description: On the black table/counter, a glass mug of tea and a large glass jar (with ice) sit among scattered letter cards/tiles spelling out “MINA”; packaging like “Guess Who” and a tea bag are visible as Person 1 interacts with the mug and tiles. [Frames 0028–0030]
+Event 5 (Pouring from Large Glass Jug at Table): Description: Person 1 (described as a man in caption) in a black hoodie pours liquid (likely water) from a large glass jug into a mug on the black table where a card game and letter tiles are present. [Frames 0031–0032]
+Event 6 (Later Tea/Table Interaction): Description: Person 1 at the black counter/table with a glass mug of tea and a large glass container of white/frothy liquid, placing a hand near the mug and letter tiles, suggesting continued interaction with the drink and word-card setup. [Frames 0033–0035]
+
+================================================================================
+Generated at: 2025-12-05 12:02:56
+================================================================================

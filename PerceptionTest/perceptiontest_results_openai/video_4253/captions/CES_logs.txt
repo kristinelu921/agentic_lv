@@ -1,0 +1,32 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Man at red glass-topped table): Description: Dark-skinned man with short black hair, generally wearing a gray or white t-shirt and dark/black shorts or trousers, interacting with items on a red glass-topped table (on top of a red suitcase) in a small room with beige/white walls and white tiled floor.
+
+SCENES:
+Scene 1 (Small room with red glass-topped table): Description: Compact indoor room with beige or white walls and white tiled floor, featuring a red glass-topped table (often on a red suitcase) with various kitchen/food items (green plastic container, potato, mug labeled “CAFFE/CAFE,” bottle of oil, bread, flour bag, knife, etc.); sometimes includes a green or red chair nearby. [Frames 0001–0028]
+
+EVENTS:
+Event 1 (Spinning objects / play): Description: Person 1 spins a top or fidget spinner on or near the red glass-topped table, using the tabletop as a play surface among kitchen items. [Frames 0001, 0025]
+
+Event 2 (Handling coffee/tea supplies): Description: Person 1 reaches for and opens green box/packet of coffee or tea, places a teabag into a mug, pours green coffee powder into a glass mug labeled “CAFFE/CAFE,” and prepares hot drink ingredients on the red glass-topped table. [Frames 0002–0007, 0013–0017, 0020–0022]
+
+Event 3 (Stirring/mixing drinks or food): Description: Person 1 stirs contents of a glass mug or bowl with a spoon, mixing dark or brown liquid (coffee/tea) and white substances in bowls on the red glass-topped table. [Frames 0006, 0015, 0016, 0021–0023]
+
+Event 4 (Food prep with potato): Description: Person 1 slices or handles a potato on the red glass-topped table alongside a knife, oil bottle, flour bag, and other food items. [Frames 0004, 0009, 0024, 0026]
+
+Event 5 (Using electrical devices): Description: Person 1 plugs a black electrical cord into a wall socket near the red table and subsequently uses an iron on a red-and-gold tablecloth placed over a red suitcase. [Frames 0010–0012]
+
+Event 6 (Blending / using blender): Description: Person 1 operates a blender on the glass-topped table, blending ingredients placed on a red-and-white doily. [Frame 0018]
+
+Event 7 (Pouring and scooping ingredients): Description: Person 1 pours milk from a green plastic container into a cup and scoops a white substance (likely sugar or flour) from a container with a spoon in a kitchen-like arrangement. [Frames 0019–0020]
+
+Event 8 (Arranging small objects/decorations): Description: Person 1 places small objects such as buttons or decorative letters on the red glass-topped table over a floral doily, arranging them among the existing kitchen items. [Frames 0026–0027]
+
+Event 9 (General seated interaction at table): Description: Person 1 sits on a red or green chair near the red glass-topped table, intermittently observing, arranging, or briefly interacting with the assortment of objects (mug, green container, potato, bottle of oil, bread, matches). [Frames 0001, 0003, 0008, 0013–0014, 0019, 0021, 0027–0028]
+
+================================================================================
+Generated at: 2025-12-05 11:20:25
+================================================================================

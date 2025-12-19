@@ -1,0 +1,1 @@
+ echo Evaluation started with PID: $(cat CinePile/eval_pid.txt) sleep 10

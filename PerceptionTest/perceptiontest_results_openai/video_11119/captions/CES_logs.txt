@@ -1,0 +1,29 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Black-shirt Tea Preparer): Description: Person wearing a black long-sleeved shirt/sweater, often with rings, working at a black kitchen counter and stove area, preparing and stirring tea/drinks in glass mugs and handling packets, jars, and containers.
+
+SCENES:
+Scene 1 (Modern Home Kitchen with Black Countertop): Description: Indoor kitchen with a black or dark marble/granite countertop, gas stove in the background, tea boxes (including green tea/“Chá Verde”), glass mugs, jars, plastic containers (one with ice, one with white powder), and various kitchen items visible. [frames 0001–0035]
+
+EVENTS:
+Event 1 (Adding Tea Leaves to Mug): Description: Person 1 measures and pours green tea leaves from a silver measuring spoon into a glass mug on the black kitchen counter. [frames 0001–0003]
+Event 2 (Pouring Green Liquid into Measuring Cup): Description: Person 1 pours a green liquid from a bottle into a glass measuring cup on the black countertop. [frame 0005]
+Event 3 (Pouring Green Tea into Strainer on Stove): Description: Person 1 pours green tea into a glass tea strainer placed on or near the stove. [frame 0006]
+Event 4 (Steeping Green Tea Bag in Mug): Description: Person 1 stirs or moves a green tea bag in a transparent glass mug filled with water on the black countertop, with a green “Chá Verde” tea box nearby. [frames 0008, 0033]
+Event 5 (Stirring Tea in Glass Mug): Description: Person 1 stands at the kitchen counter, stirring a clear glass mug with a spoon. [frames 0011, 0034]
+Event 6 (Pouring Frothy Drink from Blender): Description: Person 1 pours a frothy blended drink from a silver blender into a glass cup on the black counter/table. [frame 0016]
+Event 7 (Holding Finished Yellow Drink): Description: Person 1, wearing black and multiple rings, holds a glass of yellow or yellowish-brown liquid in their hands in front of the kitchen counter and stove. [frames 0018–0019]
+Event 8 (Opening Seasoning/Tea Packet): Description: Person 1 opens a packet of seasoning or tea from a brand starting with “Ch” on the kitchen counter. [frame 0020]
+Event 9 (Handling Mug of Amber Liquid): Description: Person 1 reaches for and holds a glass mug filled with amber/yellowish liquid on the kitchen counter. [frames 0021, 0023, 0025]
+Event 10 (Handling Jar and Ice Container): Description: Person 1 stands at the counter with right hand on a black cutting board and left hand holding a glass jar with yellowish liquid next to a plastic container filled with ice. [frame 0022]
+Event 11 (Pouring Liquid into White Powder): Description: Person 1 pours a yellowish liquid from a glass mug into a container holding white powder on the kitchen counter. [frame 0026]
+Event 12 (Adding Powder from Packet to Mug): Description: Person 1 pours white powder from a packet into a mug containing liquid on the countertop. [frame 0028]
+Event 13 (Tea Mug on Counter with Ingredients): Description: A glass mug of yellowish liquid (with tea bag) sits on the black countertop near a plastic container with white powder and a green tea box, stove visible in background. [frames 0030–0032]
+Event 14 (Adding Green Substance from Foil to Drink): Description: Person 1 adds a green substance from a foil wrapper into a glass of golden-brown liquid on the dark countertop. [frame 0035]
+
+================================================================================
+Generated at: 2025-12-05 12:42:49
+================================================================================

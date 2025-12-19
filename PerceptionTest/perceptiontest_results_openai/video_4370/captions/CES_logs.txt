@@ -1,0 +1,40 @@
+================================================================================
+CHARACTER, EVENT, AND SCENE LOGS
+================================================================================
+
+CHARACTERS:
+Person 1 (Woman in cream/yellow floral salwar kameez): Description: Adult woman wearing a cream or pale yellow traditional South Asian outfit (salwar kameez/dupatta) with floral patterns, often seated on a black/white/gray striped sofa, interacting with tea items (Alokozay Green Tea box, white mug, green plastic cup/container, silver thermos) and food (orange) on a brown and white floral-patterned tablecloth. [frames 0001-0035]
+
+SCENES:
+Scene 1 (Living room with striped sofa and tea setup): Description: Cozy indoor living room area featuring a black/white/gray striped sofa, a low round/rectangular table covered with a brown and white floral-patterned tablecloth, and tea-related items including a green box of “Alokozay GREEN TEA,” a green plastic cup/container, a white mug, a silver thermos, a bowl with an orange, and occasionally colorful paper cutouts spelling words like “TEA” or “LIFE.” Single consistent environment across these frames. [frames 0001-0035]
+
+EVENTS:
+Event 1 (Initial tea setup and reaching for mug): Description: Woman sits on striped couch and reaches for or arranges a white mug and nearby green tea box and container on the patterned tablecloth. [frames 0001-0002]
+
+Event 2 (Preparing ingredients and pouring into green container): Description: Woman sits on sofa, uses a spoon to transfer or pour a substance into a green plastic container on the table alongside Alokozay Green Tea box, mug, orange, and thermos. [frames 0003, 0005]
+
+Event 3 (Peeling and handling orange): Description: Woman peels or holds an orange over/within a white bowl on the table, next to green tea items. [frames 0006-0007]
+
+Event 4 (Pouring hot water from thermos into cup): Description: Woman pours hot water from a silver thermos into a white/floral mug or directly over tea leaves in a cup on the patterned table, near the Alokozay Green Tea box and other tea items. [frames 0009, 0011-0016]
+
+Event 5 (Eating from bowl): Description: Woman sits on striped sofa and eats something from a white bowl using a spoon. [frame 0010]
+
+Event 6 (Tea bag and spoon preparation): Description: Woman prepares green tea by using tea bags and a spoon at the table, manipulating a green object/container and tea box. [frames 0017-0018, 0022, 0024]
+
+Event 7 (Playing with/arranging puzzle or paper pieces): Description: Woman arranges or plays with colorful paper or puzzle pieces on the table, including blue, orange cards and letters that may spell words like “TEA” or “LIFE,” next to the tea setup. [frames 0019-0021, 0032, 0034]
+
+Event 8 (Holding tea box and bowl): Description: Woman holds the green Alokozay Green Tea box and a small white bowl with an orange while seated at the table. [frame 0023]
+
+Event 9 (Stirring prepared tea in cups): Description: Woman stirs tea with a spoon in a green plastic cup or white mug placed on the floral tablecloth near the Alokozay Green Tea box and thermos. [frames 0025-0027, 0029]
+
+Event 10 (Pouring beverage into mug/cup): Description: Woman pours a steaming or hot beverage into a mug on the patterned tablecloth while seated on the striped sofa. [frames 0028, 0030-0031]
+
+Event 11 (Washing green container): Description: Woman’s hands, covered in soap, wash a green plastic container in the same living room area; tea items, thermos, orange, mug, and paper letters remain visible on the table. [frame 0032]
+
+Event 12 (Using smartphone while at tea table): Description: Woman sits on striped sofa holding and looking at a smartphone, with the tea setup and colorful letters (spelling “LIFE”) on the table in front of her. [frame 0034]
+
+Event 13 (General tea-drinking activity): Description: Woman in light yellow floral outfit with dupatta sits on striped sofa engaged in drinking or handling tea near the Alokozay Green Tea box and silver thermos on the floral tablecloth. [frame 0035]
+
+================================================================================
+Generated at: 2025-12-05 11:33:45
+================================================================================
